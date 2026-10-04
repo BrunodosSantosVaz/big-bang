@@ -152,14 +152,21 @@ def timestamp(value):
 
 
 def last_activity(config, number, claims):
-    repo = config["projeto"]["repositorio"]
+    """GitHub server timestamps of acquisition and push heartbeats, never user-controlled commit dates."""
     dates = [timestamp(c["created_at"]) for c in claims]
-    for kind in ("feature", "teste", "docs", "bugfix", "hotfix"):
-        refs = listing(f"repos/{repo}/git/matching-refs/heads/{kind}/{number}-")
-        for ref in refs:
-            commit = api(f"repos/{repo}/commits/{ref['object']['sha']}")
-            dates.append(timestamp(commit["commit"]["committer"]["date"]))
+    dates.extend(timestamp(c["updated_at"]) for c in claims if "<!-- bb:push -->" in c["body"])
     return max(dates) if dates else None
+
+
+def touch(config, number):
+    repo, owner = config["projeto"]["repositorio"], config["projeto"]["dono"]
+    for current in active_claims(repo, number, owner):
+        body = current["body"]
+        if "<!-- bb:push -->" not in body:
+            body += "\n<!-- bb:push -->"
+        api(f"repos/{repo}/issues/comments/{current['id']}", "PATCH", body=body)
+    if "parada" in labels(issue_data(repo, number)):
+        _remove_label(repo, number, "parada")
 
 
 def stale(config, number, claims, now=None):
