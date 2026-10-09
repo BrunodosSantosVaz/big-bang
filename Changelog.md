@@ -12,6 +12,7 @@ anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang
 
 ### Alterado
 
+- Exemplo bigbang.toml e snapshots regenerados com versão 2.0.1, mantendo a correspondência exigida com VERSION. A CI detectou o exemplo antigo, e os testes existentes continuam sem alterações nas asserções.
 - O guia de migração explica a ponte temporária de RNs e tabela STACK consumidas por validadores antigos e a remoção posterior por PR, revisão e CI, sem desligar portões. Issue #213.
 
 ## [2.0.0] - 2026-10-09

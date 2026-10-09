@@ -1,6 +1,6 @@
 # Isolamento das IAs
 
-Funcionalidade `BB-F-030` · requisito `RF-BB-030` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
+Funcionalidade `BB-F-030` · requisito `RF-BB-030` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### workspaces.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/bb/workspaces.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/workspaces.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -53,20 +53,20 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_status_posses.py:test_status_le_so_e_marcacao_e_idempotente`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_push_renova_mesmo_quando_commit_foi_escrito_antes`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_push_concorrente_com_liberacao_nao_reabre_sessao`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_push_entre_conferencia_e_marcacao_nao_deixa_label_parada`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_push_durante_retomada_preserva_a_sessao_renovada`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_forcar_exige_ordem_e_posse_vencida`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_sem_nome_valido_nao_deve_revogar_a_posse`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_bb_status_e_somente_leitura`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_vencida_producao_antiga_e_ativa`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_flag_invalida_nao_desaparece_do_relatorio`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
-- [`.bigbang/tests/test_status_posses.py:test_merge_libera_label_e_preserva_comentario`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_status_le_so_e_marcacao_e_idempotente`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_push_renova_mesmo_quando_commit_foi_escrito_antes`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_push_concorrente_com_liberacao_nao_reabre_sessao`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_push_entre_conferencia_e_marcacao_nao_deixa_label_parada`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_push_durante_retomada_preserva_a_sessao_renovada`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_forcar_exige_ordem_e_posse_vencida`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_sem_nome_valido_nao_deve_revogar_a_posse`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_bb_status_e_somente_leitura`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_vencida_producao_antiga_e_ativa`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_flag_invalida_nao_desaparece_do_relatorio`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
+- [`.bigbang/tests/test_status_posses.py:test_merge_libera_label_e_preserva_comentario`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_status_posses.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/workspaces.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/bb/workspaces.py)
+- [`.bigbang/bb/workspaces.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/workspaces.py)

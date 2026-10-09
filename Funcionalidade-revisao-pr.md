@@ -1,6 +1,6 @@
 # Regras, regressão e merge de PRs
 
-Funcionalidade `BB-F-034` · requisito `RF-BB-034` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
+Funcionalidade `BB-F-034` · requisito `RF-BB-034` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
 
 ## Finalidade
 
@@ -40,49 +40,49 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### regras-pr.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/regras-pr.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/regras-pr.sh).
 
 ### regressao.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/regressao.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/regressao.sh).
 
 ### mesclar-pr.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/mesclar-pr.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/mesclar-pr.sh).
 
 ### git-mesclar.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/git-mesclar.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/git-mesclar.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_regras_pr.py:test_pr_com_mais_de_300_arquivos_pela_api`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_aceite_sem_patch_falha_fechado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_aceite_pela_api_aplica_a_trava`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_pr_certo`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_recusa_nome_destino_titulo_e_refs`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_zona_sensivel_troca_para_revisao_humana`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_dono_revisao_ia_prevalece`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_pr_de_teste_pode_tocar_tests_aceite`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_tarefa_que_so_libera_as_proprias_marcas_continua_com_a_ia`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_sem_release_sincronizado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_epico_sem_release_com_artefato_reprova`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_trava_reprova_e_teste_alterado_aprovado_libera`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_pendente_de_tarefa_ja_mesclada_reprova`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_trava_de_aceite_nao_se_aplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_rastreabilidade_com_o_padrao_que_vem_na_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_dependencia_nova_sem_stack_reprova_e_com_a_linha_passa`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_aceita_sem_artefato`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_recusa_artefato_nao_publicado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_roda_pula_e_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
-- [`.bigbang/tests/test_regras_pr.py:test_comandos_da_stack_so_pelo_comando_sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_pr_com_mais_de_300_arquivos_pela_api`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_aceite_sem_patch_falha_fechado`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_aceite_pela_api_aplica_a_trava`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_pr_certo`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_recusa_nome_destino_titulo_e_refs`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_zona_sensivel_troca_para_revisao_humana`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_dono_revisao_ia_prevalece`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_pr_de_teste_pode_tocar_tests_aceite`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_tarefa_que_so_libera_as_proprias_marcas_continua_com_a_ia`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_sem_release_sincronizado`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_epico_sem_release_com_artefato_reprova`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_trava_reprova_e_teste_alterado_aprovado_libera`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_pendente_de_tarefa_ja_mesclada_reprova`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_trava_de_aceite_nao_se_aplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_rastreabilidade_com_o_padrao_que_vem_na_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_dependencia_nova_sem_stack_reprova_e_com_a_linha_passa`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_aceita_sem_artefato`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_recusa_artefato_nao_publicado`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_roda_pula_e_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
+- [`.bigbang/tests/test_regras_pr.py:test_comandos_da_stack_so_pelo_comando_sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_regras_pr.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/regras-pr.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/regras-pr.sh)
-- [`.bigbang/esteira/nucleo/scripts/regressao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/regressao.sh)
-- [`.bigbang/esteira/nucleo/scripts/mesclar-pr.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/mesclar-pr.sh)
-- [`.bigbang/esteira/nucleo/scripts/git-mesclar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/git-mesclar.sh)
+- [`.bigbang/esteira/nucleo/scripts/regras-pr.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/regras-pr.sh)
+- [`.bigbang/esteira/nucleo/scripts/regressao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/regressao.sh)
+- [`.bigbang/esteira/nucleo/scripts/mesclar-pr.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/mesclar-pr.sh)
+- [`.bigbang/esteira/nucleo/scripts/git-mesclar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/git-mesclar.sh)

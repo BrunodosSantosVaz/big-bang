@@ -1,6 +1,6 @@
 # Execução de testes nas Actions
 
-Funcionalidade `BB-F-035` · requisito `RF-BB-035` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
+Funcionalidade `BB-F-035` · requisito `RF-BB-035` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
 
 ## Finalidade
 
@@ -40,34 +40,34 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### comando.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/comando.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/comando.sh).
 
 ### testes.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/testes.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/testes.sh).
 
 ### testes-candidata.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/testes-candidata.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/testes-candidata.sh).
 
 ### testes-producao.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/testes-producao.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/testes-producao.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_flash_scripts.py:test_green_same_sha_reuses_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_flash_scripts.py)
-- [`.bigbang/tests/test_flash_scripts.py:test_failed_same_sha_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_flash_scripts.py)
-- [`.bigbang/tests/test_flash_scripts.py:test_success_another_sha_is_not_reused`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_flash_scripts.py)
-- [`.bigbang/tests/test_flash_scripts.py:test_workflows_force_complete_suite_before_production`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_flash_scripts.py)
-- [`.bigbang/tests/test_flash_scripts.py:test_completed_release_can_resume_without_deleted_release_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_flash_scripts.py)
+- [`.bigbang/tests/test_flash_scripts.py:test_green_same_sha_reuses_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_flash_scripts.py)
+- [`.bigbang/tests/test_flash_scripts.py:test_failed_same_sha_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_flash_scripts.py)
+- [`.bigbang/tests/test_flash_scripts.py:test_success_another_sha_is_not_reused`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_flash_scripts.py)
+- [`.bigbang/tests/test_flash_scripts.py:test_workflows_force_complete_suite_before_production`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_flash_scripts.py)
+- [`.bigbang/tests/test_flash_scripts.py:test_completed_release_can_resume_without_deleted_release_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_flash_scripts.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/comando.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/comando.sh)
-- [`.bigbang/esteira/nucleo/scripts/testes.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/testes.sh)
-- [`.bigbang/esteira/nucleo/scripts/testes-candidata.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/testes-candidata.sh)
-- [`.bigbang/esteira/nucleo/scripts/testes-producao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/testes-producao.sh)
+- [`.bigbang/esteira/nucleo/scripts/comando.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/comando.sh)
+- [`.bigbang/esteira/nucleo/scripts/testes.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/testes.sh)
+- [`.bigbang/esteira/nucleo/scripts/testes-candidata.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/testes-candidata.sh)
+- [`.bigbang/esteira/nucleo/scripts/testes-producao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/testes-producao.sh)
