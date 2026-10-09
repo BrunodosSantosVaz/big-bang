@@ -1,0 +1,17 @@
+# Histórico, pesquisas e decisões
+
+## Versões e mudanças
+
+[Changelog](Changelog) conserva o histórico do sistema. O contrato operacional de atualização permanece em `.bigbang/MIGRACAO.md`, porque o atualizador o lê antes de instalar cada pacote. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases) comprovam distribuição, não a existência de uma página.
+
+## Decisões técnicas
+
+[Índice de ADRs](Decisoes) reúne as justificativas do núcleo, entrega, segurança, Flash e manutenção. O novo ADR-0021 registra documentação pública, comunidade e sua migração como mudança do contrato na versão 2.0.0.
+
+## Relatórios e pesquisas preservados
+
+- [README](Historico-bigbang-docs-README)
+- [deploy-tsuru](Historico-bigbang-docs-deploy-tsuru)
+- [piloto-screenfakecam](Historico-bigbang-docs-piloto-screenfakecam)
+- [release-1.5.0](Historico-bigbang-docs-release-1-5-0)
+- [2026-10-07-entrega-flash-tsuru](Historico-docs-relatorios-2026-10-07-entrega-flash-tsuru)
