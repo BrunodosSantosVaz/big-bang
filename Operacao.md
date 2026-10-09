@@ -2,7 +2,7 @@
 
 ## Desenvolvimento e CI
 
-A fonte é alterada em branch e worktree com posse confirmada. Testes são escritos antes; execução ocorre após o lote de código. Mudança estrutural do framework exige suíte completa. CI roda unittest em Python 3.11/3.13, alvo Docker real, ShellCheck e Gitleaks; `bb verificar` confere geração e integridade. Não se desliga check para entregar.
+A fonte é alterada em branch e worktree com posse confirmada. Testes são escritos antes; execução ocorre após o lote de código. Mudança estrutural do framework exige suíte completa. CI roda unittest em Python 3.11/3.13, alvo Docker real, ShellCheck e Gitleaks; `bb verificar` confere geração e integridade. Não se desliga check para entregar. O passo `bb verificar` em CI recebe GH_TOKEN de leitura; o token de automação com escrita não é fornecido ao código do PR.
 
 ## Publicação oficial
 

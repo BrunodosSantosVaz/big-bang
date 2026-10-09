@@ -21,7 +21,7 @@ A camada `.bigbang` é versionada pelo framework; as saídas geradas recebem avi
 
 ## Persistência e concorrência
 
-Sem banco próprio: configuração TOML, fontes Git, metadados de sessões e registros GitHub. Posse é otimista, confirmada por sessão. Wiki tem histórico separado: manifesto registra base, proposta e SHA esperado, e publicação usa comparação do HEAD seguido de push fast-forward normal. Uma mudança concorrente exige nova proposta revisada; não se força o Git remoto.
+Sem banco próprio: configuração TOML, fontes Git, metadados de sessões e registros GitHub. Posse é otimista, confirmada por sessão. Wiki tem histórico separado: manifesto registra base, proposta e SHA esperado, e publicação usa comparação do HEAD seguido de push fast-forward normal. Uma nova revisão inicia pela publicação anterior confirmada, renovando a base; uma proposta pendente mantém a base original. Uma mudança concorrente exige nova proposta revisada; não se força o Git remoto.
 
 ## Decisões e recuperação
 

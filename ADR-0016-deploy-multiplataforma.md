@@ -58,7 +58,7 @@ características do Tsuru real não são inferidos da palavra “Amazon” nem d
 ## Referências
 
 - [Épico #174 e decisão do dono](https://github.com/BrunodosSantosVaz/big-bang/issues/174)
-- [Contrato de deploy](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/esteira/perfis/deploy/README.md)
+- [Contrato de deploy](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/deploy/README.md)
 - [ADR-0013](ADR-0013-perfil-deploy), especificação §5.1/14.4; ARQ-07/09/11, DAD-02/03, SEG-15/18, OBS-04
 
 ## Composição de Actions (#176)

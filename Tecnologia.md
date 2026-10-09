@@ -6,7 +6,7 @@ Python 3.11 ou superior com biblioteca padrão: argparse, tomllib, pathlib, subp
 
 ## Versões e contratos
 
-Actions externas e scanners possuem referências imutáveis na fonte. Runners são versionados; consulte as [fontes da CI](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.github/workflows/bb-framework-ci.yml) e o [catálogo](Funcionalidade-deploy_catalog). Tecnologias dos sistemas são decisões próprias em STACK.md lógico, registrado na Wiki quando público.
+Actions externas e scanners possuem referências imutáveis na fonte. Runners são versionados; consulte as [fontes da CI](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.github/workflows/bb-framework-ci.yml) e o [catálogo](Funcionalidade-deploy_catalog). Tecnologias dos sistemas são decisões próprias em STACK.md lógico, registrado na Wiki quando público.
 
 O TOML é estrito: typo ou contrato incompatível bloqueia a operação. `CHECKSUMS` verifica a camada instalada; `.bigbang-docs.json` vincula fontes, requisitos, testes e commits da Wiki. O arquivo de migração permanece no pacote porque o atualizador o utiliza antes de substituir a instalação.
 

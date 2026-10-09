@@ -20,6 +20,12 @@ Manter arquivos locais; sincronizar cópias; ou adotar Wiki como fonte oficial p
 
 Públicos usam Wiki por SHA; privados conservam arquivos locais. Manifesto funcional registra requisitos, módulos, testes, hashes e revisão de código/Wiki. Gate falha antes de entregar cobertura incompleta ou publicação divergente. Comandos são contratos revisados, não prosa remota. Primeira postagem da IA é idempotente; painéis têm leitura pública auditada e ACL de escrita preservada.
 
+## Revisão e falso positivo do scanner
+
+A revisão independente identificou e exigiu correção de autenticação de leitura na CI, renovação da base entre revisões e auditoria integral de metadados de painéis. Tipos de campos/valores sem suporte e conexões incompletas bloqueiam publicação em vez de serem omitidos do recibo.
+
+Hashes documentais usam `sha256:<digest>`. Gitleaks confundiu o digest público do padrão api.md com uma chave no commit histórico cded74f; a igualdade com SHA-256 do arquivo foi confirmada. `.gitleaksignore` contém somente aquele fingerprint de commit/arquivo/regra/linha, sem ignorar manifesto inteiro nem regra. O scanner original permanece ativo e uma credencial sintética de controle foi detectada; nenhum segredo real foi liberado.
+
 ## Consequências
 
 Versão maior 2.0.0 requer migração explícita em públicos. Wiki/Home/acesso são pré-condições; originais permanecem até publicação confirmada. Upload de Social preview usa a interface oficial quando disponível e pendência deve ser declarada. Reexecutar proposta preserva história, sem force ou sobrescrita concorrente.

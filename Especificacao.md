@@ -34,7 +34,7 @@ escolher `projeto.modo` na Fundação ou depois. Testes continuam escritos antes
 concluídas, seletiva em mudanças comuns e completa em estrutura, produção e major/minor. A candidata reutiliza a
 CI do SHA exato. Este adendo substitui apenas esperas manuais redundantes e repetições de teste das seções abaixo;
 travas, rastreabilidade, decisões explícitas e aprovação humana de produção permanecem. Contrato em
-[17-flash.md](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/processo/17-flash.md).
+[17-flash.md](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/processo/17-flash.md).
 
 - Nunca grava token, senha ou segredo em arquivo, log, issue ou conversa.
 - Nunca faz push direto em `main` ou `develop`, nunca usa `--force`, nunca apaga ou move tags.

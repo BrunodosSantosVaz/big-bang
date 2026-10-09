@@ -8,12 +8,12 @@ a Fundação e a esteira completa do sistema consumidor não se aplicam ao próp
 
 | Entrega | Decisão e documentação | Implementação e testes |
 | --- | --- | --- |
-| Catálogo de alvos/artefatos e compatibilidade | [ADR-0016](ADR-0016-deploy-multiplataforma), [contrato](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/esteira/perfis/deploy/README.md) | #175 / PR #182; `test_deploy_catalog.py` |
+| Catálogo de alvos/artefatos e compatibilidade | [ADR-0016](ADR-0016-deploy-multiplataforma), [contrato](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/deploy/README.md) | #175 / PR #182; `test_deploy_catalog.py` |
 | Actions, credenciais e acesso conforme o alvo | ADR-0016 e contrato de deploy | #176 / PR #185; `test_deploy_actions.py`, `test_deploy.py` |
-| Flash: teste antes, execução seletiva depois | [ADR-0017](ADR-0017-modo-flash), [contrato Flash](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/processo/17-flash.md) | #183 / PR #184; `test_flash.py`, `test_flash_scripts.py`, `test_decisao_revisao.py` |
+| Flash: teste antes, execução seletiva depois | [ADR-0017](ADR-0017-modo-flash), [contrato Flash](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/processo/17-flash.md) | #183 / PR #184; `test_flash.py`, `test_flash_scripts.py`, `test_decisao_revisao.py` |
 | Tsuru existente, digest e migração comprovada | [ADR-0018](ADR-0018-alvo-tsuru), [pesquisa/runbook](Historico-bigbang-docs-deploy-tsuru) | #178 / PR #186; `test_tsuru.py`, `test_tsuru_scripts.py` |
 | SQLite, migração na inicialização e readiness | [ADR-0019](ADR-0019-tsuru-migracao-na-inicializacao), [runbook](Historico-bigbang-docs-deploy-tsuru#sqlite-e-migração-na-inicialização) | #187 / PR #188; `test_tsuru.py` |
-| Pacote, notas e atualização oficial | [ADR-0014](ADR-0014-pacote-e-atualizacao), [migração](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/MIGRACAO.md) | `test_pacote.py`, `test_atualizar.py`, `test_release_framework.py` |
+| Pacote, notas e atualização oficial | [ADR-0014](ADR-0014-pacote-e-atualizacao), [migração](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/MIGRACAO.md) | `test_pacote.py`, `test_atualizar.py`, `test_release_framework.py` |
 
 Não há RN de um sistema de negócio, nova API pública do jogo, novo dado pessoal nem alteração de frontend
 nesta tarefa. A arquitetura do framework foi registrada nos ADRs; o runbook documenta instalação, operação,

@@ -1,6 +1,6 @@
 # Execução de testes no Flash
 
-Funcionalidade `BB-F-024` · requisito `RF-BB-024` · versão documentada **2.0.0** · código `7756aa9e355c3d6387a023fe38794f9299b0fdd1`.
+Funcionalidade `BB-F-024` · requisito `RF-BB-024` · versão documentada **2.0.0** · código `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### test_runs.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/bb/test_runs.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/bb/test_runs.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -52,26 +52,26 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_flash.py:test_old_projects_default_to_standard`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_invalid_mode_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_init_can_select_flash`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_generated_policy_keeps_test_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_ordinary_change_selects_affected_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_standard_always_runs_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_nested_structural_paths_also_require_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_production_and_minor_major_versions_run_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_patch_selects_affected_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_unknown_base_or_missing_selector_never_silently_passes`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_uncertain_release_baseline_runs_full`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_custom_structural_paths_extend_defaults`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_flash_uses_ai_review_but_respects_explicit_human_review`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_manifest_includes_deleted_renamed_and_untracked_paths_as_data`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_selector_failure_does_not_pass`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
-- [`.bigbang/tests/test_flash.py:test_option_injection_cannot_be_a_git_base`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_old_projects_default_to_standard`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_invalid_mode_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_init_can_select_flash`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_generated_policy_keeps_test_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_ordinary_change_selects_affected_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_standard_always_runs_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_structural_changes_run_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_nested_structural_paths_also_require_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_production_and_minor_major_versions_run_complete_suite`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_patch_selects_affected_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_unknown_base_or_missing_selector_never_silently_passes`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_uncertain_release_baseline_runs_full`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_custom_structural_paths_extend_defaults`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_flash_uses_ai_review_but_respects_explicit_human_review`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_manifest_includes_deleted_renamed_and_untracked_paths_as_data`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_selector_failure_does_not_pass`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
+- [`.bigbang/tests/test_flash.py:test_option_injection_cannot_be_a_git_base`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_flash.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/test_runs.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/bb/test_runs.py)
+- [`.bigbang/bb/test_runs.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/bb/test_runs.py)

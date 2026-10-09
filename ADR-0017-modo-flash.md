@@ -35,4 +35,4 @@ Stacks precisam fornecer um seletor testado; sem ele, Flash reduz esperas manuai
 Mudanças estruturais no próprio framework continuam disparando CI completa. A execução local repetida não é
 obrigatória se o mesmo commit já possui evidência adequada na CI. Candidata recusa CI ausente, falha ou de outro SHA.
 
-Veja o [contrato operacional](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/processo/17-flash.md).
+Veja o [contrato operacional](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/processo/17-flash.md).

@@ -1,7 +1,7 @@
 # Changelog do Big Bang
 
 Mudanças do framework em português, no formato Keep a Changelog. Passos de atualização e histórico das versões
-anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang/blob/7756aa9e355c3d6387a023fe38794f9299b0fdd1/.bigbang/MIGRACAO.md). A versão instalada é registrada em `.bigbang/VERSION`.
+anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/MIGRACAO.md). A versão instalada é registrada em `.bigbang/VERSION`.
 
 ## [1.5.4] - 2026-10-08
 

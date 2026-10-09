@@ -1,6 +1,6 @@
 # Referência da CLI
 
-Versão documentada 2.0.0; fonte revisada `7756aa9e355c3d6387a023fe38794f9299b0fdd1`. Os exemplos mostram a sintaxe instalada; uma operação de escrita continua sujeita aos portões e à autorização vigente.
+Versão documentada 2.0.0; fonte revisada `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`. Os exemplos mostram a sintaxe instalada; uma operação de escrita continua sujeita aos portões e à autorização vigente.
 
 ```text
 usage: bb [-h] [--raiz RAIZ] <comando> ...
@@ -784,10 +784,11 @@ options:
 ```text
 usage: bb comunidade painel [-h] --repositorio REPOSITORIO --owner OWNER
                             [--auditoria AUDITORIA]
-                            {auditar,validar,publicar} numero
+                            [--titulo-criado TITULO_CRIADO]
+                            {auditar,auditar-criacao,validar,publicar} numero
 
 positional arguments:
-  {auditar,validar,publicar}
+  {auditar,auditar-criacao,validar,publicar}
   numero
 
 options:
@@ -797,6 +798,9 @@ options:
   --auditoria AUDITORIA
                         recibo da revisão do conteúdo atual antes de mudar a
                         visibilidade
+  --titulo-criado TITULO_CRIADO
+                        título escolhido na criação, para auditar apenas
+                        conteúdo padrão vazio
 ```
 
 ## bb comunidade social-preview
