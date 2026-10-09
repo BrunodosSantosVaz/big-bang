@@ -11,6 +11,7 @@ Framework para organizar o trabalho entre uma pessoa e IAs: Fundação, planejam
 - Começando: [guia inicial](Guia-de-inicio), [produto e planejamento](Produto) e [modo padrão ou Flash](Modo-de-trabalho).
 - Implementando um sistema: [requisitos](Requisitos), [tecnologia](Tecnologia), [arquitetura](Arquitetura) e [referência de comandos](Referencia-CLI).
 - Operando a esteira: [operação](Operacao), [segurança](Seguranca) e [publicação documental](Documentacao-publica).
+- Relatório da entrega: [testes, ensaio externo e cobertura 2.0.1](Relatorio-de-testes-2-0-1).
 - Conferindo cobertura: [inventário funcional](Funcionalidades), [matriz de rastreabilidade](Rastreabilidade) e [decisões técnicas](Decisoes).
 
 ## Comunidade e acompanhamento

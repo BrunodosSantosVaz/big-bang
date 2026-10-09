@@ -30,6 +30,7 @@
 - [ADRs](Decisoes)
 - [Changelog](Changelog)
 - [Relatórios e pesquisas](Historico)
+- [Testes e entrega 2.0.1](Relatorio-de-testes-2-0-1)
 
 
 Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases).
