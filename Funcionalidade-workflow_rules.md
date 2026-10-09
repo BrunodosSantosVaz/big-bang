@@ -1,6 +1,6 @@
 # Controles das Actions
 
-Funcionalidade `BB-F-029` · requisito `RF-BB-029` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
+Funcionalidade `BB-F-029` · requisito `RF-BB-029` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### workflow_rules.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/workflow_rules.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/workflow_rules.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -49,25 +49,25 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_workflows.py:test_wiki_verification_has_only_read_token_at_its_step`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_existe_a_ci_do_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_nome_com_prefixo_bb`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_actions_fixadas_por_sha_com_versao_em_comentario`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_runner_em_versao_fixa`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_permissoes_minimas_no_topo`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_regras_do_bb_verificar`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_sem_pull_request_target`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_concorrencia_sem_cancelar`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_jobs_do_framework_so_rodam_no_repositorio_do_big_bang`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_kanban_nao_descarta_eventos_diferentes`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_regras_julga_com_a_ponta_atual_do_destino`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_recusa_tag_e_aceita_sha`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_comentario_de_versao`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_separa_jobs`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
-- [`.bigbang/tests/test_workflows.py:test_nenhum_grep_q_no_fim_de_pipeline`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_wiki_verification_has_only_read_token_at_its_step`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_existe_a_ci_do_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_nome_com_prefixo_bb`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_actions_fixadas_por_sha_com_versao_em_comentario`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_runner_em_versao_fixa`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_permissoes_minimas_no_topo`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_regras_do_bb_verificar`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_sem_pull_request_target`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_concorrencia_sem_cancelar`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_jobs_do_framework_so_rodam_no_repositorio_do_big_bang`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_kanban_nao_descarta_eventos_diferentes`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_regras_julga_com_a_ponta_atual_do_destino`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_recusa_tag_e_aceita_sha`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_comentario_de_versao`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_separa_jobs`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
+- [`.bigbang/tests/test_workflows.py:test_nenhum_grep_q_no_fim_de_pipeline`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_workflows.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/workflow_rules.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/workflow_rules.py)
+- [`.bigbang/bb/workflow_rules.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/workflow_rules.py)

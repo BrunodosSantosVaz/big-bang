@@ -1,6 +1,6 @@
 # Homologação e correções
 
-Funcionalidade `BB-F-038` · requisito `RF-BB-038` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
+Funcionalidade `BB-F-038` · requisito `RF-BB-038` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
 
 ## Finalidade
 
@@ -40,25 +40,25 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### homologar.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/homologar.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/homologar.sh).
 
 ### tarefa-de-correcao.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/tarefa-de-correcao.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/tarefa-de-correcao.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_candidata.py:test_preparar_numera_as_candidatas`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_preparar_pula_ou_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_build_renomeia_e_soma`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_build_com_dois_arquivos_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_publicar_cria_pre_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_epico_em_homologacao_e_pr_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_preparar_numera_as_candidatas`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_preparar_pula_ou_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_build_renomeia_e_soma`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_build_com_dois_arquivos_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_publicar_cria_pre_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_epico_em_homologacao_e_pr_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_candidata.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/homologar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/homologar.sh)
-- [`.bigbang/esteira/nucleo/scripts/tarefa-de-correcao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/tarefa-de-correcao.sh)
+- [`.bigbang/esteira/nucleo/scripts/homologar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/homologar.sh)
+- [`.bigbang/esteira/nucleo/scripts/tarefa-de-correcao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/tarefa-de-correcao.sh)

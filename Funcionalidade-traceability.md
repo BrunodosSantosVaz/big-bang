@@ -1,6 +1,6 @@
 # Regras de negócio e aceite
 
-Funcionalidade `BB-F-025` · requisito `RF-BB-025` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
+Funcionalidade `BB-F-025` · requisito `RF-BB-025` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### traceability.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/traceability.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/traceability.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -51,23 +51,23 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_rastreio_guarda.py:test_tudo_rastreado`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_cada_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_projeto_sem_regras_nem_testes`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_citacao_nao_confunde_palavras`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencias_aprovadas_em_cada_ecossistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_dependencia_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_ecossistema_nao_suportado_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_antes_da_stack`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_nomes_python_normalizados`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_bundle_e_bom_aprovados`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencia_do_catalogo_fora_da_tabela`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_linha_que_a_guarda_nao_entende_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_sem_arquivo_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_groovy_com_aspas_simples`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_tudo_rastreado`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_cada_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_projeto_sem_regras_nem_testes`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_citacao_nao_confunde_palavras`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencias_aprovadas_em_cada_ecossistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_dependencia_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_ecossistema_nao_suportado_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_antes_da_stack`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_nomes_python_normalizados`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_bundle_e_bom_aprovados`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencia_do_catalogo_fora_da_tabela`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_linha_que_a_guarda_nao_entende_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_sem_arquivo_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_groovy_com_aspas_simples`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_rastreio_guarda.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/traceability.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/traceability.py)
+- [`.bigbang/bb/traceability.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/traceability.py)

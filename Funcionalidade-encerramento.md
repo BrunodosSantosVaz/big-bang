@@ -1,6 +1,6 @@
 # Encerramento e faxina
 
-Funcionalidade `BB-F-040` · requisito `RF-BB-040` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
+Funcionalidade `BB-F-040` · requisito `RF-BB-040` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
 
 ## Finalidade
 
@@ -40,26 +40,26 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### encerrar.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/encerrar.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/encerrar.sh).
 
 ### faxina.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/faxina.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/faxina.sh).
 
 ### faxina-framework.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/faxina-framework.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/faxina-framework.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_faxina.py)
-- [`.bigbang/tests/test_faxina.py:test_simular_nao_apaga`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_faxina.py)
+- [`.bigbang/tests/test_faxina.py:test_apaga_o_que_terminou_e_avisa_o_resto`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_faxina.py)
+- [`.bigbang/tests/test_faxina.py:test_simular_nao_apaga`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_faxina.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/encerrar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/encerrar.sh)
-- [`.bigbang/esteira/nucleo/scripts/faxina.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/faxina.sh)
-- [`.bigbang/esteira/nucleo/scripts/faxina-framework.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/nucleo/scripts/faxina-framework.sh)
+- [`.bigbang/esteira/nucleo/scripts/encerrar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/encerrar.sh)
+- [`.bigbang/esteira/nucleo/scripts/faxina.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/faxina.sh)
+- [`.bigbang/esteira/nucleo/scripts/faxina-framework.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/nucleo/scripts/faxina-framework.sh)

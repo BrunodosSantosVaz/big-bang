@@ -7,7 +7,7 @@
 
 [![CI do Big Bang](https://github.com/BrunodosSantosVaz/big-bang/actions/workflows/bb-framework-ci.yml/badge.svg)](https://github.com/BrunodosSantosVaz/big-bang/actions/workflows/bb-framework-ci.yml)
 [![Versão](https://img.shields.io/github/v/release/BrunodosSantosVaz/big-bang?label=vers%C3%A3o&color=success)](https://github.com/BrunodosSantosVaz/big-bang/releases/latest)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/LICENSE)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/LICENSE)
 [![Use this template](https://img.shields.io/badge/GitHub-Use%20this%20template-2ea44f)](https://github.com/BrunodosSantosVaz/big-bang/generate)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 
@@ -55,7 +55,7 @@ caminhos pela API paginada, mantém a proteção de renomes e recusa patch de ac
 A versão 1.5.2 verifica vulnerabilidades e gera SBOM para **cada serviço e plataforma** de `deploy.plataformas`,
 inclusive ARM64 em runner AMD64. Os SBOMs `sbom-<servico>.linux-<arquitetura>.json` acompanham a candidata e a
 produção; `sbom-<servico>.json` conserva a primeira plataforma configurada. Os digests do índice de imagens e
-os portões de segurança permanecem iguais. Veja [a migração](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/MIGRACAO.md).
+os portões de segurança permanecem iguais. Veja [a migração](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/MIGRACAO.md).
 
 A versão 1.5.3 fornece ao workflow **Mesclar PR** as variáveis públicas dos painéis (`PROJETO_OWNER`,
 `PROJETO_PLANEJAMENTO` e `PROJETO_EXECUCAO`). Depois de mesclar um PR aprovado, a esteira pode criar a próxima
@@ -91,7 +91,7 @@ seletor de testes afetados da stack. Mudança estrutural, primeira entrega, rele
 suíte completa. Sem seletor ou base confiável, também roda tudo. A candidata reutiliza a CI verde do mesmo commit.
 Lint, tipos, scanners, testes congelados, documentação e aprovação humana de produção permanecem obrigatórios.
 
-Veja a [tabela de diferenças e configuração do Flash](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/processo/17-flash.md).
+Veja a [tabela de diferenças e configuração do Flash](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/processo/17-flash.md).
 
 ```mermaid
 flowchart LR
@@ -187,7 +187,7 @@ Tudo também pode ser feito pelos botões das GitHub Actions (*Run workflow*), s
   OCI; Tsuru aceita um serviço por app, com job manual preparado ou migração na inicialização. Veja o [runbook](Historico-bigbang-docs-deploy-tsuru).
   Personalizado e outros formatos continuam no backlog do
   [épico #174](https://github.com/BrunodosSantosVaz/big-bang/issues/174). Veja o
-  [contrato de extensão](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/esteira/perfis/deploy/README.md).
+  [contrato de extensão](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/esteira/perfis/deploy/README.md).
 - **Várias IAs ao mesmo tempo:** cada uma assume a tarefa (`bb assumir`) e trabalha na própria pasta.
 - **Repositório completo:** todo sistema nasce com README, licença, código de conduta, guia de contribuição,
   política de segurança e um ícone global aprovado no protótipo (DOC-15 a DOC-17, cobrados pela CI).
@@ -211,7 +211,7 @@ Referências históricas a aparelho físico não substituem os ensaios desta ent
 - Produção só com a sua aprovação no ambiente `producao`; tokens e segredos são sempre criados por você.
 - Texto de terceiros (issues, PRs, páginas) é tratado como dado, nunca como instrução para a IA.
 
-Encontrou uma falha de segurança no framework? Siga a [política de segurança](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/SECURITY.md): relato privado,
+Encontrou uma falha de segurança no framework? Siga a [política de segurança](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/SECURITY.md): relato privado,
 nunca numa issue pública.
 
 ## Versões e atualização
@@ -219,7 +219,7 @@ nunca numa issue pública.
 O Big Bang segue [SemVer](https://semver.org/lang/pt-BR/). Cada versão é uma
 [Release](https://github.com/BrunodosSantosVaz/big-bang/releases) com o pacote `bigbang-vX.Y.Z.tar.gz`, o
 SHA-256 e a atestação de origem. Num sistema, diga "atualizar o Big Bang" (`bb atualizar`): a IA baixa e confere o
-pacote, mostra o [`MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/MIGRACAO.md) e abre um PR que troca só o framework.
+pacote, mostra o [`MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/MIGRACAO.md) e abre um PR que troca só o framework.
 
 A série 1.5 mantém VPS/Docker, runner público e modo padrão para configurações existentes. Adoção de Flash ou Tsuru
 fica numa decisão própria por ADR e `bb gerar`, após a atualização oficial. Consulte o
@@ -228,10 +228,10 @@ fica numa decisão própria por ADR e `bb gerar`, após a atualização oficial.
 ## Documentação do framework
 
 - Especificação completa: [`.bigbang/docs/especificacao.md`](Especificacao)
-- Processo, passo a passo: [`.bigbang/processo/`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/processo)
-- Padrões obrigatórios: [`.bigbang/padroes/`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/padroes)
+- Processo, passo a passo: [`.bigbang/processo/`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/processo)
+- Padrões obrigatórios: [`.bigbang/padroes/`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/padroes)
 - Decisões do framework (ADRs): [`.bigbang/docs/decisoes/`](Decisoes)
-- O que muda em cada versão e como atualizar: [`.bigbang/MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/MIGRACAO.md)
+- O que muda em cada versão e como atualizar: [`.bigbang/MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/MIGRACAO.md)
 - Piloto que validou a 1.0.0: [`.bigbang/docs/piloto-screenfakecam.md`](Historico-bigbang-docs-piloto-screenfakecam)
 
 ## Contribuindo
@@ -240,13 +240,13 @@ Pedidos, ideias e problemas do framework entram pelas
 [issues](https://github.com/BrunodosSantosVaz/big-bang/issues). Num sistema feito com o Big Bang, a skill
 `bb-retrospectiva` abre a issue com a evidência quando encontra um problema do framework. Toda mudança chega por
 PR, com os testes do framework (`python -m unittest discover -s .bigbang/tests`) e o `bb verificar` verdes; o passo
-a passo está em [CONTRIBUTING.md](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/CONTRIBUTING.md). Ao participar, você concorda com o
-[código de conduta](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/CODE_OF_CONDUCT.md).
+a passo está em [CONTRIBUTING.md](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/CONTRIBUTING.md). Ao participar, você concorda com o
+[código de conduta](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/CODE_OF_CONDUCT.md).
 
 ## Licença
 
 O **framework** Big Bang (tudo que está em `.bigbang/` e os arquivos gerados a partir dele) é distribuído sob a
-[licença MIT](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/LICENSE).
+[licença MIT](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/LICENSE).
 
 O **sistema que você criar** a partir do Big Bang é seu: o código pertence a você, que escolhe a licença dele,
 inclusive fechada. A única obrigação é manter o aviso de copyright do framework, que na Fundação vai para

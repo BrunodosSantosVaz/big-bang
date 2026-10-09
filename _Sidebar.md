@@ -32,4 +32,4 @@
 - [Relatórios e pesquisas](Historico)
 
 
-Versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases).
+Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases).

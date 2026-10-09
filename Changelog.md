@@ -7,6 +7,7 @@ anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang
 
 ### Corrigido
 
+- Contrato de migração do patch declara «Nada.» na seção de passos manuais; orientações da migração 2.0.0 ficam separadas. O teste e o parser existentes permanecem intactos.
 - Validar também o destino externo de badges Markdown, inclusive com parênteses em URLs e títulos, escapes e URLs delimitadas; páginas, âncoras e imagens ausentes impedem a entrega.
 - Três regressões escritas antes das correções verificam destinos ausentes, badges válidos, imagens ausentes e variantes de sintaxe. Os 29 testes afetados passaram localmente; a CI completa ainda deve validar o commit entregue.
 

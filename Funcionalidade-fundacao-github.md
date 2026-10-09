@@ -1,6 +1,6 @@
 # Configuração inicial do GitHub
 
-Funcionalidade `BB-F-031` · requisito `RF-BB-031` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
+Funcionalidade `BB-F-031` · requisito `RF-BB-031` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
 
 ## Finalidade
 
@@ -40,36 +40,36 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### configurar-repositorio.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/configurar-repositorio.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/configurar-repositorio.sh).
 
 ### criar-labels.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/criar-labels.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/criar-labels.sh).
 
 ### criar-paineis.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/criar-paineis.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/criar-paineis.sh).
 
 ### colunas.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/colunas.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/colunas.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_configurar_repositorio.py:test_simular_nao_muda_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
-- [`.bigbang/tests/test_configurar_repositorio.py:test_aplica_protecoes`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
-- [`.bigbang/tests/test_configurar_repositorio.py:test_checks_so_depois_da_esteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
-- [`.bigbang/tests/test_configurar_repositorio.py:test_scripts_de_montagem_recusam_repositorio_sem_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
-- [`.bigbang/tests/test_configurar_repositorio.py:test_lista_so_os_segredos_que_faltam`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
-- [`.bigbang/tests/test_configurar_repositorio.py:test_compilado_pede_os_segredos_de_assinatura`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
-- [`.bigbang/tests/test_configurar_repositorio.py:test_avisa_quando_o_plano_nao_aplica_a_aprovacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_simular_nao_muda_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_aplica_protecoes`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_checks_so_depois_da_esteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_scripts_de_montagem_recusam_repositorio_sem_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_lista_so_os_segredos_que_faltam`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_compilado_pede_os_segredos_de_assinatura`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
+- [`.bigbang/tests/test_configurar_repositorio.py:test_avisa_quando_o_plano_nao_aplica_a_aprovacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_configurar_repositorio.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/scripts/configurar-repositorio.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/configurar-repositorio.sh)
-- [`.bigbang/scripts/criar-labels.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/criar-labels.sh)
-- [`.bigbang/scripts/criar-paineis.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/criar-paineis.sh)
-- [`.bigbang/scripts/colunas.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/scripts/colunas.sh)
+- [`.bigbang/scripts/configurar-repositorio.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/configurar-repositorio.sh)
+- [`.bigbang/scripts/criar-labels.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/criar-labels.sh)
+- [`.bigbang/scripts/criar-paineis.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/criar-paineis.sh)
+- [`.bigbang/scripts/colunas.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/scripts/colunas.sh)

@@ -1,6 +1,6 @@
 # Atualização oficial preservando o projeto
 
-Funcionalidade `BB-F-026` · requisito `RF-BB-026` · versão documentada **2.0.1** · código `e1f90ccbb55aa88045f3e26690f44540a7ced763`.
+Funcionalidade `BB-F-026` · requisito `RF-BB-026` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### update.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/update.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/update.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -59,17 +59,17 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_atualizar.py:test_atualiza_sem_tocar_a_camada_do_projeto`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_hash_errado_recusa_sem_mexer`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_flash_updates_with_independent_ai_review`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_atestacao_que_nao_confere_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_passo_manual_exige_confirmacao_do_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_simular_nao_grava`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_mesma_versao_nao_faz_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
-- [`.bigbang/tests/test_atualizar.py:test_arvore_suja_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_atualiza_sem_tocar_a_camada_do_projeto`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_hash_errado_recusa_sem_mexer`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_flash_updates_with_independent_ai_review`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_atestacao_que_nao_confere_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_passo_manual_exige_confirmacao_do_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_simular_nao_grava`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_mesma_versao_nao_faz_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
+- [`.bigbang/tests/test_atualizar.py:test_arvore_suja_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_atualizar.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/update.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/e1f90ccbb55aa88045f3e26690f44540a7ced763/.bigbang/bb/update.py)
+- [`.bigbang/bb/update.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/update.py)
