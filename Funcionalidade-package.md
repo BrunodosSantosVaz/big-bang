@@ -1,6 +1,6 @@
 # Pacote reprodutível
 
-Funcionalidade `BB-F-017` · requisito `RF-BB-017` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-017` · requisito `RF-BB-017` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### package.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/package.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/bb/package.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -57,22 +57,22 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_pacote.py:test_reprodutivel`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_conteudo_so_dentro_de_bigbang`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_recusa_framework_alterado`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_recusa_entrada_suspeita`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_secoes_entre_versoes`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_migracao_do_framework_tem_a_versao_atual`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_versoes_publicadas_sem_passo_manual`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
-- [`.bigbang/tests/test_pacote.py:test_toda_secao_tem_as_duas_partes`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_reprodutivel`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_conteudo_so_dentro_de_bigbang`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_recusa_framework_alterado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_recusa_entrada_suspeita`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_secoes_entre_versoes`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_migracao_do_framework_tem_a_versao_atual`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_versoes_publicadas_sem_passo_manual`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
+- [`.bigbang/tests/test_pacote.py:test_toda_secao_tem_as_duas_partes`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_pacote.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/package.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/package.py)
-- [`.bigbang/MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/MIGRACAO.md)
-- [`.bigbang/VERSION`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/VERSION)
+- [`.bigbang/bb/package.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/bb/package.py)
+- [`.bigbang/MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/MIGRACAO.md)
+- [`.bigbang/VERSION`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/VERSION)
 
 ## Migração 2.0.1
 

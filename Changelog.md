@@ -3,6 +3,17 @@
 Mudanças do framework em português, no formato Keep a Changelog. Passos de atualização e histórico das versões
 anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/MIGRACAO.md). A versão instalada é registrada em `.bigbang/VERSION`.
 
+## [2.0.1] - 2026-10-09
+
+### Corrigido
+
+- Validar também o destino externo de badges Markdown, inclusive com parênteses em URLs e títulos, escapes e URLs delimitadas; páginas, âncoras e imagens ausentes impedem a entrega.
+- Três regressões escritas antes das correções verificam destinos ausentes, badges válidos, imagens ausentes e variantes de sintaxe. Os 29 testes afetados passaram localmente; a CI completa ainda deve validar o commit entregue.
+
+### Alterado
+
+- O guia de migração explica a ponte temporária de RNs e tabela STACK consumidas por validadores antigos e a remoção posterior por PR, revisão e CI, sem desligar portões. Issue #213.
+
 ## [2.0.0] - 2026-10-09
 
 ### Alterado
@@ -93,9 +104,3 @@ anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang
 - Plataforma Node.js nativa é preparação separada do servidor; o alvo Tsuru entrega imagem OCI, sem upload de fontes.
 - AWS/paas, alvo personalizado e formatos de deploy `pacote`/`estatico` permanecem reservados.
 - Testes do adaptador não comprovam homologação de uma aplicação no Tsuru real; essa evidência pertence ao consumidor.
-
-## 2.0.1 · 09/10/2026
-
-- Detectar página/âncora ausente no destino externo de badges Markdown aninhados, mantendo a validação da imagem.
-- Documentar a ponte temporária necessária para atualizar validadores confiados anteriores à Wiki, seguida de remoção por PR sem desligar portões.
-- Regressão confirmada antes da correção; validação e release oficial são conferidas pela CI e pelo pacote publicado. Issue #213.

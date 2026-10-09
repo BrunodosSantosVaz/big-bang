@@ -1,6 +1,6 @@
 # Publicação estável e alteração sem release
 
-Funcionalidade `BB-F-039` · requisito `RF-BB-039` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-039` · requisito `RF-BB-039` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,39 +40,39 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### publicar-producao.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/publicar-producao.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/publicar-producao.sh).
 
 ### publicar-sem-release.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/publicar-sem-release.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/publicar-sem-release.sh).
 
 ### devolver-main.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/devolver-main.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/devolver-main.sh).
 
 ### link-aprovacao.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/link-aprovacao.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/link-aprovacao.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_publicar_producao.py:test_publica_os_mesmos_bytes`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_mesmo_sha256_da_candidata`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_simular_nao_muda_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_portao_recusa_cada_caso`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_release_mudou_depois_da_candidata`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_retomada_quando_ja_publicada`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_production_refuses_candidate_changed_after_complete_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_cria_a_tarefa_no_epico_reprovado`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_motivo_longo_vira_titulo_cortado_em_palavra_inteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
-- [`.bigbang/tests/test_publicar_producao.py:test_recusa_epico_nao_reprovado`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_publica_os_mesmos_bytes`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_mesmo_sha256_da_candidata`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_simular_nao_muda_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_portao_recusa_cada_caso`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_release_mudou_depois_da_candidata`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_retomada_quando_ja_publicada`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_production_refuses_candidate_changed_after_complete_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_cria_a_tarefa_no_epico_reprovado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_motivo_longo_vira_titulo_cortado_em_palavra_inteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
+- [`.bigbang/tests/test_publicar_producao.py:test_recusa_epico_nao_reprovado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_publicar_producao.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/publicar-producao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/publicar-producao.sh)
-- [`.bigbang/esteira/nucleo/scripts/publicar-sem-release.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/publicar-sem-release.sh)
-- [`.bigbang/esteira/nucleo/scripts/devolver-main.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/devolver-main.sh)
-- [`.bigbang/esteira/nucleo/scripts/link-aprovacao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/link-aprovacao.sh)
+- [`.bigbang/esteira/nucleo/scripts/publicar-producao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/publicar-producao.sh)
+- [`.bigbang/esteira/nucleo/scripts/publicar-sem-release.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/publicar-sem-release.sh)
+- [`.bigbang/esteira/nucleo/scripts/devolver-main.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/devolver-main.sh)
+- [`.bigbang/esteira/nucleo/scripts/link-aprovacao.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/link-aprovacao.sh)

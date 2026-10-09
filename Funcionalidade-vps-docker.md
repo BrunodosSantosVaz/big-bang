@@ -1,6 +1,6 @@
 # Alvo VPS com Docker Compose
 
-Funcionalidade `BB-F-043` · requisito `RF-BB-043` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-043` · requisito `RF-BB-043` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,30 +40,30 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### alvo.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/alvos/vps-docker/scripts/alvo.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/alvos/vps-docker/scripts/alvo.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_alvo_vps.py:test_publicar_por_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_sudo_e_env_do_servidor`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_recusa_tag_e_servidor_sem_chave_conhecida`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_migrar_antes_com_a_imagem_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_ambiente_invalido`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_publicar_por_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_sudo_e_env_do_servidor`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_conjunto_incompleto_ou_por_tag`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_recusa_tag_e_servidor_sem_chave_conhecida`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_migrar_antes_com_a_imagem_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_pre_checagem_que_falha_nao_troca_a_versao`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_saude_no_caminho_configurado`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_voltar_restaura_o_conjunto_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_ambiente_invalido`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
-- [`.bigbang/tests/test_alvo_vps.py:test_ciclo_completo`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_publicar_por_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_sudo_e_env_do_servidor`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_recusa_tag_e_servidor_sem_chave_conhecida`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_migrar_antes_com_a_imagem_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_ambiente_invalido`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_publicar_por_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_sudo_e_env_do_servidor`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_conjunto_incompleto_ou_por_tag`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_recusa_tag_e_servidor_sem_chave_conhecida`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_migrar_antes_com_a_imagem_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_pre_checagem_que_falha_nao_troca_a_versao`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_saude_no_caminho_configurado`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_voltar_restaura_o_conjunto_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_ambiente_invalido`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
+- [`.bigbang/tests/test_alvo_vps.py:test_ciclo_completo`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_alvo_vps.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/perfis/deploy/alvos/vps-docker/scripts/alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/alvos/vps-docker/scripts/alvo.sh)
-- [`.bigbang/modelos/compose.yaml`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/modelos/compose.yaml)
+- [`.bigbang/esteira/perfis/deploy/alvos/vps-docker/scripts/alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/alvos/vps-docker/scripts/alvo.sh)
+- [`.bigbang/modelos/compose.yaml`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/modelos/compose.yaml)

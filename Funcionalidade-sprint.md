@@ -1,6 +1,6 @@
 # Planejamento e abertura de branches
 
-Funcionalidade `BB-F-033` · requisito `RF-BB-033` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-033` · requisito `RF-BB-033` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,26 +40,26 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### iniciar-sprint.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/iniciar-sprint.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/iniciar-sprint.sh).
 
 ### criar-branches.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/criar-branches.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/criar-branches.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_sprint_branches.py:test_monta_o_epico`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
-- [`.bigbang/tests/test_sprint_branches.py:test_rodar_de_novo_nao_duplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
-- [`.bigbang/tests/test_sprint_branches.py:test_proxima_sprint_numera`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
-- [`.bigbang/tests/test_sprint_branches.py:test_recusa_epico_fora_da_definition_of_ready`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
-- [`.bigbang/tests/test_sprint_branches.py:test_sem_epicos`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
-- [`.bigbang/tests/test_sprint_branches.py:test_simular_nao_cria`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
-- [`.bigbang/tests/test_sprint_branches.py:test_ordem_teste_tarefas_documentacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_monta_o_epico`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_rodar_de_novo_nao_duplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_proxima_sprint_numera`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_recusa_epico_fora_da_definition_of_ready`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_sem_epicos`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_simular_nao_cria`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
+- [`.bigbang/tests/test_sprint_branches.py:test_ordem_teste_tarefas_documentacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_sprint_branches.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/iniciar-sprint.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/iniciar-sprint.sh)
-- [`.bigbang/esteira/nucleo/scripts/criar-branches.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/criar-branches.sh)
+- [`.bigbang/esteira/nucleo/scripts/iniciar-sprint.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/iniciar-sprint.sh)
+- [`.bigbang/esteira/nucleo/scripts/criar-branches.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/nucleo/scripts/criar-branches.sh)

@@ -4,7 +4,7 @@
 
 Framework para organizar o trabalho entre uma pessoa e IAs: Fundação, planejamento, testes, revisão, entrega e manutenção. A configuração do projeto gera as instruções e GitHub Actions adequadas ao tipo de artefato e destino de publicação.
 
-**Documentação da versão 2.0.1, código-base `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.** O código identifica a revisão documentada; a versão oficialmente disponível pode ser consultada nas [releases](https://github.com/BrunodosSantosVaz/big-bang/releases). Uma proposta de documentação não comprova por si só a publicação do pacote.
+**Documentação da versão 2.0.1, código-base `40dbac7236dafdc0453a8c427fff5666a7f55da4`.** O código identifica a revisão documentada; a versão oficialmente disponível pode ser consultada nas [releases](https://github.com/BrunodosSantosVaz/big-bang/releases). Uma proposta de documentação não comprova por si só a publicação do pacote.
 
 ## Caminhos de leitura
 

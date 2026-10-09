@@ -1,6 +1,6 @@
 # Verificação de Markdown e entrada
 
-Funcionalidade `BB-F-009` · requisito `RF-BB-009` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-009` · requisito `RF-BB-009` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### docs_check.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/docs_check.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/bb/docs_check.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -57,19 +57,19 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_readme_sistema.py:test_antes_da_primeira_release_nao_cobra`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_completo_passa`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_ainda_na_fundacao_ou_a_preencher_reprova`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_falta_secao_e_selo`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_comentario_do_modelo_nao_conta`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_modelo_tem_todas_as_secoes`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_sem_bigbang_toml_nao_se_aplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_cobra_os_arquivos_de_comunidade`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_icone_depois_do_design_ou_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
-- [`.bigbang/tests/test_readme_sistema.py:test_modelos_existem`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_antes_da_primeira_release_nao_cobra`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_completo_passa`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_ainda_na_fundacao_ou_a_preencher_reprova`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_falta_secao_e_selo`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_comentario_do_modelo_nao_conta`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_modelo_tem_todas_as_secoes`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_sem_bigbang_toml_nao_se_aplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_cobra_os_arquivos_de_comunidade`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_icone_depois_do_design_ou_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
+- [`.bigbang/tests/test_readme_sistema.py:test_modelos_existem`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_readme_sistema.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/docs_check.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/docs_check.py)
+- [`.bigbang/bb/docs_check.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/bb/docs_check.py)

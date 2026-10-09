@@ -1,6 +1,6 @@
 # Candidata OCI e promoção por digest
 
-Funcionalidade `BB-F-042` · requisito `RF-BB-042` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-042` · requisito `RF-BB-042` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,48 +40,48 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### candidata-imagem.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/candidata-imagem.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/candidata-imagem.sh).
 
 ### candidata-publicar.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/candidata-publicar.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/candidata-publicar.sh).
 
 ### candidata-sbom.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/candidata-sbom.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/candidata-sbom.sh).
 
 ### preparar-alvo.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/preparar-alvo.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/preparar-alvo.sh).
 
 ### promover.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/promover.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/promover.sh).
 
 ### staging.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/staging.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/staging.sh).
 
 ### trivy.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/trivy.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/trivy.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_deploy.py:test_pre_release_registra_o_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_deploy.py)
-- [`.bigbang/tests/test_deploy.py:test_pre_release_recusa_tag_sem_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_deploy.py)
-- [`.bigbang/tests/test_deploy.py:test_promove_o_mesmo_digest_migrando_antes`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_deploy.py)
-- [`.bigbang/tests/test_deploy.py:test_candidata_sem_digest_nao_publica`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_deploy.py)
+- [`.bigbang/tests/test_deploy.py:test_pre_release_registra_o_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_deploy.py)
+- [`.bigbang/tests/test_deploy.py:test_pre_release_recusa_tag_sem_digest`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_deploy.py)
+- [`.bigbang/tests/test_deploy.py:test_promove_o_mesmo_digest_migrando_antes`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_deploy.py)
+- [`.bigbang/tests/test_deploy.py:test_candidata_sem_digest_nao_publica`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_deploy.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/perfis/deploy/scripts/candidata-imagem.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/candidata-imagem.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/candidata-publicar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/candidata-publicar.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/candidata-sbom.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/candidata-sbom.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/preparar-alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/preparar-alvo.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/promover.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/promover.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/staging.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/staging.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/trivy.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/scripts/trivy.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/candidata-imagem.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/candidata-imagem.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/candidata-publicar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/candidata-publicar.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/candidata-sbom.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/candidata-sbom.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/preparar-alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/preparar-alvo.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/promover.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/promover.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/staging.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/staging.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/trivy.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/esteira/perfis/deploy/scripts/trivy.sh)

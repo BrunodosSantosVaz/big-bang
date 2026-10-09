@@ -1,6 +1,6 @@
 # CI e distribuição do próprio framework
 
-Funcionalidade `BB-F-047` · requisito `RF-BB-047` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
+Funcionalidade `BB-F-047` · requisito `RF-BB-047` · versão documentada **2.0.1** · código `40dbac7236dafdc0453a8c427fff5666a7f55da4`.
 
 ## Finalidade
 
@@ -40,27 +40,27 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### bb-framework-ci.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.github/workflows/bb-framework-ci.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.github/workflows/bb-framework-ci.yml).
 
 ### bb-framework-faxina.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.github/workflows/bb-framework-faxina.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.github/workflows/bb-framework-faxina.yml).
 
 ### bb-framework-release.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.github/workflows/bb-framework-release.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.github/workflows/bb-framework-release.yml).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_release_framework.py:test_uses_checkout_refs_with_git_remote_unavailable`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_release_framework.py)
-- [`.bigbang/tests/test_release_framework.py:test_refuses_tag_version_different_from_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_release_framework.py)
-- [`.bigbang/tests/test_release_framework.py:test_refuses_commit_outside_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_release_framework.py)
+- [`.bigbang/tests/test_release_framework.py:test_uses_checkout_refs_with_git_remote_unavailable`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_release_framework.py)
+- [`.bigbang/tests/test_release_framework.py:test_refuses_tag_version_different_from_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_release_framework.py)
+- [`.bigbang/tests/test_release_framework.py:test_refuses_commit_outside_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.bigbang/tests/test_release_framework.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.github/workflows/bb-framework-ci.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.github/workflows/bb-framework-ci.yml)
-- [`.github/workflows/bb-framework-faxina.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.github/workflows/bb-framework-faxina.yml)
-- [`.github/workflows/bb-framework-release.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.github/workflows/bb-framework-release.yml)
+- [`.github/workflows/bb-framework-ci.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.github/workflows/bb-framework-ci.yml)
+- [`.github/workflows/bb-framework-faxina.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.github/workflows/bb-framework-faxina.yml)
+- [`.github/workflows/bb-framework-release.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/40dbac7236dafdc0453a8c427fff5666a7f55da4/.github/workflows/bb-framework-release.yml)
