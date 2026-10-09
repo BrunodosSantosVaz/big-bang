@@ -7,7 +7,7 @@
 
 [![CI do Big Bang](https://github.com/BrunodosSantosVaz/big-bang/actions/workflows/bb-framework-ci.yml/badge.svg)](https://github.com/BrunodosSantosVaz/big-bang/actions/workflows/bb-framework-ci.yml)
 [![Versão](https://img.shields.io/github/v/release/BrunodosSantosVaz/big-bang?label=vers%C3%A3o&color=success)](https://github.com/BrunodosSantosVaz/big-bang/releases/latest)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/LICENSE)
 [![Use this template](https://img.shields.io/badge/GitHub-Use%20this%20template-2ea44f)](https://github.com/BrunodosSantosVaz/big-bang/generate)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 
@@ -34,17 +34,17 @@
 
 A comunidade está em [Discussions](https://github.com/BrunodosSantosVaz/big-bang/discussions), com o
 [primeiro anúncio da IA](https://github.com/BrunodosSantosVaz/big-bang/discussions/210). A
-[Wiki](https://github.com/BrunodosSantosVaz/big-bang/wiki) foi habilitada; a migração canônica e os padrões
-de comunidade estão em implementação na [#208](https://github.com/BrunodosSantosVaz/big-bang/issues/208).
-Os documentos atuais permanecem preservados até confirmar a publicação.
+[Wiki](https://github.com/BrunodosSantosVaz/big-bang/wiki) é a fonte oficial pública. A proposta inicial da
+[#208](https://github.com/BrunodosSantosVaz/big-bang/issues/208) foi revisada e publicada antes da remoção dos originais.
+O PR e a release oficial registram separadamente a entrega do código. Confira [rastreabilidade](Rastreabilidade).
 
 Estável desde a **1.0.0**, validada num sistema real feito do zero até produção só pelo Big Bang: o
 [ScreenFakeCam](https://github.com/BrunodosSantosVaz/screenfakecam), um app Android com releases assinadas e
 homologação registrada em emulador Android 15 ([relatório atual](Historico-docs-relatorios-2026-10-07-entrega-flash-tsuru)). A versão atual está
 nas [Releases](https://github.com/BrunodosSantosVaz/big-bang/releases/latest).
 
-O código desta versão é **1.5.5**: inclui modo Flash, catálogo extensível, Actions conforme o alvo e adaptador
-para o Tsuru existente, além de VPS/Docker e entrega compilada. Tsuru entrega um serviço OCI por aplicação,
+Esta documentação acompanha o código **2.0.0** (a distribuição oficial é comprovada pelas Releases): inclui modo Flash, catálogo extensível, Actions conforme o alvo e adaptador
+para o Tsuru existente, além de VPS/Docker e entrega compilada. Na 2.0.0, públicos documentam exclusivamente na Wiki, com inventário, matriz, propostas revisáveis e publicação protegida; privados mantêm arquivos locais. Consulte [o processo documental](Documentacao-publica). Tsuru entrega um serviço OCI por aplicação,
 com `TSURU_MIGRACAO=job` por padrão ou `inicializacao` para SQLite em volume persistente. O [runbook](Historico-bigbang-docs-deploy-tsuru) separa os testes do adaptador
 da comprovação de uma entrega real no consumidor. AWS, alvo personalizado e formatos de deploy por pacotes ou
 arquivos continuam reservados no [épico #174](https://github.com/BrunodosSantosVaz/big-bang/issues/174).
@@ -128,6 +128,8 @@ um dono que decide e IAs que executam, com o GitHub como fonte da verdade.
 - Uma conta no GitHub
 
 ## Como começar
+
+Em repositórios públicos, habilite Wiki e crie Home antes de F0 ou de migrar documentação. Os nomes PRODUTO.md, STACK.md e DESIGN.md abaixo são identificadores lógicos, consultados com `bb documentacao ler <nome>`; os conteúdos ficam na Wiki. Arquivos privados permanecem locais. Ao atualizar um projeto existente, siga [migração e publicação](Documentacao-publica), preservando originais até confirmação.
 
 1. No GitHub, clique em **Use this template** → *Create a new repository*. O repositório novo nasce limpo, sem o
    histórico do framework, e pode ser privado.
@@ -228,7 +230,7 @@ fica numa decisão própria por ADR e `bb gerar`, após a atualização oficial.
 - Especificação completa: [`.bigbang/docs/especificacao.md`](Especificacao)
 - Processo, passo a passo: [`.bigbang/processo/`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/processo)
 - Padrões obrigatórios: [`.bigbang/padroes/`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/padroes)
-- Decisões do framework (ADRs): [`.bigbang/docs/decisoes/`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/docs/decisoes)
+- Decisões do framework (ADRs): [`.bigbang/docs/decisoes/`](Decisoes)
 - O que muda em cada versão e como atualizar: [`.bigbang/MIGRACAO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/MIGRACAO.md)
 - Piloto que validou a 1.0.0: [`.bigbang/docs/piloto-screenfakecam.md`](Historico-bigbang-docs-piloto-screenfakecam)
 

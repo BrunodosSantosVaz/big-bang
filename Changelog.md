@@ -3,6 +3,33 @@
 Mudanças do framework em português, no formato Keep a Changelog. Passos de atualização e histórico das versões
 anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/MIGRACAO.md). A versão instalada é registrada em `.bigbang/VERSION`.
 
+## [2.0.0] - 2026-10-09
+
+### Alterado
+
+- Documentação oficial de sistemas públicos na Wiki, com README breve; privados preservam o padrão local.
+- CLI, geradores, guarda da stack, regras de negócio, checklist e esteira resolvem documentos pelo destino correto.
+- Manifesto fixa código, base/proposta/publicação da Wiki, inventário real, requisitos, fluxos e cenários. Cobertura, links e publicação são portões também no Flash.
+- Publicação por fast-forward protege alterações concorrentes e revisões subsequentes renovam a base confirmada. Originais só são removidos depois da publicação.
+
+### Adicionado
+
+- Discussions padrão e primeira postagem factual e idempotente pela IA.
+- Auditoria de metadados e cards antes de tornar Projects públicos; tipos sem suporte e paginação incompleta bloqueiam, sem mudar permissões de edição.
+- Social preview preparado no design e estado de upload explícito; preparação de imagem não declara upload concluído.
+
+### Segurança
+
+- CI lê a Wiki com token de leitura por passo; contratos de comandos permanecem em arquivos revisados, sem executar prosa remota.
+- Hashes de fontes identificam SHA-256; exceção histórica do scanner limita-se ao falso positivo comprovado no ADR-0021.
+
+## [1.5.5] - 2026-10-09
+
+### Corrigido
+
+- Faxina automática e recuperação diária preservam branches divergentes, PRs abertos, posse ativa e tags; encerramento não declara limpeza inconclusiva como concluída.
+- Sincronização e CI dos SHAs exatos precedem a limpeza do framework. Atualização de Actions/documentação sem mudar caminhos do artefato usa Publicar sem release.
+
 ## [1.5.4] - 2026-10-08
 
 ### Documentação
