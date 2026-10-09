@@ -30,3 +30,6 @@
 - [ADRs](Decisoes)
 - [Changelog](Changelog)
 - [Relatórios e pesquisas](Historico)
+
+
+Versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`. [Releases oficiais](https://github.com/BrunodosSantosVaz/big-bang/releases).

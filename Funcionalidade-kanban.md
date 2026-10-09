@@ -1,6 +1,6 @@
 # Movimentação de cards
 
-Funcionalidade `BB-F-032` · requisito `RF-BB-032` · versão documentada **2.0.0** · código `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`.
+Funcionalidade `BB-F-032` · requisito `RF-BB-032` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
 
 ## Finalidade
 
@@ -40,44 +40,44 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### kanban.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/nucleo/scripts/kanban.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/kanban.sh).
 
 ### projeto.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/nucleo/scripts/projeto.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/projeto.sh).
 
 ### ver-paineis.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/nucleo/scripts/ver-paineis.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/ver-paineis.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_kanban_mesclar.py:test_epico_novo_vai_para_brainstorm_com_labels_do_formulario`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_edicao_so_muda_o_que_mudou`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_edicao_sem_mudanca_no_formulario_nao_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_decisoes_do_dono_movem_o_epico`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_sem_prototipo_vai_direto_para_proxima_sprint`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_bug_com_severidade`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_ciclo_de_uma_tarefa`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_ci_verde_com_revisao_humana_vai_para_validar_pr`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_ci_verde_com_revisao_ia_fica`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_workflow_fornece_variaveis_publicas_dos_paineis`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_merge_de_testes_cria_proxima_tarefa_com_env_real_do_workflow`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_merge_final_integra_com_env_real_do_workflow`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_aprovado_e_verde_mescla`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_espera_sem_aprovacao_ou_checks`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_so_a_execucao_mais_recente_do_check_conta`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_nunca_na_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_develop_so_recebe_fundacao_framework_e_actions`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_teste_com_revisao_humana_exige_testes_aprovados`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_ultimo_merge_dispara_integrar_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
-- [`.bigbang/tests/test_kanban_mesclar.py:test_simular`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_epico_novo_vai_para_brainstorm_com_labels_do_formulario`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_edicao_so_muda_o_que_mudou`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_edicao_sem_mudanca_no_formulario_nao_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_decisoes_do_dono_movem_o_epico`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_sem_prototipo_vai_direto_para_proxima_sprint`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_bug_com_severidade`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_ciclo_de_uma_tarefa`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_ci_verde_com_revisao_humana_vai_para_validar_pr`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_ci_verde_com_revisao_ia_fica`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_workflow_fornece_variaveis_publicas_dos_paineis`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_merge_de_testes_cria_proxima_tarefa_com_env_real_do_workflow`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_merge_final_integra_com_env_real_do_workflow`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_aprovado_e_verde_mescla`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_espera_sem_aprovacao_ou_checks`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_so_a_execucao_mais_recente_do_check_conta`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_nunca_na_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_develop_so_recebe_fundacao_framework_e_actions`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_teste_com_revisao_humana_exige_testes_aprovados`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_ultimo_merge_dispara_integrar_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
+- [`.bigbang/tests/test_kanban_mesclar.py:test_simular`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_kanban_mesclar.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/nucleo/scripts/kanban.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/nucleo/scripts/kanban.sh)
-- [`.bigbang/esteira/nucleo/scripts/projeto.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/nucleo/scripts/projeto.sh)
-- [`.bigbang/esteira/nucleo/scripts/ver-paineis.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/nucleo/scripts/ver-paineis.sh)
+- [`.bigbang/esteira/nucleo/scripts/kanban.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/kanban.sh)
+- [`.bigbang/esteira/nucleo/scripts/projeto.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/projeto.sh)
+- [`.bigbang/esteira/nucleo/scripts/ver-paineis.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/nucleo/scripts/ver-paineis.sh)

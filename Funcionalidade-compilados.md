@@ -1,6 +1,6 @@
 # Candidata e promoção de binários
 
-Funcionalidade `BB-F-041` · requisito `RF-BB-041` · versão documentada **2.0.0** · código `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`.
+Funcionalidade `BB-F-041` · requisito `RF-BB-041` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
 
 ## Finalidade
 
@@ -40,30 +40,30 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### candidata-build.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/compilado/scripts/candidata-build.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/compilado/scripts/candidata-build.sh).
 
 ### candidata-publicar.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/compilado/scripts/candidata-publicar.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/compilado/scripts/candidata-publicar.sh).
 
 ### promover.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/compilado/scripts/promover.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/compilado/scripts/promover.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_candidata.py:test_preparar_numera_as_candidatas`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_preparar_pula_ou_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_build_renomeia_e_soma`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_build_com_dois_arquivos_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_publicar_cria_pre_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_candidata.py)
-- [`.bigbang/tests/test_candidata.py:test_epico_em_homologacao_e_pr_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_preparar_numera_as_candidatas`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_preparar_pula_ou_recusa`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_build_renomeia_e_soma`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_build_com_dois_arquivos_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_publicar_cria_pre_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_candidata.py)
+- [`.bigbang/tests/test_candidata.py:test_epico_em_homologacao_e_pr_da_release`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_candidata.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/perfis/compilado/scripts/candidata-build.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/compilado/scripts/candidata-build.sh)
-- [`.bigbang/esteira/perfis/compilado/scripts/candidata-publicar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/compilado/scripts/candidata-publicar.sh)
-- [`.bigbang/esteira/perfis/compilado/scripts/promover.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/compilado/scripts/promover.sh)
+- [`.bigbang/esteira/perfis/compilado/scripts/candidata-build.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/compilado/scripts/candidata-build.sh)
+- [`.bigbang/esteira/perfis/compilado/scripts/candidata-publicar.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/compilado/scripts/candidata-publicar.sh)
+- [`.bigbang/esteira/perfis/compilado/scripts/promover.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/compilado/scripts/promover.sh)

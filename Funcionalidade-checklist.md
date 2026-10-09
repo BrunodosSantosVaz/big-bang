@@ -1,6 +1,6 @@
 # Checklist de produção
 
-Funcionalidade `BB-F-002` · requisito `RF-BB-002` · versão documentada **2.0.0** · código `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`.
+Funcionalidade `BB-F-002` · requisito `RF-BB-002` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### checklist.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/bb/checklist.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/checklist.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -52,15 +52,15 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_checklist.py:test_tudo_verificado`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_checklist.py)
-- [`.bigbang/tests/test_checklist.py:test_recusa_cada_caso`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_checklist.py)
-- [`.bigbang/tests/test_checklist.py:test_sem_arquivo`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_checklist.py)
-- [`.bigbang/tests/test_checklist.py:test_public_wiki_commands_are_never_executed`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_checklist.py)
-- [`.bigbang/tests/test_checklist.py:test_public_malformed_execution_contract_blocks_cleanly`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_checklist.py)
-- [`.bigbang/tests/test_checklist.py:test_modelo_vem_com_itens_a_definir`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_checklist.py)
+- [`.bigbang/tests/test_checklist.py:test_tudo_verificado`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_checklist.py)
+- [`.bigbang/tests/test_checklist.py:test_recusa_cada_caso`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_checklist.py)
+- [`.bigbang/tests/test_checklist.py:test_sem_arquivo`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_checklist.py)
+- [`.bigbang/tests/test_checklist.py:test_public_wiki_commands_are_never_executed`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_checklist.py)
+- [`.bigbang/tests/test_checklist.py:test_public_malformed_execution_contract_blocks_cleanly`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_checklist.py)
+- [`.bigbang/tests/test_checklist.py:test_modelo_vem_com_itens_a_definir`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_checklist.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/checklist.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/bb/checklist.py)
+- [`.bigbang/bb/checklist.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/checklist.py)

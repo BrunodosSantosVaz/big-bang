@@ -1,6 +1,6 @@
 # Contrato dos testes de aceite
 
-Funcionalidade `BB-F-001` · requisito `RF-BB-001` · versão documentada **2.0.0** · código `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`.
+Funcionalidade `BB-F-001` · requisito `RF-BB-001` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### acceptance.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/bb/acceptance.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/acceptance.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -52,17 +52,17 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_aceite.py:test_libera_so_as_marcas_da_tarefa_e_o_diff_passa_na_trava`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_marca_embutida_do_jest`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_pendentes`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_pr_de_teste_pode_acrescentar_mas_nao_alterar`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_tarefa_nao_pode_enfraquecer_nem_mexer_em_marca_alheia`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_bug_pode_acrescentar_regressao`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_teste_alterado_aprovado_libera`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
-- [`.bigbang/tests/test_aceite.py:test_sem_mudanca_em_aceite`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_libera_so_as_marcas_da_tarefa_e_o_diff_passa_na_trava`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_marca_embutida_do_jest`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_pendentes`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_pr_de_teste_pode_acrescentar_mas_nao_alterar`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_tarefa_nao_pode_enfraquecer_nem_mexer_em_marca_alheia`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_bug_pode_acrescentar_regressao`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_teste_alterado_aprovado_libera`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
+- [`.bigbang/tests/test_aceite.py:test_sem_mudanca_em_aceite`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_aceite.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/acceptance.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/bb/acceptance.py)
+- [`.bigbang/bb/acceptance.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/bb/acceptance.py)

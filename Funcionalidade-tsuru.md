@@ -1,6 +1,6 @@
 # Alvo Tsuru existente
 
-Funcionalidade `BB-F-044` · requisito `RF-BB-044` · versão documentada **2.0.0** · código `89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9`.
+Funcionalidade `BB-F-044` · requisito `RF-BB-044` · versão documentada **2.0.1** · código `85eb43ae2adbdaca8cc821b644318aa629c8e7e5`.
 
 ## Finalidade
 
@@ -40,11 +40,11 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### alvo.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/alvo.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/alvo.sh).
 
 ### tsuru.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/tsuru.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/tsuru.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -65,14 +65,14 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_tsuru_scripts.py:test_staging_failure_does_not_publish_or_scan`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_tsuru_scripts.py)
-- [`.bigbang/tests/test_tsuru_scripts.py:test_staging_success_keeps_migration_publication_health_scanner_order`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_tsuru_scripts.py)
-- [`.bigbang/tests/test_tsuru_scripts.py:test_rollback_reimports_release_without_migration`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_tsuru_scripts.py)
-- [`.bigbang/tests/test_tsuru_scripts.py:test_health_failure_is_bounded`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/tests/test_tsuru_scripts.py)
+- [`.bigbang/tests/test_tsuru_scripts.py:test_staging_failure_does_not_publish_or_scan`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_tsuru_scripts.py)
+- [`.bigbang/tests/test_tsuru_scripts.py:test_staging_success_keeps_migration_publication_health_scanner_order`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_tsuru_scripts.py)
+- [`.bigbang/tests/test_tsuru_scripts.py:test_rollback_reimports_release_without_migration`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_tsuru_scripts.py)
+- [`.bigbang/tests/test_tsuru_scripts.py:test_health_failure_is_bounded`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/tests/test_tsuru_scripts.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 ## Fontes rastreadas
 
-- [`.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/alvo.sh)
-- [`.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/tsuru.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/tsuru.py)
+- [`.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/alvo.sh)
+- [`.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/tsuru.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/85eb43ae2adbdaca8cc821b644318aa629c8e7e5/.bigbang/esteira/perfis/deploy/alvos/tsuru/scripts/tsuru.py)

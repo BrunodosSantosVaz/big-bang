@@ -93,3 +93,9 @@ anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang
 - Plataforma Node.js nativa é preparação separada do servidor; o alvo Tsuru entrega imagem OCI, sem upload de fontes.
 - AWS/paas, alvo personalizado e formatos de deploy `pacote`/`estatico` permanecem reservados.
 - Testes do adaptador não comprovam homologação de uma aplicação no Tsuru real; essa evidência pertence ao consumidor.
+
+## 2.0.1 · 09/10/2026
+
+- Detectar página/âncora ausente no destino externo de badges Markdown aninhados, mantendo a validação da imagem.
+- Documentar a ponte temporária necessária para atualizar validadores confiados anteriores à Wiki, seguida de remoção por PR sem desligar portões.
+- Regressão confirmada antes da correção; validação e release oficial são conferidas pela CI e pelo pacote publicado. Issue #213.

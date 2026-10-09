@@ -25,3 +25,9 @@ Social preview é preparado no design e conferido em criação/atualização: PN
 ## Critérios e conteúdo obrigatório
 
 Produto, planejamento, tecnologia, arquitetura, design, requisitos, fluxos funcionais, uso, referência técnica, segurança, operação e histórico possuem destino na Wiki. Conteúdo não aplicável deve ter motivo. O manifesto não deve aceitar ausência como N/A sem justificativa; funcionalidades planejadas não são registradas como entregues.
+
+## Bootstrap de validadores anteriores à Wiki
+
+O código confiado da branch de destino julga o PR, e versões anteriores à 2.0.0 leem RNs locais e tabela STACK. Preserve somente esses contratos efetivamente consumidos, com motivo concreto e temporário em arquivos_funcionais, enquanto atualiza o framework da branch confiada. A Wiki já é a fonte oficial. Depois, remova entradas e exceções em outra tarefa/PR com CI e revisão independente; a migração não está concluída até removê-las. Não desligue portões nem modifique aceites.
+
+Badges Markdown aninhados têm dois destinos: imagem e link externo do badge. O validador 2.0.1 confere ambos; páginas, imagens e âncoras internas ausentes impedem entrega. Links externos de outros sites exigem revisão factual separada.
