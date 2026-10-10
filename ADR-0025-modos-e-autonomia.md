@@ -3,7 +3,7 @@
 - **Situação:** aceita
 - **Data:** 2026-10-10
 - **Dono:** Bruno dos Santos Vaz (`BrunodosSantosVaz`)
-- Épico: #232; release: #220 (v3.0.0). Substitui a parte de modos do ADR-0017.
+- Decisão: #221 (E1); implementação: #232 (E12), pendente; release: #220 (v3.0.0).
 
 ## Contexto e problema
 
@@ -15,13 +15,27 @@ No modo autônomo, a IA conduz o trabalho de ponta a ponta sem aprovações repe
 ferro que proíbe publicar em produção sem a ordem do dono na conversa, e uma label nunca pode equivaler a
 autorização irrestrita.
 
+## Relação com o ADR-0017
+
+- **Continua valendo do ADR-0017:**
+  - testes escritos antes do código;
+  - execução seletiva dos afetados após o código, com suíte completa em mudança estrutural e major/minor;
+  - revisão independente por IA;
+  - reuso da CI do mesmo SHA na candidata;
+  - revisão humana quando pedida ou crítica.
+- **Muda na v3 (substitui o ADR-0017 nestes pontos):**
+  1. a IA trata reprovações comuns no Flash e chama o dono para as críticas;
+  2. a suíte completa roda antes da candidata, e a promoção do mesmo artefato para produção reaproveita o recibo
+     válido. Ela deixa de repetir a suíte completa em produção, como o ADR-0017 exigia. Integridade, configuração
+     e saúde continuam sempre conferidas;
+  3. o terceiro modo, `autonomous`, passa a existir.
+- O "processo leve" do framework, citado no ADR-0017, é substituído pela esteira própria (ADR-0022).
+
 ## Decisão e justificativa
 
 1. **`project.mode`** aceita `normal`, `flash` e `autonomous`. O legado `padrao` equivale a `normal`.
 2. **normal**: o dono decide nos portões, e a IA prepara e registra recibos.
-3. **flash** (ADR-0017 mantido): testes escritos antes, execução seletiva após o código e revisão independente por
-   IA. A IA trata reprovações comuns. A suíte completa roda antes da candidata, e a promoção do mesmo artefato
-   reaproveita o recibo válido.
+3. **flash**: o ADR-0017 com as mudanças da seção anterior.
 4. **autonomous** só funciona com um contrato versionado **`autonomy.toml`** em zona sensível, com revisão humana. O
    contrato define:
    - alvos;

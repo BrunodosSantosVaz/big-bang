@@ -3,7 +3,7 @@
 - **Situação:** aceita
 - **Data:** 2026-10-10
 - **Dono:** Bruno dos Santos Vaz (`BrunodosSantosVaz`)
-- Épico: #221; release: #220 (v3.0.0).
+- Decisão: #221 (E1); implementação: #224 (E4) e #228 (E8), pendente; release: #220 (v3.0.0).
 
 ## Contexto e problema
 
@@ -16,6 +16,16 @@ ao revisar o modelo de épico, disse:
 No modelo v2 o épico é uma **unidade de entrega com branch própria** (`epico/*`), o que gera branches longas,
 sincronizações por épico e conflitos. No mercado (Jira + Git Flow), o épico é um agrupador de tarefas.
 
+## Relação com decisões anteriores
+
+- **Substitui, como padrão da v3, o ADR-0003** (branch de épico; "a `develop` nunca contém código de artefato não
+  publicado") e **o ADR-0004** (release a partir da `main` com os épicos escolhidos). Os dois continuam valendo
+  para o modelo legado (`[workflow] model = "epic-branch"`) durante toda a v3.
+- **Complementa o ADR-0015** (release por sprint ou por épico): no modelo B, o escopo da release é a `develop`
+  cortada, e a escolha do que entra em produção é feita por feature flag.
+- **Substitui, para o próprio framework, o "processo leve"** registrado no ADR-0017: o framework passa a usar a
+  própria esteira.
+
 ## Decisão e justificativa
 
 1. **Modelo B (agrupador)** passa a ser o padrão da v3:
@@ -24,6 +34,9 @@ sincronizações por épico e conflitos. No mercado (Jira + Git Flow), o épico 
    - a release é cortada da `develop` (`release/x.y.z`), homologada sobre a candidata e promovida para a `main`.
    - **Feature flags** separam deploy de liberação: tudo o que muda o artefato e não foi homologado vai com a flag
      desligada. A release só admite testes de aceite pendentes de épicos com flag desligada.
+   - **Mudança sem release** (documentação, esteira) não avança mais a `main` até a `develop`, porque a `develop`
+     pode ter código não lançado. Ela sai de `maintenance/*` a partir da `main`, com o mesmo gate, e depois volta
+     para a `develop`.
 2. **O modelo atual (A, `epico/*`) fica como legado** durante toda a v3 (`[workflow] model = "epic-branch"`). A
    remoção só acontece numa v4, com nova migração.
 3. **O framework usa a própria esteira:**

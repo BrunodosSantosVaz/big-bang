@@ -3,7 +3,7 @@
 - **Situação:** aceita
 - **Data:** 2026-10-10
 - **Dono:** Bruno dos Santos Vaz (`BrunodosSantosVaz`)
-- Épico: #221; release: #220 (v3.0.0).
+- Decisão: #221 (E1); implementação: #225 (E5), #226 (E6) e #227 (E7), pendente; release: #220 (v3.0.0).
 
 ## Contexto e problema
 
@@ -12,15 +12,23 @@ separadas por campos ou labels, "desde que funcione no GitHub e que use o padrã
 potencial do GitHub". Projects de conta pessoal não emitem eventos de arraste, e a posse atual é otimista
 (comentário + releitura), sem exclusão real.
 
+## Relação com decisões anteriores
+
+- **Substitui, na v3, o protocolo otimista do ADR-0011** (label + comentário + releitura) pelas travas atômicas
+  deste ADR. O ADR-0011 continua valendo para projetos no modelo legado até migrarem.
+- Os três painéis do processo v2 continuam disponíveis como legado (`[board] model = "three-boards"`).
+
 ## Decisão e justificativa
 
 1. **Um Project por repositório** com o campo `Status` em quinze estados:
    - épico: Brainstorm, Backlog, Refinement, Prototyping, Ready, Selected, In Progress, QA, Releasing;
    - tarefa: Todo, Coding, In Review;
-   - comuns: Done, Rejected, Cancelled.
+   - bug (unidade de release que também carrega o próprio PR): Brainstorm, Backlog, Ready, Selected, Coding,
+     In Review, QA, Releasing;
+   - comuns aos três: Done, Rejected, Cancelled.
 
    Rotas por aplicabilidade:
-   - produto: `In Progress → QA → Releasing → Done`;
+   - produto: `In Progress → QA → Releasing → Done`, com a feature flag ligada no final;
    - docs ou operação: `In Progress → Releasing → Done`;
    - só repositório: `In Progress → Done`.
 

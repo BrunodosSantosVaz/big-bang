@@ -3,7 +3,7 @@
 - **Situação:** aceita
 - **Data:** 2026-10-10
 - **Dono:** Bruno dos Santos Vaz (`BrunodosSantosVaz`)
-- Épico: #223; release: #220 (v3.0.0).
+- Decisão: #221 (E1); implementação: #223 (E3), em andamento; release: #220 (v3.0.0).
 
 ## Contexto e problema
 
