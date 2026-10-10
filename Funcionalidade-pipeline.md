@@ -20,7 +20,7 @@ Interpretar campos de issues e títulos de PR; aplicar as invariantes do modelo;
 
 ## Validações
 
-Mudança incompatível, feat e manutenção determinam versões; promoção remove rc do nome mantendo os bytes; caminhos sensíveis exigem revisão. As branches de issue reconhecem também os prefixos da v3 (`test/`, `fix/`, `foundation/`, `maintenance/`).
+Mudança incompatível, feat e manutenção determinam versões; promoção remove rc do nome mantendo os bytes; caminhos sensíveis exigem revisão. As branches de issue reconhecem também os prefixos da v3 (`test/`, `fix/`, `foundation/`, `maintenance/`). No fluxo agrupador, `v3_branch_problem` confere nome e destino da branch e `v3_pr_rules` confere o PR (modo, marca própria, release sem trava de aceite, `no-release` e decisão de flag do épico).
 
 ## Alternativas e erros
 

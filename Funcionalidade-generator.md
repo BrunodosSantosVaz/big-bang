@@ -16,7 +16,7 @@ Repositório e raiz corretos, versão instalada e configuração compatível. Pa
 
 ## Fluxo principal
 
-Compor sempre, núcleo, perfil e alvo; calcular campos derivados; planejar diffs; escrever somente o plano autorizado.
+Compor sempre, núcleo, perfil e alvo; calcular campos derivados; planejar diffs; escrever somente o plano autorizado. Com `workflow.model = grouping`, o gerador usa a árvore da v3 (`pipeline/core` e `pipeline/profiles/<perfil>`, ver [BB-F-053](Funcionalidade-esteira-v3)) no lugar da esteira legada e o bloco de `pipeline/AGENTS.base.md` no AGENTS.md.
 
 ## Validações
 
