@@ -53,8 +53,8 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-047 | RF-BB-047 | [release-framework](Funcionalidade-release-framework) | 3 em `.bigbang/tests/test_release_framework.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 4 em `.bigbang/tests/test_skills.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `24f19ac8ad23e0307ce8797a264012fc0832bb2b` |
-| BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 68 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `24f19ac8ad23e0307ce8797a264012fc0832bb2b` |
-| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 33 em `.bigbang/tests/test_board_v3.py` | `24f19ac8ad23e0307ce8797a264012fc0832bb2b` |
+| BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `c6d33a1af7a6d30446bb253cd3f3f2591c82b461` |
+| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 38 em `.bigbang/tests/test_board_v3.py` | `c6d33a1af7a6d30446bb253cd3f3f2591c82b461` |
 
 ## Metodologia e limites
 
