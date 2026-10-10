@@ -1,6 +1,6 @@
 # Documentação canônica e publicação
 
-Funcionalidade `BB-F-010` · requisito `RF-BB-010` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
+Funcionalidade `BB-F-010` · requisito `RF-BB-010` · versão documentada **2.0.1** · código `7d7bd0cff62d5a12d897999b613b55a7cda21d38`.
 
 ## Finalidade
 
@@ -20,7 +20,7 @@ Conferir Wiki e Home, clonar nos metadados Git, resolver aliases, validar invent
 
 ## Validações
 
-Público usa SHA fixado; privado lê o caminho local. Prosa da Wiki nunca autoriza execução de comandos; fontes novas ou alteradas exigem documentação. Hashes de fontes identificam algoritmo sha256; alterar a fonte sem documentação correspondente bloqueia a entrega.
+Público usa SHA fixado; privado lê o caminho local. Prosa da Wiki nunca autoriza execução de comandos; fontes novas ou alteradas exigem documentação. Hashes de fontes identificam algoritmo sha256; alterar a fonte sem documentação correspondente bloqueia a entrega. A visibilidade e o repositório declarados são lidos do `bigbang.toml` em português ou em inglês (ADR-0024).
 
 ## Alternativas e erros
 
@@ -40,63 +40,65 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### documentation.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/documentation.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/bb/documentation.py).
 
 | Símbolo | Linha |
 | --- | --- |
 | `fail` | 23 |
 | `git` | 27 |
-| `is_public` | 41 |
-| `load` | 51 |
-| `safe_path` | 72 |
-| `page_path` | 84 |
-| `repository_state` | 90 |
-| `visibility_problems` | 96 |
-| `preflight` | 124 |
-| `cache_dir` | 137 |
-| `prepare` | 142 |
-| `checkout` | 158 |
-| `resolve` | 172 |
-| `read` | 181 |
-| `logical_files` | 188 |
-| `inventory` | 195 |
-| `_feature_problems` | 208 |
-| `_local_docs` | 254 |
-| `_wiki_problems` | 265 |
-| `validate` | 270 |
-| `publish` | 311 |
+| `_project_value` | 41 |
+| `is_public` | 50 |
+| `load` | 60 |
+| `safe_path` | 81 |
+| `page_path` | 93 |
+| `repository_state` | 99 |
+| `visibility_problems` | 105 |
+| `preflight` | 136 |
+| `cache_dir` | 149 |
+| `prepare` | 154 |
+| `checkout` | 170 |
+| `resolve` | 184 |
+| `read` | 193 |
+| `logical_files` | 200 |
+| `inventory` | 207 |
+| `_feature_problems` | 220 |
+| `_local_docs` | 266 |
+| `_wiki_problems` | 277 |
+| `validate` | 282 |
+| `publish` | 323 |
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_wiki.py:test_public_reads_pinned_wiki_without_legacy_file`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_private_reads_existing_file_and_does_not_access_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_public_repository_cannot_bypass_policy_with_private_config`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_private_repository_visibility_keeps_current_policy`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_complete_inventory_passes`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_invented_code_commit_is_rejected`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_absolute_links_to_own_wiki_are_checked`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_unlisted_manual_at_root_is_rejected`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_requirement_must_exist_in_actual_documentation`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_empty_functional_sections_do_not_prove_coverage`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_published_head_must_match_exact_reviewed_commit`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_public_stack_guard_uses_approved_table_from_wiki`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_business_rules_survive_migration_without_changing_acceptance_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_changed_behavior_without_doc_refresh_blocks_delivery`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_algorithm_tagged_source_hash_is_validated_and_tampering_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_missing_test_symbol_or_functional_flow_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_broken_image_wikilink_and_anchor_are_detected`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_local_system_docs_block_but_functional_contracts_remain`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_public_missing_manifest_fails_clearly`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_traversal_manifest_cannot_read_outside_wiki`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_uninitialized_wiki_does_not_modify_local_documents`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_publish_fast_forwards_and_rerun_is_idempotent`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
-- [`.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_public_reads_pinned_wiki_without_legacy_file`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_cli_proposal_review_and_publication_preserve_original_until_confirmed`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_private_reads_existing_file_and_does_not_access_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_public_repository_cannot_bypass_policy_with_private_config`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_private_repository_visibility_keeps_current_policy`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_complete_inventory_passes`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_invented_code_commit_is_rejected`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_absolute_links_to_own_wiki_are_checked`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_unlisted_manual_at_root_is_rejected`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_new_implemented_module_without_documentation_blocks_delivery`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_requirement_must_exist_in_actual_documentation`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_empty_functional_sections_do_not_prove_coverage`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_published_head_must_match_exact_reviewed_commit`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_public_stack_guard_uses_approved_table_from_wiki`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_business_rules_survive_migration_without_changing_acceptance_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_changed_behavior_without_doc_refresh_blocks_delivery`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_algorithm_tagged_source_hash_is_validated_and_tampering_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_missing_test_symbol_or_functional_flow_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_broken_image_wikilink_and_anchor_are_detected`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_local_system_docs_block_but_functional_contracts_remain`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_public_missing_manifest_fails_clearly`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_traversal_manifest_cannot_read_outside_wiki`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_uninitialized_wiki_does_not_modify_local_documents`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_publish_fast_forwards_and_rerun_is_idempotent`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_wiki.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
+
 ## Fontes rastreadas
 
-- [`.bigbang/bb/documentation.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/documentation.py)
+- [`.bigbang/bb/documentation.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/bb/documentation.py)
