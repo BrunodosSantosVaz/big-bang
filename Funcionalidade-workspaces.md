@@ -1,6 +1,6 @@
 # Isolamento das IAs
 
-Funcionalidade `BB-F-030` · requisito `RF-BB-030` · versão documentada **2.0.1** · código `4041f1c749e2fcd26da459f60b91a33f56bd15f6`.
+Funcionalidade `BB-F-030` · requisito `RF-BB-030` · versão documentada **2.0.1** · código `24f19ac8ad23e0307ce8797a264012fc0832bb2b`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### workspaces.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/workspaces.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/workspaces.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -53,26 +53,26 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_posse.py:test_assume_libera_e_preserva_historico`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_recusa_nome_issue_fechada_e_posse_existente`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_limite_e_comentario_sem_label_ainda_bloqueiam`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_recusa_bloqueio_mas_aceita_pr_de_teste_mesclado`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_outra_sessao_nao_libera`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_falha_na_confirmacao_remove_so_a_propria_marca`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_desempate_e_rollback_nao_apagam_label_do_mesmo_nome`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_comentario_de_terceiro_nao_e_posse`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_recusa_espera_zero`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_resposta_perdida_do_post_reconcilia_por_uuid`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_dois_processos_so_um_dono_e_uma_pasta`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_bug_ganha_a_branch_a_partir_da_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_falha_no_worktree_desfaz_a_posse`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_worktree_usa_avanco_remoto_e_recusa_divergencia`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_v3_kinds_find_the_test_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
-- [`.bigbang/tests/test_posse.py:test_v3_bug_gets_a_fix_branch_from_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_assume_libera_e_preserva_historico`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_recusa_nome_issue_fechada_e_posse_existente`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_limite_e_comentario_sem_label_ainda_bloqueiam`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_recusa_bloqueio_mas_aceita_pr_de_teste_mesclado`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_outra_sessao_nao_libera`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_falha_na_confirmacao_remove_so_a_propria_marca`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_desempate_e_rollback_nao_apagam_label_do_mesmo_nome`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_comentario_de_terceiro_nao_e_posse`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_recusa_espera_zero`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_resposta_perdida_do_post_reconcilia_por_uuid`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_dois_processos_so_um_dono_e_uma_pasta`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_bug_ganha_a_branch_a_partir_da_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_falha_no_worktree_desfaz_a_posse`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_worktree_usa_avanco_remoto_e_recusa_divergencia`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_v3_kinds_find_the_test_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
+- [`.bigbang/tests/test_posse.py:test_v3_bug_gets_a_fix_branch_from_main`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_posse.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/workspaces.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/workspaces.py)
+- [`.bigbang/bb/workspaces.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/workspaces.py)

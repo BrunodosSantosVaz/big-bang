@@ -1,6 +1,6 @@
 # Quadro único e controlador da v3
 
-Funcionalidade `BB-F-051` · requisito `RF-BB-051` · versão documentada **2.0.1** · código `4041f1c749e2fcd26da459f60b91a33f56bd15f6`.
+Funcionalidade `BB-F-051` · requisito `RF-BB-051` · versão documentada **2.0.1** · código `24f19ac8ad23e0307ce8797a264012fc0832bb2b`.
 
 ## Finalidade
 
@@ -20,7 +20,7 @@ bb board create cria ou completa o Project, liga ao repositório, cria os campos
 
 ## Validações
 
-Transição fora das regras, portão do dono sem decisão registrada, impedimento ativo ou retorno de Rejected diferente do registrado são recusados com o motivo; evento repetido com o mesmo identificador não grava nada novo; itens de outros repositórios no Project são ignorados. A identidade de quem roda o comando nunca aprova um portão (numa conta pessoal o dono e as IAs a compartilham): portão do dono exige a decisão registrada com `bb decision` — `approved:backlog`, `approved:refinement`, `approved:prototype`, `approved:selection`, `qa:approved`, `qa:rejected` (reprovação de QA) ou `approved:cancel` (cancelar épico). Os efeitos acontecem antes do recibo; as tentativas vêm dos recibos e, no limite, o cartão fica em Rejected com `blocked`.
+Transição fora das regras, portão do dono sem decisão registrada, impedimento ativo ou retorno de Rejected diferente do registrado são recusados com o motivo; evento repetido com o mesmo identificador não grava nada novo; itens de outros repositórios no Project são ignorados. A identidade de quem roda o comando nunca aprova um portão (numa conta pessoal o dono e as IAs a compartilham): portão do dono exige a decisão registrada com `bb decision` — `approved:backlog`, `approved:refinement`, `approved:prototype`, `approved:selection`, `qa:approved`, `qa:rejected` (reprovação de QA) ou `approved:cancel` (cancelar épico). Os efeitos acontecem antes do recibo; as tentativas vêm dos recibos e, no limite, o cartão fica em Rejected com `blocked`. Uma reprovação retira as decisões do dono da etapa de retorno em diante (refinamento, protótipo, seleção, QA): uma aprovação de um ciclo anterior nunca aprova o seguinte. O risco de QA e publicação vem dos arquivos dos PRs mesclados das sub-issues do épico; no Flash, um portão delegado pelo risco conta como aprovação.
 
 ## Alternativas e erros
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### board.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/board.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/board.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -53,27 +53,29 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 | `_label_value` | 131 |
 | `facts` | 137 |
 | `attempts` | 162 |
-| `_gate` | 167 |
-| `_approval_problems` | 173 |
-| `move` | 194 |
-| `_effects` | 240 |
-| `reconcile` | 255 |
-| `create_project` | 280 |
-| `ProjectGraphQL` | 312 |
-| `__init__` | 315 |
-| `_project` | 319 |
-| `_load_fields` | 332 |
-| `fields` | 343 |
-| `ensure_field` | 347 |
-| `_load_items` | 371 |
-| `items` | 398 |
-| `add` | 401 |
-| `set` | 412 |
-| `get` | 427 |
+| `_gate` | 176 |
+| `_epic_paths` | 182 |
+| `_gate_decision` | 198 |
+| `_approval_problems` | 211 |
+| `move` | 230 |
+| `_effects` | 278 |
+| `reconcile` | 297 |
+| `create_project` | 322 |
+| `ProjectGraphQL` | 354 |
+| `__init__` | 357 |
+| `_project` | 361 |
+| `_load_fields` | 374 |
+| `fields` | 385 |
+| `ensure_field` | 389 |
+| `_load_items` | 413 |
+| `items` | 440 |
+| `add` | 443 |
+| `set` | 454 |
+| `get` | 469 |
 
 ### controller.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/controller.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/controller.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -87,7 +89,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### flow_cli.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/flow_cli.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/flow_cli.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -103,42 +105,45 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_board_v3.py:test_catalog_covers_every_v3_label_the_rules_read`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_labels_command_is_idempotent`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_project_fields_and_fifteen_states`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_initial_state_by_kind`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_owner_moves_epic_through_planning_with_receipts_and_board`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_agent_cannot_pass_an_owner_gate_in_normal_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_claiming_to_be_the_owner_is_not_an_approval`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_flash_sensitive_refinement_goes_to_the_owner`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_qa_rejection_and_epic_cancellation_need_the_owner_decision`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_effects_happen_before_the_receipt`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_attempts_come_from_receipts_and_the_limit_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_agent_passes_common_gates_in_flash`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_decision_label_is_the_owner_approval`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_task_done_closes_the_issue_and_cancelled_is_not_planned`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_rejection_records_reason_label_and_return`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_replayed_event_writes_nothing_new`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_blocked_task_cannot_start`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_facts_from_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_new_issue_enters_the_board_in_its_initial_state`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_pr_lifecycle_moves_the_task_and_closes_it_on_merge`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_pr_closed_without_merge_goes_back_to_coding`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_foreign_branches_and_events_are_ignored`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_backlog_and_selection_decisions_advance_the_epic`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_merge_refused_keeps_the_claim`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_late_closed_event_of_a_reopened_pr_is_ignored`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_decision_label_advances_the_epic`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_schedule_reconciles_the_board_and_marks_stale_claims`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_fields_are_created_and_status_options_replaced_keeping_ids`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_set_values_by_type`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
-- [`.bigbang/tests/test_board_v3.py:test_items_of_other_repositories_are_ignored`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_catalog_covers_every_v3_label_the_rules_read`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_labels_command_is_idempotent`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_project_fields_and_fifteen_states`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_initial_state_by_kind`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_owner_moves_epic_through_planning_with_receipts_and_board`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_agent_cannot_pass_an_owner_gate_in_normal_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_claiming_to_be_the_owner_is_not_an_approval`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_flash_sensitive_refinement_goes_to_the_owner`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_qa_rejection_and_epic_cancellation_need_the_owner_decision`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_a_rejection_withdraws_the_decisions_from_the_return_stage_on`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_qa_and_publish_risk_come_from_the_changed_paths`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_effects_happen_before_the_receipt`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_attempts_come_from_receipts_and_the_limit_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_agent_passes_common_gates_in_flash`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_decision_label_is_the_owner_approval`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_task_done_closes_the_issue_and_cancelled_is_not_planned`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_rejection_records_reason_label_and_return`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_replayed_event_writes_nothing_new`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_blocked_task_cannot_start`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_facts_from_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_new_issue_enters_the_board_in_its_initial_state`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_pr_lifecycle_moves_the_task_and_closes_it_on_merge`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_pr_closed_without_merge_goes_back_to_coding`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_foreign_branches_and_events_are_ignored`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_backlog_and_selection_decisions_advance_the_epic`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_merge_refused_keeps_the_claim`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_retried_merge_event_releases_a_claim_left_behind`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_late_closed_event_of_a_reopened_pr_is_ignored`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_decision_label_advances_the_epic`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_schedule_reconciles_the_board_and_marks_stale_claims`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_fields_are_created_and_status_options_replaced_keeping_ids`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_set_values_by_type`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
+- [`.bigbang/tests/test_board_v3.py:test_items_of_other_repositories_are_ignored`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_board_v3.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/board.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/board.py)
-- [`.bigbang/bb/controller.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/controller.py)
-- [`.bigbang/bb/flow_cli.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/4041f1c749e2fcd26da459f60b91a33f56bd15f6/.bigbang/bb/flow_cli.py)
+- [`.bigbang/bb/board.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/board.py)
+- [`.bigbang/bb/controller.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/controller.py)
+- [`.bigbang/bb/flow_cli.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/flow_cli.py)
