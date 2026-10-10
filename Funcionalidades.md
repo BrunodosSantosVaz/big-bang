@@ -52,5 +52,6 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-046 — workflows-gerados](Funcionalidade-workflows-gerados)
 - [BB-F-047 — release-framework](Funcionalidade-release-framework)
 - [BB-F-048 — instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos)
+- [BB-F-049 — names](Funcionalidade-names)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)

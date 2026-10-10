@@ -1,0 +1,87 @@
+# Tabela de nomes da v3
+
+Funcionalidade `BB-F-049` · requisito `RF-BB-049` · versão documentada **2.0.1** · código `0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d`.
+
+## Finalidade
+
+Manter numa única tabela a correspondência entre os identificadores da v2, em português, e os da v3, em inglês, para que nenhum nome legado seja escrito em dois lugares e a atualização não quebre projetos existentes (ADR-0024).
+
+## Atores
+
+Módulos da CLI, leitura do bigbang.toml, decisões do dono, hooks do Claude Code e, nas próximas etapas, a esteira v3 e a migração guiada.
+
+## Pré-condições
+
+Nenhuma: o módulo é puro, não lê arquivos nem rede, e é importado pelo restante do pacote bb e pelos hooks.
+
+## Fluxo principal
+
+Consultar `key_to_v3`/`key_to_legacy` para chaves do bigbang.toml, `value_to_v3`/`value_to_legacy` para valores-identificadores, `cli_name`/`cli_option` para registrar comandos e opções com aliases, `label`/`label_dialect` para labels e as tabelas de branches, workflows, checks, ambiente, segredos e variáveis.
+
+## Validações
+
+Cada chave legada faz ida e volta; cada valor traduzido volta ao original; cada comando legado tem exatamente um nome v3; chaves só da v3 (`board.model`, `board.number`, `board.labels`, `workflow.model`) não têm nome legado.
+
+## Alternativas e erros
+
+Nome desconhecido volta sem tradução, para que a validação estrita do bigbang.toml ou do argparse aponte o erro com o nome que a pessoa escreveu; nada é inventado.
+
+## Permissões
+
+Nenhuma permissão é concedida: a tabela apenas traduz nomes, sem tocar em arquivos, labels ou no GitHub.
+
+## Resultados
+
+Configuração, CLI, decisões e hooks respondem nos dois idiomas com uma única fonte de verdade, base da migração por partes (`bb migrate config|labels|board|workflow`).
+
+## Referência da implementação
+
+Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares internos; não representam APIs públicas independentes.
+
+### names.py
+
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/bb/names.py).
+
+| Símbolo | Linha |
+| --- | --- |
+| `cli_name` | 100 |
+| `cli_option` | 106 |
+| `is_build_key` | 167 |
+| `key_to_v3` | 171 |
+| `key_to_legacy` | 180 |
+| `value_to_v3` | 198 |
+| `value_to_legacy` | 202 |
+| `label_dialect` | 210 |
+| `label` | 216 |
+
+
+## Cenários e rastreabilidade
+
+- [`.bigbang/tests/test_names_config.py:test_every_key_round_trips`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_values_round_trip`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_v3_only_keys_have_no_legacy_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_decision_labels_in_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_every_legacy_cli_command_has_one_v3_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_scenarios_translate_and_validate`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_both_files_load_into_the_same_views`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_v3_file_generates_exactly_the_expected_layer`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_get_answers_in_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_get_translates_plain_mappings`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_autonomous_mode_is_v3_only_and_reads_as_flash_in_the_legacy_view`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_mixed_file_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_errors_use_v3_names`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_legacy_values_are_refused_in_v3_files`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_single_board_needs_its_number_and_fills_the_legacy_view`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_workflow_model_values`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_already_v3_text_is_not_translated_again`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_config_get_in_both_languages_and_both_option_spellings`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_generate_and_verify_by_either_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_pipeline_subcommands_by_either_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_decision_labels_follow_the_project_label_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/tests/test_names_config.py)
+
+[Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
+
+
+## Fontes rastreadas
+
+- [`.bigbang/bb/names.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d/.bigbang/bb/names.py)

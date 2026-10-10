@@ -54,6 +54,7 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 | RF-BB-046 | Orquestrar eventos de CI, sprint, kanban, revisão, entrega, posse e recuperação pelos contratos do framework. | [BB-F-046](Funcionalidade-workflows-gerados) |
 | RF-BB-047 | Validar a fonte e distribuir pacote oficial com origem verificável e limpeza após sincronização. | [BB-F-047](Funcionalidade-release-framework) |
 | RF-BB-048 | Orientar Fundação, planejamento, execução, revisão, entrega e manutenção com contratos compartilhados entre as IAs. | [BB-F-048](Funcionalidade-instrucoes-e-modelos) |
+| RF-BB-049 | Traduzir em um único lugar todos os identificadores da v2 (português) para os da v3 (inglês), mantendo os da v2 como aliases. | [BB-F-049](Funcionalidade-names) |
 
 ## Requisitos não funcionais e regras
 
