@@ -55,5 +55,7 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-049 — names](Funcionalidade-names)
 - [BB-F-050 — nucleo-v3](Funcionalidade-nucleo-v3)
 - [BB-F-051 — quadro-unico](Funcionalidade-quadro-unico)
+- [BB-F-052 — fluxo-agrupador](Funcionalidade-fluxo-agrupador)
+- [BB-F-053 — esteira-v3](Funcionalidade-esteira-v3)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)

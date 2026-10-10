@@ -57,6 +57,8 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 | RF-BB-049 | Traduzir em um único lugar todos os identificadores da v2 (português) para os da v3 (inglês), mantendo os da v2 como aliases. | [BB-F-049](Funcionalidade-names) |
 | RF-BB-050 | Decidir transições do quadro único, aprovadores por modo, risco, recibos e travas atômicas por regras puras e testadas. | [BB-F-050](Funcionalidade-nucleo-v3) |
 | RF-BB-051 | Manter um único Project por repositório cujo estado de cada cartão vem dos recibos da issue, movido só por transições validadas e reconciliado contra movimentos manuais. | [BB-F-051](Funcionalidade-quadro-unico) |
+| RF-BB-052 | Entregar épicos agrupadores com tarefas na develop, release cortada da develop, feature flags e publicação do mesmo artefato homologado. | [BB-F-052](Funcionalidade-fluxo-agrupador) |
+| RF-BB-053 | Gerar para projetos no fluxo agrupador a esteira v3 com check único gate, controlador, botões e instruções da v3, sem misturar com a esteira legada. | [BB-F-053](Funcionalidade-esteira-v3) |
 
 ## Requisitos não funcionais e regras
 

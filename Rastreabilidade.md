@@ -16,13 +16,13 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-010 | RF-BB-010 | [documentation](Funcionalidade-documentation) | 25 em `.bigbang/tests/test_wiki.py` | `7d7bd0cff62d5a12d897999b613b55a7cda21d38` |
 | BB-F-011 | RF-BB-011 | [documentation_cli](Funcionalidade-documentation_cli) | 25 em `.bigbang/tests/test_wiki.py` | `0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d` |
 | BB-F-012 | RF-BB-012 | [errors](Funcionalidade-errors) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-013 | RF-BB-013 | [generator](Funcionalidade-generator) | 21 em `.bigbang/tests/test_bb_gerar.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
+| BB-F-013 | RF-BB-013 | [generator](Funcionalidade-generator) | 22 em `.bigbang/tests/test_bb_gerar.py`, `.bigbang/tests/test_grouping_v3.py` | `a60482e41f4c99e31b2e7611554fd0f7d7c923fc` |
 | BB-F-014 | RF-BB-014 | [github](Funcionalidade-github) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-015 | RF-BB-015 | [init](Funcionalidade-init) | 25 em `.bigbang/tests/test_bb_init.py`, `.bigbang/tests/test_launcher.py` | `0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d` |
 | BB-F-016 | RF-BB-016 | [ownership](Funcionalidade-ownership) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-018 | RF-BB-018 | [paths](Funcionalidade-paths) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-019 | RF-BB-019 | [pipeline](Funcionalidade-pipeline) | 29 em `.bigbang/tests/test_bb_esteira.py` | `7d7bd0cff62d5a12d897999b613b55a7cda21d38` |
+| BB-F-019 | RF-BB-019 | [pipeline](Funcionalidade-pipeline) | 29 em `.bigbang/tests/test_bb_esteira.py` | `a60482e41f4c99e31b2e7611554fd0f7d7c923fc` |
 | BB-F-020 | RF-BB-020 | [pipeline_cli](Funcionalidade-pipeline_cli) | 29 em `.bigbang/tests/test_bb_esteira.py` | `24f19ac8ad23e0307ce8797a264012fc0832bb2b` |
 | BB-F-021 | RF-BB-021 | [render](Funcionalidade-render) | 21 em `.bigbang/tests/test_bb_gerar.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-022 | RF-BB-022 | [stack_guard](Funcionalidade-stack_guard) | 14 em `.bigbang/tests/test_rastreio_guarda.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
@@ -53,8 +53,10 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-047 | RF-BB-047 | [release-framework](Funcionalidade-release-framework) | 3 em `.bigbang/tests/test_release_framework.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 4 em `.bigbang/tests/test_skills.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `24f19ac8ad23e0307ce8797a264012fc0832bb2b` |
-| BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `c6d33a1af7a6d30446bb253cd3f3f2591c82b461` |
-| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 38 em `.bigbang/tests/test_board_v3.py` | `c6d33a1af7a6d30446bb253cd3f3f2591c82b461` |
+| BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `a60482e41f4c99e31b2e7611554fd0f7d7c923fc` |
+| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 39 em `.bigbang/tests/test_board_v3.py` | `a60482e41f4c99e31b2e7611554fd0f7d7c923fc` |
+| BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 48 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `a60482e41f4c99e31b2e7611554fd0f7d7c923fc` |
+| BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `a60482e41f4c99e31b2e7611554fd0f7d7c923fc` |
 
 ## Metodologia e limites
 
