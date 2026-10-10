@@ -25,5 +25,9 @@ sistema ficam em `docs/decisoes/` do sistema, não aqui.
 | [0018](ADR-0018-alvo-tsuru) | Deploy no Tsuru existente com migração comprovada | aceita |
 | [0019](ADR-0019-tsuru-migracao-na-inicializacao) | Migração na inicialização com arquivo SQLite persistente | aceita |
 | [0020](ADR-0020-faxina-automatica) | Faxina automática com preservação de branches e encerramento estrito | aceita |
+| [0022](ADR-0022-esteira-propria-e-modelo-agrupador) | Esteira no próprio framework e épico como agrupador (v3) | aceita |
+| [0023](ADR-0023-quadro-unico-e-estado) | Quadro único, quinze estados, estado na issue e travas atômicas (v3) | aceita |
+| [0024](ADR-0024-identificadores-em-ingles) | Identificadores e CLI em inglês com aliases da v2 (v3) | aceita |
+| [0025](ADR-0025-modos-e-autonomia) | Modos normal, flash e autonomous com contrato (v3) | aceita |
 
 - [ADR-0021: Wiki e comunidade](ADR-0021-documentacao-publica-wiki)
