@@ -6,6 +6,13 @@
 
 ---
 
+> **Big Bang v3.0.0 em construção (issue #220).** As seções abaixo descrevem a versão publicada (2.0.1). As
+> decisões da v3 já aceitas estão nos ADRs [0022](ADR-0022-esteira-propria-e-modelo-agrupador) (esteira própria e
+> épico agrupador), [0023](ADR-0023-quadro-unico-e-estado) (quadro único, estados e travas),
+> [0024](ADR-0024-identificadores-em-ingles) (identificadores e CLI em inglês) e
+> [0025](ADR-0025-modos-e-autonomia) (modos e autonomia). Esta especificação será reescrita para a v3 na publicação,
+> sem anunciar antes recursos que ainda não existem.
+
 ## 0. Instruções para você, Claude Code
 
 ### 0.1 Sua missão
