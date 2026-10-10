@@ -1,5 +1,7 @@
 # ADR-0017: Modo Flash com testes escritos antes e execução seletiva
 
+> **Big Bang v3:** parte deste ADR foi substituída pelo [ADR-0025](ADR-0025-modos-e-autonomia) (reprovações comuns, promoção com recibo válido, modo autônomo).
+
 - **Situação:** aceita
 - **Data:** 2026-10-06
 - **Dono:** Bruno dos Santos Vaz (`BrunodosSantosVaz`)

@@ -15,7 +15,7 @@ sistema ficam em `docs/decisoes/` do sistema, não aqui.
 | [0008](ADR-0008-esteira-bash-e-bb) | Esteira: Bash orquestra, o `bb` decide | aceita |
 | [0009](ADR-0009-perfil-compilado) | Perfil compilado: candidata, promoção e correção | aceita |
 | [0010](ADR-0010-portoes-de-teste-revisao-e-seguranca) | Portões de testes, revisão e segurança | aceita |
-| [0011](ADR-0011-posses-e-concorrencia) | Posse de tarefas, isolamento e inatividade das IAs | aceita (legado na v3; ver 0023) |
+| [0011](ADR-0011-posses-e-concorrencia) | Posse de tarefas, isolamento e inatividade das IAs | aceita (substituído em parte por 0023: protocolo de posse) |
 | [0012](ADR-0012-skills-hooks-e-fundacao) | Skills, hooks e a montagem do GitHub na Fundação | aceita |
 | [0013](ADR-0013-perfil-deploy) | Perfil deploy e alvo vps-docker | aceita |
 | [0014](ADR-0014-pacote-e-atualizacao) | Pacote do framework e `bb atualizar` | aceita |

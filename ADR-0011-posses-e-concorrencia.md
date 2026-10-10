@@ -1,5 +1,7 @@
 # ADR-0011: Posse de tarefas, isolamento e inatividade das IAs
 
+> **Big Bang v3:** o protocolo otimista de posse é substituído pelas travas atômicas do [ADR-0023](ADR-0023-quadro-unico-e-estado); isolamento por worktree continua valendo.
+
 - **Situação:** aceita
 - **Data:** 2026-10-04
 - **Decisores:** Bruno dos Santos Vaz (decisões da especificação); Codex (implementação)

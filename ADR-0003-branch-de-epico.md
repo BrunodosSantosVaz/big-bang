@@ -1,5 +1,7 @@
 # ADR-0003: Branch de épico (`epico/*`)
 
+> **Big Bang v3:** no modelo padrão da v3 este ADR vale apenas para o legado (`epic-branch`); veja o [ADR-0022](ADR-0022-esteira-propria-e-modelo-agrupador).
+
 - **Situação:** aceita
 - **Data:** 2026-10-03
 - **Decisores:** Bruno dos Santos Vaz (dono); Claude Code

@@ -18,8 +18,8 @@ sincronizações por épico e conflitos. No mercado (Jira + Git Flow), o épico 
 
 ## Relação com decisões anteriores
 
-- **Substitui, como padrão da v3, o ADR-0003** (branch de épico; "a `develop` nunca contém código de artefato não
-  publicado") e **o ADR-0004** (release a partir da `main` com os épicos escolhidos). Os dois continuam valendo
+- **Substitui, como padrão da v3, o ADR-0003** (branch de épico; a `develop` nunca recebe código de artefato não
+  publicado) e **o ADR-0004** (release a partir da `main` com os épicos escolhidos). Os dois continuam valendo
   para o modelo legado (`[workflow] model = "epic-branch"`) durante toda a v3.
 - **Complementa o ADR-0015** (release por sprint ou por épico): no modelo B, o escopo da release é a `develop`
   cortada, e a escolha do que entra em produção é feita por feature flag.
@@ -37,6 +37,8 @@ sincronizações por épico e conflitos. No mercado (Jira + Git Flow), o épico 
    - **Mudança sem release** (documentação, esteira) não avança mais a `main` até a `develop`, porque a `develop`
      pode ter código não lançado. Ela sai de `maintenance/*` a partir da `main`, com o mesmo gate, e depois volta
      para a `develop`.
+   - **Correções** seguem como hoje: `fix/*` e `hotfix/*` nascem da `main` (a versão em produção), entram numa
+     release de correção e voltam para a `develop` depois da publicação.
 2. **O modelo atual (A, `epico/*`) fica como legado** durante toda a v3 (`[workflow] model = "epic-branch"`). A
    remoção só acontece numa v4, com nova migração.
 3. **O framework usa a própria esteira:**
