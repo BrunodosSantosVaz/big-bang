@@ -12,7 +12,7 @@ sistema ficam em `docs/decisoes/` do sistema, não aqui.
 | [0005](ADR-0005-skills-em-agents-e-claude) | Skills em `.agents/skills/`, com cópia em `.claude/skills/` | aceita |
 | [0006](ADR-0006-ci-do-framework) | CI do próprio Big Bang | aceita |
 | [0007](ADR-0007-gerador-e-verificador) | Como o gerador e o verificador funcionam | aceita |
-| [0008](ADR-0008-esteira-bash-e-bb) | Esteira: Bash orquestra, o `bb` decide | aceita |
+| [0008](ADR-0008-esteira-bash-e-bb) | Esteira: Bash orquestra, o `bb` decide | aceita (complementado por 0026 na v3) |
 | [0009](ADR-0009-perfil-compilado) | Perfil compilado: candidata, promoção e correção | aceita |
 | [0010](ADR-0010-portoes-de-teste-revisao-e-seguranca) | Portões de testes, revisão e segurança | aceita |
 | [0011](ADR-0011-posses-e-concorrencia) | Posse de tarefas, isolamento e inatividade das IAs | aceita (substituído em parte por 0023: protocolo de posse) |
@@ -30,4 +30,5 @@ sistema ficam em `docs/decisoes/` do sistema, não aqui.
 | [0023](ADR-0023-quadro-unico-e-estado) | Quadro único, quinze estados, estado na issue e travas atômicas (v3) | aceita |
 | [0024](ADR-0024-identificadores-em-ingles) | Identificadores e CLI em inglês com aliases da v2 (v3) | aceita |
 | [0025](ADR-0025-modos-e-autonomia) | Modos normal, flash e autonomous com contrato (v3) | aceita |
+| [0026](ADR-0026-orquestracao-em-python) | Orquestração da esteira v3 em Python com cliente GitHub injetável | aceita |
 

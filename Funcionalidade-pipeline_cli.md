@@ -1,6 +1,6 @@
 # Interface da esteira
 
-Funcionalidade `BB-F-020` · requisito `RF-BB-020` · versão documentada **2.0.1** · código `7d7bd0cff62d5a12d897999b613b55a7cda21d38`.
+Funcionalidade `BB-F-020` · requisito `RF-BB-020` · versão documentada **2.0.1** · código `244bda6b9f8245f36ada6aac503b1c4bc02a8fe2`.
 
 ## Finalidade
 
@@ -16,7 +16,7 @@ Repositório e raiz corretos, versão instalada e configuração compatível. Pa
 
 ## Fluxo principal
 
-Registrar subcomandos, ler entradas estruturadas e stdin, aplicar regras puras e relatar bloqueios; changelog público vira proposta Wiki. Os subcomandos têm nome em inglês (`form`, `ready`, `branch-rule`, `acceptance-lock`, `traceability`…) com o nome da v2 como alias, usados pelos scripts da esteira legada e da v3.
+Registrar subcomandos, ler entradas estruturadas e stdin, aplicar regras puras e relatar bloqueios; changelog público vira proposta Wiki. Os subcomandos têm nome em inglês (`form`, `ready`, `branch-rule`, `acceptance-lock`, `traceability`…) com o nome da v2 como alias, usados pelos scripts da esteira legada e da v3. Registra também os comandos v3 do quadro, do controlador e dos fluxos do modelo agrupador.
 
 ## Validações
 
@@ -40,74 +40,74 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### pipeline_cli.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/bb/pipeline_cli.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/bb/pipeline_cli.py).
 
 | Símbolo | Linha |
 | --- | --- |
 | `register` | 17 |
-| `_stdin` | 141 |
-| `_lines` | 145 |
-| `_form` | 149 |
-| `_ready` | 159 |
-| `_severity` | 167 |
-| `_tasks` | 174 |
-| `_dependencies` | 180 |
-| `_branch` | 186 |
-| `_branch_rule` | 191 |
-| `_title` | 199 |
-| `_version` | 207 |
-| `_changelog` | 215 |
-| `_artifact` | 242 |
-| `_sensitive` | 249 |
-| `_only_release` | 256 |
-| `_candidate_name` | 261 |
-| `_lock` | 267 |
-| `_pending` | 275 |
-| `_report` | 282 |
-| `_traceability` | 290 |
-| `_stack_guard` | 304 |
-| `_osv` | 309 |
-| `_rls` | 316 |
-| `_docs` | 329 |
-| `_community` | 356 |
-| `_write_version` | 371 |
+| `_stdin` | 144 |
+| `_lines` | 148 |
+| `_form` | 152 |
+| `_ready` | 162 |
+| `_severity` | 170 |
+| `_tasks` | 177 |
+| `_dependencies` | 183 |
+| `_branch` | 189 |
+| `_branch_rule` | 194 |
+| `_title` | 202 |
+| `_version` | 210 |
+| `_changelog` | 218 |
+| `_artifact` | 245 |
+| `_sensitive` | 252 |
+| `_only_release` | 259 |
+| `_candidate_name` | 264 |
+| `_lock` | 270 |
+| `_pending` | 278 |
+| `_report` | 285 |
+| `_traceability` | 293 |
+| `_stack_guard` | 307 |
+| `_osv` | 312 |
+| `_rls` | 319 |
+| `_docs` | 332 |
+| `_community` | 359 |
+| `_write_version` | 374 |
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_bb_esteira.py:test_respostas_viram_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_padroes_da_especificacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_edicao_so_aplica_o_que_mudou`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_dependencia_nao_cria_label_por_numero`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_severidade`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_epico_pronto`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_recusa_cada_falta`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_sensivel_com_stride_passa`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_tarefas_e_dependencias`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_slug`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_modelo_de_branches`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_issue_da_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_titulo_conventional`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_classificacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_versao_informada_confere`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_arquivo_de_versao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_secao_nova_com_rascunho`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_idempotente_e_arquivo_novo`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_so_manutencao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_artefato`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_zonas_sensiveis`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_retirada_do_decorador_da_propria_tarefa`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_test_failing_vira_test`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_qualquer_outra_mudanca_e_sensivel`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_matriz_com_runner_fixo`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_nomes_da_candidata_e_de_producao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_android`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_osv_so_alta_e_critica`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
-- [`.bigbang/tests/test_bb_esteira.py:test_tabelas_sem_rls`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_respostas_viram_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_padroes_da_especificacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_edicao_so_aplica_o_que_mudou`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_dependencia_nao_cria_label_por_numero`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_severidade`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_epico_pronto`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_recusa_cada_falta`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_sensivel_com_stride_passa`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_tarefas_e_dependencias`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_slug`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_modelo_de_branches`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_issue_da_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_titulo_conventional`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_classificacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_versao_informada_confere`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_arquivo_de_versao`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_secao_nova_com_rascunho`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_idempotente_e_arquivo_novo`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_so_manutencao`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_artefato`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_zonas_sensiveis`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_retirada_do_decorador_da_propria_tarefa`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_test_failing_vira_test`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_qualquer_outra_mudanca_e_sensivel`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_matriz_com_runner_fixo`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_nomes_da_candidata_e_de_producao`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_android`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_osv_so_alta_e_critica`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
+- [`.bigbang/tests/test_bb_esteira.py:test_tabelas_sem_rls`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/tests/test_bb_esteira.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/pipeline_cli.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/7d7bd0cff62d5a12d897999b613b55a7cda21d38/.bigbang/bb/pipeline_cli.py)
+- [`.bigbang/bb/pipeline_cli.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/244bda6b9f8245f36ada6aac503b1c4bc02a8fe2/.bigbang/bb/pipeline_cli.py)

@@ -55,6 +55,8 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 | RF-BB-047 | Validar a fonte e distribuir pacote oficial com origem verificável e limpeza após sincronização. | [BB-F-047](Funcionalidade-release-framework) |
 | RF-BB-048 | Orientar Fundação, planejamento, execução, revisão, entrega e manutenção com contratos compartilhados entre as IAs. | [BB-F-048](Funcionalidade-instrucoes-e-modelos) |
 | RF-BB-049 | Traduzir em um único lugar todos os identificadores da v2 (português) para os da v3 (inglês), mantendo os da v2 como aliases. | [BB-F-049](Funcionalidade-names) |
+| RF-BB-050 | Decidir transições do quadro único, aprovadores por modo, risco, recibos e travas atômicas por regras puras e testadas. | [BB-F-050](Funcionalidade-nucleo-v3) |
+| RF-BB-051 | Manter um único Project por repositório cujo estado de cada cartão vem dos recibos da issue, movido só por transições validadas e reconciliado contra movimentos manuais. | [BB-F-051](Funcionalidade-quadro-unico) |
 
 ## Requisitos não funcionais e regras
 

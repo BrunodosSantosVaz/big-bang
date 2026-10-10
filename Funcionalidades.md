@@ -53,5 +53,7 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-047 — release-framework](Funcionalidade-release-framework)
 - [BB-F-048 — instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos)
 - [BB-F-049 — names](Funcionalidade-names)
+- [BB-F-050 — nucleo-v3](Funcionalidade-nucleo-v3)
+- [BB-F-051 — quadro-unico](Funcionalidade-quadro-unico)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)
