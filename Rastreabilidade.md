@@ -59,7 +59,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 9 em `.bigbang/tests/test_skills_v3.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
-| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 40 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py`, `.bigbang/tests/test_framework_stack.py` | `f9832d9bff9df45ee56689171fd1f537a0e5e97d` |
+| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 34 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py`, `.bigbang/tests/test_framework_stack.py` | `0364cd70c4664e256d940a65382d431557a42740` |
 | BB-F-057 | RF-BB-057 | [migracao-v3](Funcionalidade-migracao-v3) | 35 em `.bigbang/tests/test_migrate_v3.py` | `919e50058d5f2c8aae2126963ca29369dee3eb6f` |
 
 ## Metodologia e limites
