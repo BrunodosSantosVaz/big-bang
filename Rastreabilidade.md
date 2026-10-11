@@ -58,7 +58,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 64 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
-| BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 7 em `.bigbang/tests/test_skills_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
+| BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 9 em `.bigbang/tests/test_skills_v3.py` | `11a6b6eae34c457de3d9410d518f3549c473c536` |
 
 ## Metodologia e limites
 
