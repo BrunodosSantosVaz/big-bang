@@ -18,7 +18,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-012 | RF-BB-012 | [errors](Funcionalidade-errors) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-013 | RF-BB-013 | [generator](Funcionalidade-generator) | 22 em `.bigbang/tests/test_bb_gerar.py`, `.bigbang/tests/test_grouping_v3.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
 | BB-F-014 | RF-BB-014 | [github](Funcionalidade-github) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-015 | RF-BB-015 | [init](Funcionalidade-init) | 27 em `.bigbang/tests/test_bb_init.py`, `.bigbang/tests/test_launcher.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
+| BB-F-015 | RF-BB-015 | [init](Funcionalidade-init) | 27 em `.bigbang/tests/test_bb_init.py`, `.bigbang/tests/test_launcher.py` | `f9c7bd1646109e479c8dcd72cf70f76135d7044a` |
 | BB-F-016 | RF-BB-016 | [ownership](Funcionalidade-ownership) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `b14db9b959cbcda561e8513f8fe749b26ace570a` |
 | BB-F-018 | RF-BB-018 | [paths](Funcionalidade-paths) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |

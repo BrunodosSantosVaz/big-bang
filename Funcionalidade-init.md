@@ -1,6 +1,6 @@
 # Fundação inicial
 
-Funcionalidade `BB-F-015` · requisito `RF-BB-015` · versão documentada **2.0.1** · código `4c10eb3217364a0e0688895ea8a3636896521dfb`.
+Funcionalidade `BB-F-015` · requisito `RF-BB-015` · versão documentada **3.0.0** · código `f9c7bd1646109e479c8dcd72cf70f76135d7044a`.
 
 ## Finalidade
 
@@ -16,7 +16,7 @@ Repositório e raiz corretos, versão instalada e configuração compatível. Pa
 
 ## Fluxo principal
 
-Validar opções e ambiente Python; para público conferir Wiki inicializada antes de mover arquivos; gerar configuração e README correspondente à visibilidade. Um sistema nasce copiando o template do framework: o `bb init` retira do `AGENTS.md` exatamente o trecho marcado entre `<!-- bigbang:framework:inicio -->` e `<!-- bigbang:framework:fim -->` (instruções exclusivas do próprio framework, como o modo e as prioridades dele) e preserva todo o restante da seção de projeto. O plano mostrado em `--simular` lista essa etapa. Desde a v3, o sistema nasce no fluxo agrupador (`--fluxo grouping`, padrão): `bigbang.toml` em inglês (ADR-0024), quadro único (`board.model = "single"`, número preenchido em F4), labels v3, `workflow.model = "grouping"` e a label `type:foundation` na issue de F0. `--modo` aceita `normal` (o antigo `padrao`), `flash` e `autonomous`; o autonomous só existe no fluxo v3. `--fluxo epic-branch` mantém o fluxo anterior, com o `bigbang.toml` em português e os três painéis.
+Validar opções e ambiente Python; para público conferir Wiki inicializada antes de mover arquivos; gerar configuração e README correspondente à visibilidade. Um sistema nasce copiando o template do framework: o `bb init` retira do `AGENTS.md` exatamente o trecho marcado entre `<!-- bigbang:framework:inicio -->` e `<!-- bigbang:framework:fim -->` (instruções exclusivas do próprio framework, como o modo e as prioridades dele) e preserva todo o restante da seção de projeto. O plano mostrado em `--simular` lista essa etapa. Desde a v3, o sistema nasce no fluxo agrupador (`--fluxo grouping`, padrão): `bigbang.toml` em inglês (ADR-0024), quadro único (`board.model = "single"`, número preenchido em F4), labels v3, `workflow.model = "grouping"` e a label `type:foundation` na issue de F0. `--modo` aceita `normal` (o antigo `padrao`), `flash` e `autonomous`; o autonomous só existe no fluxo v3. O `bb init` remove também `.bigbang-framework.toml` e `.bigbang-producao.json`, arquivos só do framework (o segundo é o contrato de produção do framework, que isentaria o sistema de provar o checklist). `--fluxo epic-branch` mantém o fluxo anterior, com o `bigbang.toml` em português e os três painéis.
 
 ## Validações
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### init.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/bb/init.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/bb/init.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -54,45 +54,45 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 | `grouping_text` | 139 |
 | `plan_steps` | 159 |
 | `run` | 180 |
-| `_drop_framework_project_section` | 231 |
-| `_license_text` | 243 |
-| `_github_steps` | 253 |
+| `_drop_framework_project_section` | 232 |
+| `_license_text` | 244 |
+| `_github_steps` | 254 |
 | `keep_comment_column` | 69 |
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_bb_init.py:test_privado`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_retira_so_o_trecho_exclusivo_do_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_simulacao_mostra_a_retirada_do_trecho_do_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_sem_marcador_a_secao_do_projeto_fica_intacta`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_publico_cria_licenca_do_sistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_publico_sem_licenca`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_nao_roda_duas_vezes`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_issue_de_f0_existente_nao_duplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_falha_no_github_nao_altera_arquivos`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_simular_nao_faz_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_sem_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_slug`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_set_value_mantem_comentario_e_secao`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_set_value_mantem_a_coluna_do_comentario`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_sem_python`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_python_antigo`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_bb_init.py:test_python_certo`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_init.py)
-- [`.bigbang/tests/test_launcher.py:test_template_is_not_founded`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_template_ships_only_guarded_framework_workflows`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_guard_check_rejects_unguarded_jobs`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_every_root_entry_has_a_foundation_decision`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_private_default_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_private_flash_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_autonomous_mode_needs_the_v3_workflow`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_previous_workflow_stays_available`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_public_gets_its_own_manifest`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
-- [`.bigbang/tests/test_launcher.py:test_compiled_profile_after_f2`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_bb_init.py:test_privado`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_retira_so_o_trecho_exclusivo_do_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_simulacao_mostra_a_retirada_do_trecho_do_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_sem_marcador_a_secao_do_projeto_fica_intacta`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_publico_cria_licenca_do_sistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_publico_sem_licenca`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_nao_roda_duas_vezes`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_issue_de_f0_existente_nao_duplica`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_falha_no_github_nao_altera_arquivos`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_simular_nao_faz_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_sem_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_slug`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_set_value_mantem_comentario_e_secao`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_set_value_mantem_a_coluna_do_comentario`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_sem_python`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_python_antigo`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_bb_init.py:test_python_certo`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_bb_init.py)
+- [`.bigbang/tests/test_launcher.py:test_template_is_not_founded`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_template_ships_only_guarded_framework_workflows`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_guard_check_rejects_unguarded_jobs`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_every_root_entry_has_a_foundation_decision`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_private_default_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_private_flash_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_autonomous_mode_needs_the_v3_workflow`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_previous_workflow_stays_available`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_public_gets_its_own_manifest`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
+- [`.bigbang/tests/test_launcher.py:test_compiled_profile_after_f2`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/tests/test_launcher.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/init.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/bb/init.py)
+- [`.bigbang/bb/init.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9c7bd1646109e479c8dcd72cf70f76135d7044a/.bigbang/bb/init.py)
