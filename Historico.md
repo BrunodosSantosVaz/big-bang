@@ -19,3 +19,7 @@
 - [piloto-screenfakecam](Historico-bigbang-docs-piloto-screenfakecam)
 - [release-1.5.0](Historico-bigbang-docs-release-1-5-0)
 - [2026-10-07-entrega-flash-tsuru](Historico-docs-relatorios-2026-10-07-entrega-flash-tsuru)
+
+## Correção pendente de distribuição — #292
+
+A [migração guiada](Funcionalidade-migracao-v3) remove agora todas as linhas da citação herdada do framework em AGENTS.md, preservando as seções do projeto. A regressão foi encontrada no piloto snake-3310 e corrigida em PR para develop, com teste antes do código. A versão continua 3.0.0; publicação de 3.0.1 e retomada do piloto dependem do dono.
