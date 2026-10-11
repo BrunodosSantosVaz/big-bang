@@ -20,7 +20,7 @@ Resolver o destino, gravar rascunho local, enviar a branch bigbang/proposta-ISSU
 
 ## Validações
 
-A proposta pertence à Wiki do próprio projeto; nome de página e caminhos são seguros; publicar não usa force.
+A proposta pertence à Wiki do próprio projeto; nome de página e caminhos são seguros; publicar não usa force. O inventário usa o mesmo digest normalizado da validação para os carimbos `Big Bang vX.Y.Z`.
 
 ## Alternativas e erros
 

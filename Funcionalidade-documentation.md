@@ -22,7 +22,9 @@ Conferir Wiki e Home, clonar nos metadados Git, resolver aliases, validar invent
 
 O inventário comum considera arquivos rastreados. O preparo de versão solicita também arquivos não rastreados de todas as raízes declaradas, respeitando as exclusões documentais e o ignore do Git; a integridade da camada .bigbang continua conferida separadamente.
 
-Público usa SHA fixado; privado lê o caminho local. Prosa da Wiki nunca autoriza execução de comandos; fontes novas ou alteradas exigem documentação. Hashes de fontes identificam algoritmo sha256; alterar a fonte sem documentação correspondente bloqueia a entrega. A visibilidade e o repositório declarados são lidos do `bigbang.toml` em português ou em inglês (ADR-0024).
+Público usa SHA fixado; privado lê o caminho local. Prosa da Wiki nunca autoriza execução de comandos; fontes novas ou alteradas exigem documentação. Hashes de fontes identificam algoritmo sha256; alterar a fonte sem documentação correspondente bloqueia a entrega.
+
+Nos arquivos gerados, o carimbo `Big Bang vX.Y.Z` é normalizado antes do hash. Durante uma atualização, o manifesto público só é migrado se trocar o carimbo novo pelo anterior reproduzir exatamente o hash registrado; qualquer mudança adicional permanece desatualizada e bloqueia a entrega. A visibilidade e o repositório declarados são lidos do `bigbang.toml` em português ou em inglês (ADR-0024).
 
 ## Alternativas e erros
 
@@ -88,6 +90,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.bigbang/tests/test_wiki.py:test_public_stack_guard_uses_approved_table_from_wiki`](https://github.com/BrunodosSantosVaz/big-bang/blob/26511b9bd8d1decf60f043bfdf73a4a16cddb085/.bigbang/tests/test_wiki.py)
 - [`.bigbang/tests/test_wiki.py:test_business_rules_survive_migration_without_changing_acceptance_tests`](https://github.com/BrunodosSantosVaz/big-bang/blob/26511b9bd8d1decf60f043bfdf73a4a16cddb085/.bigbang/tests/test_wiki.py)
 - [`.bigbang/tests/test_wiki.py:test_changed_behavior_without_doc_refresh_blocks_delivery`](https://github.com/BrunodosSantosVaz/big-bang/blob/26511b9bd8d1decf60f043bfdf73a4a16cddb085/.bigbang/tests/test_wiki.py)
+- [`.bigbang/tests/test_wiki.py:test_framework_version_stamp_does_not_invalidate_public_documentation`](https://github.com/BrunodosSantosVaz/big-bang/.bigbang/tests/test_wiki.py)
 - [`.bigbang/tests/test_wiki.py:test_algorithm_tagged_source_hash_is_validated_and_tampering_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/26511b9bd8d1decf60f043bfdf73a4a16cddb085/.bigbang/tests/test_wiki.py)
 - [`.bigbang/tests/test_wiki.py:test_missing_test_symbol_or_functional_flow_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/26511b9bd8d1decf60f043bfdf73a4a16cddb085/.bigbang/tests/test_wiki.py)
 - [`.bigbang/tests/test_wiki.py:test_broken_image_wikilink_and_anchor_are_detected`](https://github.com/BrunodosSantosVaz/big-bang/blob/26511b9bd8d1decf60f043bfdf73a4a16cddb085/.bigbang/tests/test_wiki.py)

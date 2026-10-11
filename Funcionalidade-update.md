@@ -16,11 +16,11 @@ Repositório e raiz corretos, versão instalada e configuração compatível. Pa
 
 ## Fluxo principal
 
-Baixar pacote e hash da origem, verificar proveniência, mostrar migrações, confirmar passos autorizados, substituir camada e gerar e verificar com a nova versão.
+Baixar pacote e hash da origem, verificar proveniência, mostrar migrações, confirmar passos autorizados, substituir camada e gerar com a nova versão. Em projeto público, migrar apenas hashes documentais cuja única mudança comprovada seja o carimbo da versão; depois verificar e abrir o PR.
 
 ## Validações
 
-bigbang.toml do projeto permanece salvo e só o campo da versão é atualizado; atualização sai de develop em framework/vX.Y.Z. A versão é gravada no idioma do arquivo: `bigbang.versao` num arquivo legado, `bigbang.version` num arquivo v3.
+bigbang.toml do projeto permanece salvo e só o campo da versão é atualizado; atualização sai de develop em framework/vX.Y.Z. A versão é gravada no idioma do arquivo: `bigbang.versao` num arquivo legado, `bigbang.version` num arquivo v3. A migração de hash público exige que substituir `Big Bang v<novo>` por `Big Bang v<anterior>` reproduza o hash registrado; alteração funcional junto ao carimbo continua inválida.
 
 ## Alternativas e erros
 
