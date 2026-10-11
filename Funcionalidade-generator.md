@@ -1,6 +1,6 @@
 # Geração por composição
 
-Funcionalidade `BB-F-013` · requisito `RF-BB-013` · versão documentada **2.0.1** · código `7163744dd11c0c379404a8be797e6c3bf406da39`.
+Funcionalidade `BB-F-013` · requisito `RF-BB-013` · versão documentada **2.0.1** · código `f13504cd94af0dd02d916760efbb88eb3fe72a4f`.
 
 ## Finalidade
 
@@ -40,63 +40,64 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### generator.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/bb/generator.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/bb/generator.py).
 
 | Símbolo | Linha |
 | --- | --- |
-| `Plan` | 35 |
-| `pipeline_installed` | 49 |
-| `initial_context` | 57 |
-| `dependabot_entries` | 65 |
-| `with_computed` | 82 |
-| `build_plan` | 123 |
-| `is_v3_pipeline` | 148 |
-| `_layers` | 153 |
-| `_walk` | 169 |
-| `_add_tree` | 177 |
-| `_add_skills` | 189 |
-| `agents_block` | 210 |
-| `_add_agents_md` | 218 |
-| `stack_block` | 233 |
-| `_add_stack_md` | 247 |
-| `_generated_candidates` | 261 |
-| `_text_has_notice` | 290 |
-| `changes` | 297 |
-| `diff` | 310 |
-| `apply` | 317 |
-| `_remove_empty_parents` | 329 |
-| `__init__` | 38 |
-| `add` | 44 |
+| `Plan` | 34 |
+| `pipeline_installed` | 48 |
+| `initial_context` | 56 |
+| `dependabot_entries` | 64 |
+| `with_computed` | 81 |
+| `build_plan` | 118 |
+| `framework_plan` | 146 |
+| `is_v3_pipeline` | 197 |
+| `_layers` | 202 |
+| `_walk` | 218 |
+| `_add_tree` | 226 |
+| `_add_skills` | 238 |
+| `agents_block` | 250 |
+| `_add_agents_md` | 258 |
+| `stack_block` | 273 |
+| `_add_stack_md` | 287 |
+| `_generated_candidates` | 301 |
+| `_text_has_notice` | 330 |
+| `changes` | 337 |
+| `diff` | 350 |
+| `apply` | 357 |
+| `_remove_empty_parents` | 369 |
+| `__init__` | 37 |
+| `add` | 43 |
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_bb_gerar.py:test_antes_da_fundacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_esteira_exige_fundacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_skills_em_duas_copias_iguais_com_aviso_depois_do_cabecalho`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_composicao_deploy_vps_docker`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_composicao_compilado_sem_alvo`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_troca_de_alvo_remove_e_cria`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_segunda_geracao_nao_muda_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_remove_ci_do_framework_ao_instalar_a_esteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_nao_toca_arquivos_do_projeto`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_bloco_inserido_em_agents_md_existente`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_dois_blocos_no_agents_md`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_bloco_do_stack_md`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_camada_sempre_nao_escreve_em_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_skill_sem_prefixo_bb`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_simular_nao_grava`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_marcadores`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_expressao_do_github_actions_nao_e_marcador`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_marcador_sem_valor`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_aviso_por_tipo`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_reconhece_aviso`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_bb_gerar.py:test_template_em_dia`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_bb_gerar.py)
-- [`.bigbang/tests/test_grouping_v3.py:test_v3_tree_is_generated_and_verified`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_grouping_v3.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_antes_da_fundacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_esteira_exige_fundacao`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_skills_em_duas_copias_iguais_com_aviso_depois_do_cabecalho`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_composicao_deploy_vps_docker`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_composicao_compilado_sem_alvo`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_troca_de_alvo_remove_e_cria`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_segunda_geracao_nao_muda_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_remove_ci_do_framework_ao_instalar_a_esteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_nao_toca_arquivos_do_projeto`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_bloco_inserido_em_agents_md_existente`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_dois_blocos_no_agents_md`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_bloco_do_stack_md`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_camada_sempre_nao_escreve_em_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_skill_sem_prefixo_bb`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_simular_nao_grava`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_marcadores`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_expressao_do_github_actions_nao_e_marcador`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_marcador_sem_valor`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_aviso_por_tipo`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_reconhece_aviso`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_bb_gerar.py:test_template_em_dia`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_bb_gerar.py)
+- [`.bigbang/tests/test_grouping_v3.py:test_v3_tree_is_generated_and_verified`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/tests/test_grouping_v3.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/generator.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/bb/generator.py)
+- [`.bigbang/bb/generator.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/f13504cd94af0dd02d916760efbb88eb3fe72a4f/.bigbang/bb/generator.py)
