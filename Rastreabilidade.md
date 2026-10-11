@@ -53,10 +53,10 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-047 | RF-BB-047 | [release-framework](Funcionalidade-release-framework) | 3 em `.bigbang/tests/test_release_framework.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 4 em `.bigbang/tests/test_skills.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `24f19ac8ad23e0307ce8797a264012fc0832bb2b` |
-| BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `28ed345d07e90fd7c9fa1d0df5d2c43fa535feae` |
-| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 41 em `.bigbang/tests/test_board_v3.py` | `28ed345d07e90fd7c9fa1d0df5d2c43fa535feae` |
-| BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 48 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `28ed345d07e90fd7c9fa1d0df5d2c43fa535feae` |
-| BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `2a07486b53be8280957e4e037e2694377a545ce1` |
+| BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `db8f330ae71e70d5b4eddf517cf6649a94b4f908` |
+| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 44 em `.bigbang/tests/test_board_v3.py` | `db8f330ae71e70d5b4eddf517cf6649a94b4f908` |
+| BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 58 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `db8f330ae71e70d5b4eddf517cf6649a94b4f908` |
+| BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `db8f330ae71e70d5b4eddf517cf6649a94b4f908` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 17 em `.bigbang/tests/test_autonomy_v3.py` | `28ed345d07e90fd7c9fa1d0df5d2c43fa535feae` |
 
 ## Metodologia e limites
