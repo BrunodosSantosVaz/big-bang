@@ -54,7 +54,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 5 em `.bigbang/tests/test_skills.py` | `73aeb15734aada45ef9bed3537d704c9e96b993d` |
 | BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `919e50058d5f2c8aae2126963ca29369dee3eb6f` |
 | BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
-| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 58 em `.bigbang/tests/test_board_v3.py`, `.bigbang/tests/test_framework_stack.py` | `f9832d9bff9df45ee56689171fd1f537a0e5e97d` |
+| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 59 em `.bigbang/tests/test_board_v3.py`, `.bigbang/tests/test_framework_stack.py` | `57e319627957e7817bb558990c25a864a00c5563` |
 | BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 64 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `024f6cc9d1331fd17408c0acf925f200a9a891fc` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
