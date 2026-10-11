@@ -59,7 +59,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 9 em `.bigbang/tests/test_skills_v3.py` | `b114d2d076f74e364df290e3cae40f55e22495f1` |
-| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 26 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py` | `b114d2d076f74e364df290e3cae40f55e22495f1` |
+| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 26 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py` | `e11df5142759ba88b8c270a7a97a407b0ffe10ed` |
 
 ## Metodologia e limites
 
