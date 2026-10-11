@@ -78,7 +78,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### deploy_catalog.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/bb/deploy_catalog.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/bb/deploy_catalog.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -100,39 +100,39 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### artefato.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/artefatos/estatico/artefato.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/artefatos/estatico/artefato.toml).
 
 ### artefato.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/artefatos/imagem/artefato.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/artefatos/imagem/artefato.toml).
 
 ### artefato.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/artefatos/pacote/artefato.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/artefatos/pacote/artefato.toml).
 
 ### alvo.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/aws/alvo.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/aws/alvo.toml).
 
 ### alvo.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/paas/alvo.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/paas/alvo.toml).
 
 ### alvo.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml).
 
 ### alvo.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml).
 
 ### alvo.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml).
 
 ### config.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/bb/config.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/bb/config.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -162,7 +162,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### names.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/bb/names.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/bb/names.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -178,63 +178,64 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/README.md).
 
 ### alvo.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh).
 
 ### promover.sh
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/scripts/promover.sh).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/scripts/promover.sh).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_deploy_catalog.py:test_configuracao_atual_resolve_imagem_sem_chave_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_novo_alvo_sem_editar_enum_ou_nucleo`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_formato_tem_sua_camada_antes_do_alvo`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_alvo_desconhecido_ou_reservado_nao_grava_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_adaptador_sem_script_e_recusado_antes_de_gerar`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_artefato_reservado_ou_desconhecido_e_recusado`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_capacidade_incompativel_e_recusada`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_artefato_sem_script_de_promocao_e_recusado`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_formato_por_hashes_nao_e_entregue_pela_esteira_de_imagens`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_verificar_detecta_contrato_invalido_no_template`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_contrato_invalido_e_recusado`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_nao_le_script_por_link_fora_do_adaptador`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_nome_nao_escapa_do_catalogo`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_catalogo_funciona_antes_da_fundacao_e_nao_escreve`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_catalogo_exibe_adaptador_quebrado_e_sai_com_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_troca_de_alvo_remove_arquivo_obsoleto`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_compilado_nao_depende_de_catalogo_deploy`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_catalog.py:test_esquema_recusa_injecao_em_seletores`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_catalog.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_custom_scripts_are_required_before_generation`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_custom_script_paths_cannot_escape_project_or_enter_bigbang`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_custom_script_symlink_cannot_escape_project`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_custom_target_is_generated_with_only_declared_credentials`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_staging_runs_migration_before_publish_and_health`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_migration_failure_stops_staging_before_publish`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_mutable_image_reference_is_rejected_before_script_execution`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_production_health_failure_stops_release_creation`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
-- [`.bigbang/tests/test_deploy_custom.py:test_rollback_uses_release_manifest_and_never_runs_migration`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_configuracao_atual_resolve_imagem_sem_chave_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_novo_alvo_sem_editar_enum_ou_nucleo`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_formato_tem_sua_camada_antes_do_alvo`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_alvo_desconhecido_ou_reservado_nao_grava_nada`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_adaptador_sem_script_e_recusado_antes_de_gerar`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_artefato_reservado_ou_desconhecido_e_recusado`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_capacidade_incompativel_e_recusada`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_artefato_sem_script_de_promocao_e_recusado`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_formato_por_hashes_nao_e_entregue_pela_esteira_de_imagens`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_verificar_detecta_contrato_invalido_no_template`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_contrato_invalido_e_recusado`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_nao_le_script_por_link_fora_do_adaptador`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_nome_nao_escapa_do_catalogo`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_catalogo_funciona_antes_da_fundacao_e_nao_escreve`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_catalogo_exibe_adaptador_quebrado_e_sai_com_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_troca_de_alvo_remove_arquivo_obsoleto`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_compilado_nao_depende_de_catalogo_deploy`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_catalog.py:test_esquema_recusa_injecao_em_seletores`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_catalog.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_custom_scripts_are_required_before_generation`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_custom_script_paths_cannot_escape_project_or_enter_bigbang`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_custom_script_symlink_cannot_escape_project`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_custom_target_is_generated_with_only_declared_credentials`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_staging_runs_migration_before_publish_and_health`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_migration_failure_stops_staging_before_publish`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_publish_failure_stops_staging_before_health`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_mutable_image_reference_is_rejected_before_script_execution`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_production_health_failure_stops_release_creation`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
+- [`.bigbang/tests/test_deploy_custom.py:test_rollback_uses_release_manifest_and_never_runs_migration`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/tests/test_deploy_custom.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/deploy_catalog.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/bb/deploy_catalog.py)
-- [`.bigbang/esteira/perfis/deploy/artefatos/estatico/artefato.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/artefatos/estatico/artefato.toml)
-- [`.bigbang/esteira/perfis/deploy/artefatos/imagem/artefato.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/artefatos/imagem/artefato.toml)
-- [`.bigbang/esteira/perfis/deploy/artefatos/pacote/artefato.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/artefatos/pacote/artefato.toml)
-- [`.bigbang/esteira/perfis/deploy/alvos/aws/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/aws/alvo.toml)
-- [`.bigbang/esteira/perfis/deploy/alvos/paas/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/paas/alvo.toml)
-- [`.bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml)
-- [`.bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml)
-- [`.bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml)
-- [`.bigbang/bb/config.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/bb/config.py)
-- [`.bigbang/bb/names.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/bb/names.py)
-- [`.bigbang/esteira/perfis/deploy/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/README.md)
-- [`.bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh)
-- [`.bigbang/esteira/perfis/deploy/scripts/promover.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/dc78d7b8952f94d8852bad5eca879bbba26c85e7/.bigbang/esteira/perfis/deploy/scripts/promover.sh)
+- [`.bigbang/bb/deploy_catalog.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/bb/deploy_catalog.py)
+- [`.bigbang/esteira/perfis/deploy/artefatos/estatico/artefato.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/artefatos/estatico/artefato.toml)
+- [`.bigbang/esteira/perfis/deploy/artefatos/imagem/artefato.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/artefatos/imagem/artefato.toml)
+- [`.bigbang/esteira/perfis/deploy/artefatos/pacote/artefato.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/artefatos/pacote/artefato.toml)
+- [`.bigbang/esteira/perfis/deploy/alvos/aws/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/aws/alvo.toml)
+- [`.bigbang/esteira/perfis/deploy/alvos/paas/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/paas/alvo.toml)
+- [`.bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml)
+- [`.bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml)
+- [`.bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml)
+- [`.bigbang/bb/config.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/bb/config.py)
+- [`.bigbang/bb/names.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/bb/names.py)
+- [`.bigbang/esteira/perfis/deploy/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/README.md)
+- [`.bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh)
+- [`.bigbang/esteira/perfis/deploy/scripts/promover.sh`](https://github.com/BrunodosSantosVaz/big-bang/blob/653c9d162086af0cdd73868b3491ce7f0ae4104a/.bigbang/esteira/perfis/deploy/scripts/promover.sh)
