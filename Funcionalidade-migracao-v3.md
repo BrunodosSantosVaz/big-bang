@@ -1,6 +1,6 @@
 # Migração guiada para a v3
 
-Funcionalidade `BB-F-057` · requisito `RF-BB-057` · versão documentada **2.0.1** · código `84aa7291d1b0d04e9961fddbd9c004a36f21314b`.
+Funcionalidade `BB-F-057` · requisito `RF-BB-057` · versão documentada **2.0.1** · código `567df87e62c6a84e03d32c57c302cf0b331f0655`.
 
 ## Finalidade
 
@@ -23,11 +23,11 @@ Framework atualizado; cópia protegida da configuração e do AGENTS.md; acesso 
 
 ## Validações
 
-A ordem é conferida pelo dialeto da configuração, pelo quadro single e pelo workflow grouping. Escritas no GitHub exigem --yes na CLI e todo apply/rollback exige --snapshot. Snapshots existentes não são sobrescritos. A restauração recusa outra parte ou outro repositório. A migração do quadro usa aprovação de refinamento/protótipo, posse, PR aberto, fechamento e candidata como evidências; não infere aprovação a partir da execução da IA.
+A ordem é conferida pelo dialeto da configuração, pelo quadro single e pelo workflow grouping. Escritas no GitHub exigem --yes na CLI e todo apply/rollback exige --snapshot. Snapshots existentes não são sobrescritos. A restauração recusa outra parte ou outro repositório. A migração do quadro usa aprovação de refinamento/protótipo, posse com lease vigente (lock ou comentário confiável com data do servidor), PR aberto/mesclado, workflow agrupador, fechamento, candidata e publicação estável como evidências; não infere aprovação a partir da execução da IA.
 
 ## Alternativas e erros
 
---dry-run não grava arquivos, labels, cartões ou recibos. Sem --yes, board/labels mostram apenas o plano. Execução repetida concluída não duplica recibos nem troca o snapshot original. Para voltar, use --rollback com o snapshot correspondente, em ordem inversa labels → workflow → board → config, por PR revisado. Painéis antigos não são apagados; o Project novo e os recibos de migração permanecem como histórico.
+--dry-run não grava arquivos, labels, cartões ou recibos. Sem --yes, board/labels mostram apenas o plano. Execução repetida concluída não duplica recibos nem troca o snapshot original. Para voltar, use --rollback com o snapshot correspondente, em ordem inversa labels → workflow → board → config, por PR revisado. Após rollback, uma nova tentativa calcula evidências atuais e grava recibos com outro identificador; o snapshot anterior permanece protegido. Bugs sem posse ficam Selected, estado permitido pelo núcleo, pois Todo é exclusivo de tarefas. O rollback de labels tolera aplicação parcial e repetição; as associações copiadas incluem issues e PRs. Painéis antigos não são apagados; o Project novo e os recibos de migração permanecem como histórico.
 
 ## Permissões
 
@@ -43,64 +43,73 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### migrate.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/bb/migrate.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/bb/migrate.py).
 
 | Símbolo | Linha |
 | --- | --- |
-| `_iso` | 21 |
-| `_config_text` | 25 |
-| `_write_config` | 29 |
-| `_section_bounds` | 37 |
-| `set_key` | 45 |
-| `drop_key` | 58 |
-| `_require` | 64 |
-| `_save` | 70 |
-| `_load_snapshot` | 79 |
-| `clean_agents` | 94 |
-| `config_part` | 99 |
-| `_labels_of` | 134 |
-| `labels_part` | 138 |
-| `_has` | 198 |
-| `_claimed` | 202 |
-| `map_card` | 206 |
-| `_facts` | 248 |
-| `board_part` | 261 |
-| `owner_steps` | 325 |
-| `workflow_part` | 341 |
+| `_iso` | 24 |
+| `_config_text` | 28 |
+| `_write_config` | 32 |
+| `_section_bounds` | 40 |
+| `set_key` | 48 |
+| `drop_key` | 61 |
+| `_require` | 67 |
+| `_save` | 73 |
+| `_load_snapshot` | 82 |
+| `clean_agents` | 97 |
+| `config_part` | 102 |
+| `_labels_of` | 137 |
+| `labels_part` | 141 |
+| `_has` | 203 |
+| `_claimed` | 207 |
+| `map_card` | 235 |
+| `_facts` | 277 |
+| `board_part` | 301 |
+| `owner_steps` | 363 |
+| `workflow_part` | 379 |
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_migrate_v3.py:test_existing_snapshot_is_never_overwritten`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_snapshot_restores_config_and_agents_exactly`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_dry_run_changes_nothing`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_rewrites_in_english_keeping_the_behavior`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_removes_the_inherited_framework_section_and_keeps_the_project_part`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_second_run_is_a_no_op`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_foreign_snapshot_refuses_before_any_write`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_needs_the_workflow_part_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_renames_keeping_the_issues_copies_when_both_exist_and_creates_the_catalog`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_rollback_restores_the_names`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_dry_run_changes_nothing`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_initial_cards_also_receive_a_migration_receipt`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_legacy_labels_are_mapped_before_the_label_migration`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_needs_the_config_part_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_maps_every_card_by_evidence_with_a_migration_receipt`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_snapshot_keeps_the_old_boards_and_rollback_restores_them`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_dry_run_writes_nothing`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_second_run_does_not_duplicate_receipts`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_snapshot_rollback_restores_the_original_configuration`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_needs_the_board_part_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_refuses_while_epic_branches_carry_unmerged_work`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_switches_to_grouping_and_lists_the_owner_steps`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_config_alias_dry_run_never_writes_or_contacts_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_github_parts_default_to_the_plan_without_yes`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_real_run_without_snapshot_refuses_before_mutation`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
-- [`.bigbang/tests/test_migrate_v3.py:test_config_roundtrip_from_cli`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_existing_snapshot_is_never_overwritten`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_snapshot_restores_config_and_agents_exactly`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_dry_run_changes_nothing`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_rewrites_in_english_keeping_the_behavior`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_removes_the_inherited_framework_section_and_keeps_the_project_part`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_second_run_is_a_no_op`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_rollback_after_a_partial_rename_is_idempotent`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_copying_existing_labels_includes_pull_requests`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_foreign_snapshot_refuses_before_any_write`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_needs_the_workflow_part_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_renames_keeping_the_issues_copies_when_both_exist_and_creates_the_catalog`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_rollback_restores_the_names`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_dry_run_changes_nothing`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_remigration_after_rollback_uses_current_legacy_evidence`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_closed_epic_without_release_does_not_advance_to_done`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_closed_epic_with_its_stable_tag_is_done`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_bug_without_candidate_does_not_advance_to_qa`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_stale_or_unverified_claim_does_not_advance_to_coding`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_ready_task_waits_for_workflow_migration_even_with_merged_pr`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_bug_without_claim_uses_a_state_allowed_by_the_runtime`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_initial_cards_also_receive_a_migration_receipt`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_legacy_labels_are_mapped_before_the_label_migration`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_needs_the_config_part_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_maps_every_card_by_evidence_with_a_migration_receipt`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_snapshot_keeps_the_old_boards_and_rollback_restores_them`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_dry_run_writes_nothing`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_second_run_does_not_duplicate_receipts`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_snapshot_rollback_restores_the_original_configuration`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_needs_the_board_part_first`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_refuses_while_epic_branches_carry_unmerged_work`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_switches_to_grouping_and_lists_the_owner_steps`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_config_alias_dry_run_never_writes_or_contacts_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_github_parts_default_to_the_plan_without_yes`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_real_run_without_snapshot_refuses_before_mutation`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
+- [`.bigbang/tests/test_migrate_v3.py:test_config_roundtrip_from_cli`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/tests/test_migrate_v3.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/migrate.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/84aa7291d1b0d04e9961fddbd9c004a36f21314b/.bigbang/bb/migrate.py)
+- [`.bigbang/bb/migrate.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/567df87e62c6a84e03d32c57c302cf0b331f0655/.bigbang/bb/migrate.py)
