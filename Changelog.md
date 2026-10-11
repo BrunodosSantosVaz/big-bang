@@ -127,3 +127,22 @@ anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang
 - Plataforma Node.js nativa é preparação separada do servidor; o alvo Tsuru entrega imagem OCI, sem upload de fontes.
 - AWS/paas, alvo personalizado e formatos de deploy `pacote`/`estatico` permanecem reservados.
 - Testes do adaptador não comprovam homologação de uma aplicação no Tsuru real; essa evidência pertence ao consumidor.
+
+## [Não publicado]
+
+## [3.0.1] - 2026-10-11
+
+### Adicionado
+
+- Modo autonomous no próprio framework (contrato autonomy.toml) (#306)
+
+### Alterado
+
+- Cache board pull evidence (#300)
+
+### Corrigido
+
+- Record the framework single board number (#279)
+- Remove the entire inherited framework quote (#294)
+- Protect board migration from project workflows (#297)
+- Ignore generated framework version stamps (#298)

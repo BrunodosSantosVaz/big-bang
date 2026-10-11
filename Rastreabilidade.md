@@ -20,7 +20,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-014 | RF-BB-014 | [github](Funcionalidade-github) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-015 | RF-BB-015 | [init](Funcionalidade-init) | 27 em `.bigbang/tests/test_bb_init.py`, `.bigbang/tests/test_launcher.py` | `87ff729053d3bcb820d4246be971af7f028d5867` |
 | BB-F-016 | RF-BB-016 | [ownership](Funcionalidade-ownership) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `8aea9ccd1b1589d29928b543f1e395352bf6d15a` |
+| BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `3716d0f808a1f8557f17345bf3aaebfc188a3a08` |
 | BB-F-018 | RF-BB-018 | [paths](Funcionalidade-paths) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-019 | RF-BB-019 | [pipeline](Funcionalidade-pipeline) | 29 em `.bigbang/tests/test_bb_esteira.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
 | BB-F-020 | RF-BB-020 | [pipeline_cli](Funcionalidade-pipeline_cli) | 42 em `.bigbang/tests/test_bb_esteira.py`, `.bigbang/tests/test_framework_stack.py` | `f9832d9bff9df45ee56689171fd1f537a0e5e97d` |
