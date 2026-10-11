@@ -1,6 +1,6 @@
 # Decisões e revisão rastreáveis
 
-Funcionalidade `BB-F-007` · requisito `RF-BB-007` · versão documentada **2.0.1** · código `24f19ac8ad23e0307ce8797a264012fc0832bb2b`.
+Funcionalidade `BB-F-007` · requisito `RF-BB-007` · versão documentada **2.0.1** · código `94155836a981e9912a59f2c826afcff7baa4f073`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### decisions.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/decisions.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/bb/decisions.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -52,41 +52,42 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 | `record_decision` | 46 |
 | `_both_spellings` | 60 |
 | `review_blockers` | 66 |
-| `_target_text` | 89 |
-| `_target_mode` | 104 |
-| `label_dialect_from_text` | 110 |
-| `mode_from_text` | 121 |
-| `approve_review` | 140 |
+| `_target_text` | 100 |
+| `_target_owner_rules` | 115 |
+| `_target_mode` | 143 |
+| `label_dialect_from_text` | 149 |
+| `mode_from_text` | 160 |
+| `approve_review` | 179 |
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_decisao_revisao.py:test_comenta_a_frase_e_depois_poe_a_label`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_decisao_em_ingles_gravada_no_idioma_do_projeto`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_label_que_nao_e_decisao_e_frase_vazia`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_large_review_uses_paginated_files_without_diff_endpoint`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_renamed_sensitive_path_still_requires_owner`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_missing_acceptance_patch_fails_before_approval`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_aprova_pr_comum`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_quando_a_revisao_e_do_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_dono_revisao_ia_prevalece`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_local_flash_cannot_change_target_review_policy`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_target_flash_is_used_even_when_local_config_is_standard`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_destination_config_is_fetched_from_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_v3_destination_and_english_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_testes_com_revisao_humana`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_teste_primeiro_depois_a_correcao`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_correcao_junto_com_o_teste`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_teste_que_nao_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_teste_em_layout_gradle_conta_como_teste`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_um_commit_so`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_decisao_revisao.py)
-- [`.bigbang/tests/test_names_config.py:test_review_blockers_see_v3_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_target_mode_reads_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_approval_label_follows_the_target_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_comenta_a_frase_e_depois_poe_a_label`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_decisao_em_ingles_gravada_no_idioma_do_projeto`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_label_que_nao_e_decisao_e_frase_vazia`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_large_review_uses_paginated_files_without_diff_endpoint`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_renamed_sensitive_path_still_requires_owner`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_missing_acceptance_patch_fails_before_approval`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_aprova_pr_comum`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_quando_a_revisao_e_do_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_dono_revisao_ia_prevalece`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_local_flash_cannot_change_target_review_policy`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_target_flash_is_used_even_when_local_config_is_standard`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_destination_config_is_fetched_from_github`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_v3_destination_and_english_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_testes_com_revisao_humana`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_teste_primeiro_depois_a_correcao`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_correcao_junto_com_o_teste`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_teste_que_nao_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_teste_em_layout_gradle_conta_como_teste`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_decisao_revisao.py:test_recusa_um_commit_so`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_decisao_revisao.py)
+- [`.bigbang/tests/test_names_config.py:test_review_blockers_see_v3_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_target_mode_reads_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_approval_label_follows_the_target_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/tests/test_names_config.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/decisions.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/decisions.py)
+- [`.bigbang/bb/decisions.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/bb/decisions.py)
