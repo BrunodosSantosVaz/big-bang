@@ -1,17 +1,8 @@
 # Big Bang — especificação completa e instruções para o Claude Code
 
-> **Versão da especificação:** 1.0 · **Data:** 2026-10-03 · **Dono do produto:** Bruno dos Santos Vaz (`BrunodosSantosVaz` no GitHub)
+> **Versão da especificação:** 3.0.0 · **Data:** 2026-10-11 · **Dono do produto:** Bruno dos Santos Vaz (`BrunodosSantosVaz` no GitHub)
 >
-> Este arquivo é a **única fonte** para construir o repositório `big-bang`. Ele contém o contexto, as decisões do dono, a arquitetura, as regras, o conteúdo obrigatório de cada arquivo e o roteiro de construção. Onde ele for omisso, você pergunta ao dono; você não inventa.
-
----
-
-> **Big Bang v3.0.0 em construção (issue #220).** As seções abaixo descrevem a versão publicada (2.0.1). As
-> decisões da v3 já aceitas estão nos ADRs [0022](ADR-0022-esteira-propria-e-modelo-agrupador) (esteira própria e
-> épico agrupador), [0023](ADR-0023-quadro-unico-e-estado) (quadro único, estados e travas),
-> [0024](ADR-0024-identificadores-em-ingles) (identificadores e CLI em inglês) e
-> [0025](ADR-0025-modos-e-autonomia) (modos e autonomia). Esta especificação será reescrita para a v3 na publicação,
-> sem anunciar antes recursos que ainda não existem.
+> Este arquivo é a **fonte oficial de especificação** do repositório `big-bang` na versão 3.0.0 (ADRs [0022](ADR-0022-esteira-propria-e-modelo-agrupador) a [0026](ADR-0026-orquestracao-em-python)). Ele documenta a esteira própria do framework, o modelo de trabalho agrupador (Modelo B), o quadro único de 15 estados, identificadores e CLI em inglês com aliases em português (ADR-0024), os modos de operação (`normal`, `flash` e `autonomous`), travas atômicas em Git refs, auditoria por recibos e a migração guiada. A esteira legada (v2) é mantida para sistemas que ainda não migraram.
 
 ## 0. Instruções para você, Claude Code
 
@@ -68,11 +59,11 @@ Ele **não** gera o sistema de uma vez (diferente do `my-saas-prompt`, que usa u
 
 | Etapa | O que a IA faz com o dono | O que fica gravado |
 | --- | --- | --- |
-| Fundação | Perguntas básicas do produto; escolha de stack, arquitetura e hospedagem; design kit com protótipo; guia de permissões e montagem do GitHub; geração da esteira; esqueleto andante até produção | `PRODUTO.md`, `STACK.md`, `DESIGN.md`, `bigbang.toml`, ADRs, diagramas C4, 3 painéis, workflows |
-| Backlog | "Vamos refinar o backlog": perguntas por épico até o refinamento ser aprovado; protótipo quando o épico pede | Épicos refinados, regras de negócio, critérios de aceite, protótipos |
-| Sprint | "Vamos rodar a sprint": confere pré-requisitos, cria o teste, as tarefas e a documentação de cada épico, programa, revisa | Issues, branches, PRs, testes, documentação |
-| Entrega | Integração, candidata, homologação e publicação **por épico**; deploy ou compilação automáticos | Versões, Releases, changelog |
-| Manutenção | Bugs, hotfix, auditoria de segurança, tecnologia nova só com o dono, atualização do próprio framework | Correções com teste de regressão, ADRs, relatórios |
+| Fundação | Perguntas básicas do produto; escolha de stack, arquitetura e hospedagem; design kit com protótipo; guia de permissões e montagem do GitHub; geração da esteira v3; esqueleto andante até produção | `PRODUTO.md`, `STACK.md`, `DESIGN.md`, `bigbang.toml` (em inglês), ADRs, diagramas C4, Project único (15 estados), workflows v3 |
+| Backlog | "Vamos refinar o backlog": perguntas por épico agrupador até o refinamento ser aprovado; decisões de protótipo, flag, QA e revisão | Épicos agrupadores refinados, regras de negócio, critérios de aceite, protótipos, labels de decisão |
+| Sprint | "Vamos rodar a sprint": confere pré-requisitos, cria o teste, as tarefas e a documentação como sub-issues nativas, programa em branches próprias, revisa e mescla na `develop` | Sub-issues, branches `test/`, `feature/`, `docs/`, PRs para `develop`, testes, documentação |
+| Entrega | Corte de `release/x.y.z` da `develop`, candidata com smoke tests, homologação (QA humano ou delegado), portão com flags e publicação na `main` com sync na `develop` | Candidatas `vX.Y.Z-rc.N`, tags estáveis, Releases, changelog |
+| Manutenção e migração | Bugs, hotfix, auditoria de segurança, tecnologia nova só com o dono, atualização do framework e migração guiada (`bb migrate`) | Correções com teste de regressão, ADRs, snapshots de migração, relatórios |
 
 ### 1.3 O que todo sistema feito com o Big Bang garante
 
@@ -111,6 +102,11 @@ Estas decisões foram tomadas pelo dono em 2026-10-03. Elas valem como requisito
 | 19 | Segurança | As cinco garantias do Mano Deyvin (`SEG-IA-01` a `SEG-IA-05`) valem para todo sistema. |
 | 20 | Repositório do Big Bang | **Público, licença MIT.** O código de cada sistema criado pertence ao dono do sistema e pode ter qualquer licença. |
 | 21 | Ordem da Fundação | Perguntas básicas primeiro; stack e design kit (em paralelo); montagem do GitHub e esteira por último; tudo com issue e branch para manter histórico, sem a esteira completa. Uma ligação mínima com o GitHub (F0) vem antes de tudo, porque as issues precisam existir. |
+| 22 | Esteira própria e Modelo B | O Big Bang é gerenciado por sua própria esteira v3; épicos operam como agrupadores sem branch própria, com sub-issues mescladas diretamente na `develop` (ADR-0022). |
+| 23 | Quadro único e estado por recibos | Um único GitHub Project por repositório com 15 estados; estado comprovado por recibos na issue e concorrência garantida por travas atômicas em `refs/bigbang/locks/` (ADR-0023). |
+| 24 | Identificadores e CLI em inglês | Nomes em inglês como principais na CLI e configuração, com aliases legados em português mantidos para total compatibilidade (ADR-0024). |
+| 25 | Modos e autonomia supervisionada | Suporte aos modos `normal`, `flash` e `autonomous`; modo autônomo governado pelo contrato estrito `autonomy.toml` (ADR-0025). |
+| 26 | Orquestração em Python puro | Orquestração de workflows e regras em Python 3.11+ puro (apenas biblioteca padrão), com cliente GitHub injetável para testes determinísticos (ADR-0026). |
 
 ---
 
@@ -125,8 +121,9 @@ Nos padrões e nas regras, **DEVE** / **NÃO DEVE** indicam obrigação; **DEVER
 | Item | Idioma | Exemplo |
 | --- | --- | --- |
 | Documentação, issues, PRs, comentários de revisão, changelog | Português do Brasil | "Bloqueia pedido sem estoque" |
-| Labels, colunas, nomes de botões (workflows), nomes de skills, subcomandos do `bb` | Português, sem acento, minúsculas com hífen | `pr-aprovado`, `bb-rodar-sprint`, `bb assumir` |
-| Código interno do framework e dos sistemas (identificadores, comentários) | Inglês | `def compute_next_version(...)` |
+| Labels e campos do Project (v3) | Inglês como principal (com aliases legados em pt-BR) | `type:task`, `approved:refinement`, `Status: In Progress` |
+| Subcomandos do `bb` e chaves do `bigbang.toml` | Inglês como principal (com aliases legados em pt-BR) | `bb claim` (alias `bb assumir`), `bb migrate`, `bb move` |
+| Código interno do framework e dos sistemas | Inglês | `def compute_next_version(...)` |
 | Mensagens de commit | Inglês, Conventional Commits | `feat(orders): block order without stock` |
 | Título de PR | Prefixo Conventional Commits + descrição em português | `feat(pedidos): bloqueia pedido sem estoque` |
 | Glossário | Liga o termo de negócio (PT) ao nome no código (EN) | Pedido ↔ `Order` |
@@ -770,9 +767,9 @@ Criada pelo *Iniciar sprint*, é a última do épico; não muda o artefato, mas 
 
 ## 10. Fundação (F0 a F5)
 
-A Fundação termina com um **esqueleto andante** (*walking skeleton*): a menor versão do sistema que já passa pela esteira inteira até produção. A skill `bb-iniciar-projeto` descobre em que etapa o projeto está pelas issues `fundacao` (e pelos arquivos já existentes) e retoma de onde parou.
+A Fundação termina com um **esqueleto andante** (*walking skeleton*): a menor versão do sistema que já passa pela esteira inteira até produção. A skill `bb-iniciar-projeto` descobre em que etapa o projeto está pelas issues de fundação e retoma de onde parou.
 
-Cada etapa é uma issue `fundacao`, com branch `fundacao/<n>-<slug>` e PR para a `develop`. Não há épico, candidata nem homologação: a IA mescla quando o dono diz "aprovado" na conversa (registrando a frase no PR), e o PR guarda o histórico da decisão. No fim de F5, *Publicar sem release* avança a `main` até a `develop`.
+Na v3, `bb init` cria o `bigbang.toml` em inglês configurado com `workflow.model = "grouping"` por padrão, monta o quadro único no GitHub Projects e cria as labels v3. Cada etapa é uma issue `type:foundation`, com branch `foundation/<n>-<slug>` e PR para a `develop` (preservando o formato legado `fundacao/*` para repositórios com a esteira v2). Não há épico, candidata nem homologação: a IA mescla quando o dono diz "aprovado" na conversa (registrando a frase no PR), e o PR guarda o histórico da decisão. No fim de F5, *Publicar sem release* avança a `main` até a `develop`.
 
 **F0 · Ligar ao GitHub e escolher a visibilidade.**
 1. Conferir `git`, Python 3.11+ e `gh` (`gh auth status`, escopos `repo`, `project`, `workflow`). Para o que faltar, mostrar o comando exato (por exemplo `gh auth refresh -s project,workflow`) e esperar o dono rodar. Nunca pedir nem guardar token na conversa.
@@ -802,34 +799,22 @@ Depois, a IA cria os três painéis com colunas, campos e visões, as labels com
 
 ## 11. Ciclo de trabalho
 
-### 11.1 Painéis (GitHub Projects de usuário)
+### 11.1 Quadro único e estado por recibos (v3)
 
-| Painel | Colunas | Itens |
-| --- | --- | --- |
-| **Planejamento** | Brainstorm → Backlog → Backlog Refinement → Validar protótipo (só `com-prototipo`) → Próxima sprint → Em desenvolvimento → Homologação → Concluída | Épicos |
-| **Execução** | A fazer → Feature → Code → CI/PR → Validar PR (só `revisao-humana`) → Pronto → Concluído | Teste do épico, tarefas, documentação |
-| **Bugs** | Novo → Em correção → CI/PR → Validar PR → Homologação → Corrigido | Bugs |
+A v3 adota um **GitHub Project único** por repositório (ADR-0023) com o campo `Status` contendo **15 estados estritos**:
 
-*Pronto* = PR aprovado e mesclado na branch do épico, esperando o resto do épico. A homologação acontece no cartão do **épico**.
+| Categoria | Caminho de estados |
+| --- | --- |
+| **Épico** | `Brainstorm` → `Backlog` → `Refinement` → (`Prototyping`) → `Ready` → `Selected` → `In Progress` → (`QA`) → `Releasing` → `Done` |
+| **Tarefa** (`type:task`, `type:test`, `type:docs`) | `Todo` → `Coding` → `In Review` → `Done` |
+| **Bug** | `Brainstorm` → `Backlog` → `Ready` → `Selected` → `Coding` → `In Review` → (`QA`) → `Releasing` → `Done` |
+| **Terminais de exceção** | `Rejected` (com `reason` e `return-to`) e `Cancelled` (com motivo) |
 
-Campos: **Sprint** (seleção única; uma opção por sprint, criada pelo *Iniciar sprint*, no formato `Sprint 7 · 2026-10-05`; não usar *Iteration*, que tem duração fixa); **Épico** (texto com `#n`); **Prioridade**; **Versão** (preenchida na integração). Visões: quadro, tabela agrupada por épico, roadmap.
+**De onde vem o estado:** O estado oficial reside nos **recibos** registrados como comentários estruturados `<!-- bb:receipt {...} -->` assinados pela conta confiável (`project.owner`). O campo do Project apenas projeta essa verdade. Movimentações manuais na interface web são desfeitas pela reconciliação periódica (`bb-controller.yml` ou `bb board reconcile`).
 
-Quem move: o dono só arrasta Brainstorm → Backlog (decisão de implementar). Todo o resto é movido pela automação a partir de eventos do GitHub (push, PR, labels) ou pelos botões. **Arrastar cartão não dispara nada** (Projects de usuário não emitem eventos); por isso toda decisão do dono é uma label, e os portões leem o estado na hora.
+**Campos adicionais do Project:** `Candidate` (tag da rc em homologação), `Attempts` (contador de reprovações), `Blocked` (bloqueio por exceder tentativas), `Risk` (`low`, `medium`, `high`, `critical`).
 
-| Painel | Coluna | Entra quando |
-| --- | --- | --- |
-| Planejamento | Brainstorm | épico criado |
-| Planejamento | Backlog Refinement | `bb-refinar-backlog` começa o refinamento |
-| Planejamento | Validar protótipo | `refinamento-aprovado` + `com-prototipo` |
-| Planejamento | Próxima sprint | `refinamento-aprovado` + `sem-prototipo`, ou `prototipo-aprovado` |
-| Planejamento | Em desenvolvimento | *Iniciar sprint*; ou `reprovado` (volta) |
-| Planejamento | Homologação | candidata publicada (rc ou staging) |
-| Planejamento | Concluída | publicado em produção (ou *Publicar sem release*) |
-| Execução | A fazer → Feature → Code → CI/PR | issue criada → branch criada → push → PR aberto |
-| Execução | Validar PR | CI verde + `revisao-humana` |
-| Execução | Pronto | PR mesclado na branch do épico |
-| Execução | Concluído | épico publicado |
-| Execução | Code (volta) | revisão reprovada ou PR fechado sem merge |
+> **Nota de compatibilidade legada (v2):** Para sistemas que ainda utilizam a esteira antiga com `workflow.model = "epic-branch"`, os três painéis legados (*Planejamento*, *Execução* e *Bugs*) continuam funcionando e suportados até que o projeto execute a migração guiada (`bb migrate`).
 
 ### 11.2 Labels (criadas pelo `criar-labels`)
 
@@ -853,36 +838,34 @@ Problema e objetivo claros; escopo dentro/fora; RNs listadas; critérios de acei
 
 Testes de aceite das RNs da tarefa passando, com só as marcas desta tarefa retiradas; testes de unidade e integração da mudança; lint, tipos, arquitetura e segurança verdes; documentação que tocou atualizada; padrões aplicados (citados quando relevante); PR aprovado (`pr-aprovado`) e mesclado na branch do épico; posse liberada.
 
-### 11.5 Modelo de branches
+### 11.5 Modelo de branches v3 (Modelo B agrupador)
 
-| Branch | Nasce de | Recebe | Destino |
+No Modelo B (ADR-0022), o épico é um agrupador e **não possui branch**. O trabalho de tarefas é integrado continuamente na `develop`:
+
+| Branch | Nasce de | Recebe | Destino do PR |
 | --- | --- | --- | --- |
-| `main` | — | releases e hotfixes | produção |
-| `develop` | `main` | Fundação, épicos `sem-release`, retorno da `main` após cada publicação, atualizações do framework | base dos épicos |
-| `epico/<n>-<slug>` | `develop` (criada pelo *Iniciar sprint*) | PRs de teste, tarefas e documentação do épico (merge commit) | `release/x.y.z` (épico com release) ou `develop` (épico `sem-release`) |
-| `teste/<n>-<slug>`, `feature/<n>-<slug>`, `docs/<n>-<slug>` | `epico/…` | commits da IA | PR para o `epico/…` |
-| `bugfix/<n>-<slug>`, `hotfix/<n>-<slug>` | `main` | commits da correção | PR para a `main` (mesclado via release) |
-| `release/x.y.z` | `main` (criada pelo *Integrar release*) | o `epico/…` ou o `bugfix`/`hotfix` | PR para a `main` |
-| `fundacao/<n>-<slug>`, `framework/vX.Y.Z` | `develop` | — | PR para a `develop` |
+| `main` | — | Releases aprovadas e hotfixes emergenciais | Produção |
+| `develop` | `main` | Tarefas de épicos, fundação, bugs resolvidos, retornos da release | Base do desenvolvimento ativo |
+| `test/<n>-<slug>` | `develop` (botão *Start sprint*) | Commits dos testes de aceite | PR para `develop` |
+| `feature/<n>-<slug>` | `develop` (botão *Create branches*) | Implementação de código | PR para `develop` |
+| `docs/<n>-<slug>` | `develop` (botão *Create branches*) | Documentação de tarefas e épicos | PR para `develop` |
+| `fix/<n>-<slug>` | `main` (correções de bugs) | Teste de falha + correção mínima | PR para `release/x.y.z` ou `develop` |
+| `maintenance/<n>-<slug>` | `main` (manutenções sem artefato) | Alterações que não mudam execução | PR para `main` (botão *Publish maintenance*) |
+| `release/x.y.z` | `develop` (botão *Cut release*) | Tag da release e correções de QA | PR para `main` |
+| `foundation/<n>-<slug>` | `develop` | Entregas das etapas F0–F5 | PR para `develop` |
 
-**Invariante (testada pela esteira):** a `develop` nunca contém mudança nos caminhos do artefato que não esteja em produção. Código de artefato só chega à `develop` pela volta da `main` depois de publicado. Consequências: uma release a partir da `main` leva exatamente o épico (ou o bug) integrado; *Publicar sem release* sempre pode avançar a `main` até a `develop`.
+> **Nota de compatibilidade (Modelo A):** A esteira antiga com branches `epico/*` e PRs intermediários para a branch do épico permanece suportada quando `workflow.model = "epic-branch"` no `bigbang.toml`.
 
-Depois de cada publicação, a esteira devolve a `main` para a `develop` e para cada `epico/*` aberto. Se houver conflito, o épico ganha a label `conflito` e um comentário; uma IA resolve num PR `sync/<épico>`.
+### 11.6 Fluxo de um épico e ciclo de entrega (v3)
 
-Em repouso, existem só `main`, `develop` e os `epico/*` em andamento. As demais branches são apagadas no fim, com as travas do CNABLens (nome exato, tag e Release existentes, branch contida na tag e na `main`). Tags nunca são apagadas nem movidas.
-
-### 11.6 Fluxo de um épico
-
-1. **Iniciar sprint** (botão). Para cada épico em *Próxima sprint* que cumpre a Definition of Ready: cria a opção de Sprint; cria `epico/<n>-<slug>` a partir da `develop` e, a partir dela, `teste/<n>-<slug>` para a issue de teste; cria a issue `teste-aceite`, as tarefas (uma por linha de *Tarefas previstas*) e a issue `documentacao`, como sub-issues do épico, **herdando as labels do épico** (`sem-release`, revisão de testes, revisão de PR); marca as tarefas como bloqueadas pelo teste; move o épico para *Em desenvolvimento*. Recusa, com o motivo no log, épico sem `refinamento-aprovado`, épico `com-prototipo` sem `prototipo-aprovado` e épico sem tarefas. Rodar de novo não duplica nada. Não pede versão.
-2. **Teste do épico.** Branch `teste/<n>-<slug>`. A IA escreve em `tests/aceite/<n>-<slug>/` um teste por critério, com o ID da RN no nome, cada um marcado como pendente da tarefa que vai implementá-lo (`testes.marca_pendente`, por exemplo `xfail(strict=True, reason="#42")` no pytest ou `test.failing` no Jest), e cria ou atualiza os arquivos `RN-*`. A CI fica verde porque a falha é esperada. O PR lista os cenários em português.
-3. **Revisão dos testes.** Com `testes-revisao-humana`: espera o dono pôr `testes-aprovados`. Com `testes-revisao-ia`: o `bb-revisor-pr` confere que cada critério tem teste, que cada teste falharia sem a implementação e que cita RN; se passar, `pr-aprovado`. Aprovado e com CI verde, a automação mescla o PR no `epico/…`.
-4. **Criar branches** (botão, ou automático após cada merge no `epico/…`). Cria `feature/<n>-<slug>` a partir do `epico/…` para cada tarefa desbloqueada (nunca antes de o teste do épico estar mesclado; respeitando as dependências entre tarefas) e `docs/<n>-<slug>` quando todas as tarefas estão em *Pronto*.
-5. **Tarefas.** Cada IA assume (`bb assumir`), trabalha numa pasta própria, roda `bb aceite liberar <tarefa>` para tirar a marca dos seus testes e programa até passarem, abre o PR para o `epico/…`. Revisão por IA ou humana (seção 11.8). Aprovado e verde, a automação mescla.
-6. **Documentação.** Última issue do épico, com o checklist da seção 9.4, mesmo fluxo.
-7. **Integrar release.** Quando teste, tarefas e documentação do épico estão mesclados: épico com release → cria `release/x.y.z` a partir da `main`, mescla o `epico/…` (`--no-ff`), calcula a versão (seção 11.10), escreve o changelog, cria o milestone `vX.Y.Z` com as issues do épico, envia → candidata. Épico `sem-release` → mescla o `epico/…` na `develop` e segue para *Publicar sem release*. Recusa épico com `tem-dependencia` cujo épico de origem não está em produção. Conflito: nada é enviado, o épico ganha `conflito`.
-8. **Candidata.** Compilado: pre-release `vX.Y.Z-rc.N` com os binários de cada sistema, `SHA256SUMS` e atestado de procedência. Deploy: imagem construída uma vez, publicada no GHCR com digest, implantada no staging, smoke test e varredura ZAP básica. Abre o PR `release/x.y.z` → `main`. O épico vai para *Homologação*.
-9. **Homologação.** O dono testa o épico inteiro e põe `homologado` ou `reprovado` com o motivo (direto no GitHub ou dizendo na conversa). Reprovado: a IA cria **uma tarefa nova de correção** no mesmo épico (com o motivo), que percorre o fluxo; a nova integração gera a `rc.N+1` (ou novo deploy no staging) na mesma `release/x.y.z`.
-10. **Publicar em produção** (botão). Portão: épico `homologado`; documentação concluída; nenhuma issue `bloqueia-producao` aberta; `bb checklist producao` aprovado; PR da release sem conflito e com checks verdes no SHA exato; candidata existe e nada mudou desde ela; changelog com a seção da versão. Com `simular=false` e a aprovação do dono no ambiente `producao`: mescla o PR na `main`, publica **o mesmo artefato** da candidata (binário promovido sem recompilar, com hashes conferidos; ou a imagem pelo mesmo digest, com migração antes da troca e health check depois), cria tag e Release `vX.Y.Z` (Latest), fecha as issues e o épico, move os cartões, fecha o milestone, apaga as branches do épico e a `release/x.y.z` (com as travas), devolve a `main` para a `develop` e para os `epico/*` abertos. Idempotente: rodar de novo só refaz o que faltou. Quem dispara entrega ao humano que aprova o link direto do run e os passos (`link-aprovacao.sh`; o job `conferir` deixa o mesmo bloco no resumo do run).
+1. **Início da sprint (`bb sprint start`):** Para cada épico em `Selected`, o botão *Start sprint* gera as sub-issues nativas (teste `type:test`, tarefas `type:task` e documentação `type:docs`), vincula dependências nativas, cria a branch `test/<n>-<slug>` da `develop` e move o épico para `In Progress`.
+2. **Teste de aceite:** Criado primeiro na branch `test/<n>-<slug>`. Define cenários com marca de pendente da tarefa executora e atualiza RNs. O PR é aberto para a `develop`.
+3. **Criação de branches (`bb branches`):** Após o merge do teste de aceite, o botão *Create branches* cria `feature/<n>-<slug>` e `docs/<n>-<slug>` a partir da `develop` para as tarefas desbloqueadas.
+4. **Execução de tarefas:** Agentes assumem com trava atômica (`bb claim`), removem marcas próprias (`bb acceptance unpend`) e abrem PRs para a `develop` com `Refs #N`.
+5. **Revisão e merge da tarefa:** Revisão hostil independente com veredito `APROVADO` e CI verde (`gate`). No merge (`bb merge PR`), a tarefa vai para `Done`, a sub-issue fecha e a trava é liberada.
+6. **Corte da release (`bb release cut`):** Quando todas as sub-issues de um ou mais épicos fecham, o botão *Cut release* corta `release/x.y.z` a partir da `develop`, calcula a versão, adquire a trava de release e cria o milestone.
+7. **Candidata e homologação:** O botão *Candidate* gera `vX.Y.Z-rc.N`, compila/constrói a imagem, roda smoke tests e abre o PR release → `main`. Épicos vão para `QA`. A homologação é feita pelo dono (`qa:human` / `qa:approved`) ou por agente independente delegado (`qa:agent` / `bb qa verdict`).
+8. **Publicação em produção (`bb release publish`):** O botão *Publish* confere o portão de publicação (`bb release gate`), aguarda a aprovação humana do ambiente `production`, mescla na `main`, promove o mesmo artefato auditado (sem recompilação), conclui os épicos (`Done`), fecha o milestone e sincroniza a `main` de volta para a `develop`. Épicos não homologados vão "no escuro" com flags desligadas.
 
 ### 11.7 Testes travados
 
@@ -958,20 +941,19 @@ Depois da Fundação, o dia a dia é conversa. O dono diz a intenção com as pa
 
 ---
 
-## 13. Várias IAs ao mesmo tempo
+## 13. Várias IAs ao mesmo tempo e travas atômicas
 
-Uma IA só começa uma tarefa depois de marcá-la como sua e confirmar que nenhuma outra marcou antes. Como todas usam a conta do dono, o *assignee* (que continua sendo o dono) não distingue as IAs; a posse é a label `ia:<nome>` mais um comentário.
+No Big Bang v3, a posse de tarefas utiliza **travas atômicas em referências Git** (`refs/bigbang/locks/issue-N`), garantindo integridade transacional contra condições de corrida entre agentes concorrentes (ADR-0023).
 
-O procedimento é o comando **`bb assumir <issue> <nome>`**, não uma instrução para a IA lembrar:
+O procedimento é o comando **`bb claim <issue> <nome>`** (alias `bb assumir`):
 
-1. **Confere.** Relê a issue. Se já tem `ia:*` ou comentário de posse aberto, recusa e diz com quem está e desde quando. Se a tarefa está bloqueada (teste do épico não mesclado, dependência aberta) ou o nome não está em `ias.nomes`, recusa. Se a IA já tem `ias.tarefas_por_ia` tarefas abertas, recusa.
-2. **Marca.** Põe `ia:<nome>` e comenta `<!-- bb:assumida nome=<nome> sessao=<uuid> -->` com o horário.
-3. **Confirma.** Espera `ias.espera_confirmacao_segundos` e relê os comentários. Se outra IA marcou também, vale o comentário mais antigo (empate: ordem alfabética do nome); a perdedora retira a label e o comentário e pega outra tarefa. (Bloqueio otimista: marcar, depois verificar.)
-4. **Isola.** Só então abre a branch da tarefa (criada pela esteira) numa pasta própria: `git fetch origin && git worktree add ../<repo>-<nome> <branch-da-tarefa>`. Duas IAs na mesma pasta sobrescrevem os arquivos uma da outra.
+1. **Aquisição atômica:** O comando tenta criar a ref `refs/bigbang/locks/issue-N` apontando para um commit estruturado com o titular (`agent:<nome>` ou `person:<login>`), o lease de validade (`agents.lease_hours`), a branch da tarefa e o heartbeat. Se a referência já existir, o Git recusa atomicamente, impedindo colisões.
+2. **Renovação periódica:** Para sessões longas de desenvolvimento, `bb renew <issue>` renova o prazo antes da expiração.
+3. **Liberação e Lápides:** Ao concluir o trabalho no merge (ou com `bb unclaim <issue>`), a trava é liberada e gravada como uma lápide imutável (tombstone) para auditoria histórica perpétua.
+4. **Isolamento em pasta própria:** Cada agente trabalha em sua própria `git worktree` (`.worktrees/<nome>`), nunca no checkout principal.
+5. **Posse vencida (`stale`):** Sessões que excedem `lease_hours` são detectadas pelo controlador (`bb-controller.yml`), ganham o marcador `stale` e não podem mesclar PRs sem autorização forçada do dono (`--force-claim`).
 
-**Liberação:** a label sai sozinha quando o PR é mesclado; `bb liberar <issue>` quando a IA desiste. Posse sem push há mais de `ias.trava_expira_horas` ganha a label `parada` e aparece no *Ver painéis*; outra IA só a toma com `bb assumir --forcar`, por ordem do dono, registrado em comentário.
-
-**Onde o paralelismo cabe:** o teste do épico é feito por uma IA só; as tarefas do mesmo épico podem andar em paralelo; o refinamento marca como dependentes as tarefas que mexem nos mesmos arquivos. Conflito na integração: o PR conflitante volta para *Code* com comentário.
+> **Nota legada (v2):** A esteira antiga utiliza concorrência otimista via label `ia:<nome>` e comentários `<!-- bb:assumida -->`, preservada para projetos que mantêm a esteira v2.
 
 ---
 
@@ -987,7 +969,29 @@ O procedimento é o comando **`bb assumir <issue> <nome>`**, não uma instruçã
 - Todo job é idempotente: rodar de novo não duplica nem quebra.
 - Variáveis: `PROJETO_OWNER`, `PROJETO_PLANEJAMENTO`, `PROJETO_EXECUCAO`, `PROJETO_BUGS`; segredo `PROJETO_TOKEN`.
 
-### 14.2 Workflows do núcleo
+- Check obrigatório consolidado na v3: **`gate`** (unifica qualidade, testes e segurança).
+- Variáveis na v3: `PROJECT_OWNER`, `PROJECT_NUMBER`; segredo `PROJECT_TOKEN` no ambiente `production`. (No legado v2: `PROJETO_OWNER`, `PROJETO_PLANEJAMENTO`, `PROJETO_EXECUCAO`, `PROJETO_BUGS`).
+
+### 14.2 Workflows do núcleo (v3)
+
+A esteira v3 entrega workflows do GitHub Actions gerenciados em `.bigbang/pipeline/core/files/.github/workflows` (com orquestração em Python 3.11+ puro, ADR-0026):
+
+| Workflow | Arquivo | Disparo | O que faz |
+| --- | --- | --- | --- |
+| CI e Portão | `bb-ci.yml` | PR e push | Executa lint, tipos, testes afetados/completos, scanners de segurança (Gitleaks, ShellCheck), `bb verify` e consolida o check único obrigatório: **`gate`**. |
+| Controlador | `bb-controller.yml` | Eventos (issues, PRs, push) e agenda (30 min) | Transiciona cartões automaticamente, reconcilia o Project com recibos oficiais e marca `stale` em posses vencidas. |
+| Iniciar sprint | `bb-start-sprint.yml` | Botão (*Start sprint*) | Cria sub-issues (`type:test`, `type:task`, `type:docs`), dependências nativas e branch de teste da `develop` para épicos em `Selected`. |
+| Criar branches | `bb-create-branches.yml` | Botão (*Create branches*) ou automático pós-merge do teste | Cria branches `feature/` e `docs/` a partir da `develop` para tarefas desbloqueadas. |
+| Mesclar PR | `bb-merge-pr.yml` | Botão (*Merge PR*) | Valida regras, mescla PR aprovado e verde na `develop` ou `release/*` (nunca na `main`), fecha issue e libera trava atômica. |
+| Cortar release | `bb-cut-release.yml` | Botão (*Cut release*) | Corta `release/x.y.z` da `develop`, adquire trava de versão e cria milestone. |
+| Reprovar QA | `bb-qa-reject.yml` | Botão (*QA reject*) | Registra reprovação formal, devolve épico para correção e abre issue na release. |
+| Publicar | `bb-publish.yml.tmpl` | Botão (*Publish*) | Valida portão com flags, aguarda aprovação humana de `production`, mescla na `main`, promove artefato e sincroniza na `develop`. |
+| Manutenção | `bb-publish-maintenance.yml` | Botão (*Publish maintenance*) | Publica PRs de `maintenance/*` na `main` sem alterar artefato de execução. |
+| Faxina | `bb-cleanup.yml` | Botão (*Cleanup*) e agenda diária | Faxina de branches mescladas de issues fechadas e relatório de travas abandonadas. |
+| Relatório | `bb-board-report.yml` | Botão (*Board report*) e semanal | Relatório consolidado com cartões e métricas. |
+| CodeQL | `bb-codeql.yml` | Push principal e semanal | Análise estática avançada de vulnerabilidades de código. |
+
+### 14.2.1 Workflows do núcleo legado (v2 mantido)
 
 | Workflow (botão) | Arquivo | Disparo | O que faz |
 | --- | --- | --- | --- |
@@ -1159,6 +1163,15 @@ Os hooks ajudam o Claude Code a não errar; **a garantia é a CI**, que vale par
 
 ---
 
+
+
+### 15.6 Modos de trabalho e autonomia (v3)
+
+A v3 suporta três modos em `project.mode`:
+- **`normal`**: o dono aprova todos os portões por decisões registradas (`bb decision`).
+- **`flash`**: agentes aprovam rotinas de risco baixo e médio; seleção e cancelamento ficam sempre com o dono; refinamento, protótipo, testes e PR escalam ao dono a partir do risco crítico; backlog, QA, publicação e flags escalam a partir do risco alto.
+- **`autonomous`**: agentes possuem autonomia estritamente delimitada pelo contrato `autonomy.toml` na raiz (alvos em `targets`, portões em `gates`, classes em `risk`, teto de custo, WIP e janela de publicação). Exige ruleset com check `gate` na `main` e `develop` e ambiente `production` aceitando só a `main`.
+
 ## 16. Práticas incorporadas e o que não fazer
 
 | Prática (origem) | Como entra no Big Bang |
@@ -1252,6 +1265,19 @@ Doze épicos, nesta ordem. Cada um termina com algo que funciona e tem teste. O 
 | Camada gerada | Arquivos produzidos por `bb gerar`; nunca editados à mão |
 
 ---
+
+
+### Termos consolidados na v3
+
+- **Épico agrupador:** épico que não possui branch própria; agrupa sub-issues nativas que são mescladas diretamente na `develop`.
+- **Recibo (`<!-- bb:receipt -->`):** comentário assinado pela conta confiável (`project.owner`) que comprova transições e decisões; única fonte da verdade sobre o estado de um cartão.
+- **Trava atômica (`refs/bigbang/locks/issue-N`):** referência Git que garante exclusividade da posse de uma tarefa por um agente ou pessoa.
+- **Check único `gate`:** status check consolidado do GitHub Actions exigido pelos rulesets, unificando compilação, testes e segurança.
+- **Candidata (`vX.Y.Z-rc.N`):** versão imutável cortada na branch `release/x.y.z` para homologação (QA) antes da publicação.
+- **No escuro:** publicação em produção com todas as feature flags do épico desligadas quando a homologação não foi realizada.
+- **QA delegado:** homologação executada por um agente declarado em `agents.names` sem participação no desenvolvimento do épico.
+- **Contrato de autonomia (`autonomy.toml`):** arquivo na raiz revisado pelo dono que define os limites estritos da atuação do agente no modo `autonomous`.
+- **Lápide:** registro mantido na ref de trava após a liberação da posse para auditoria histórica.
 
 ## Apêndice A — Notas da revisão final (mudanças em relação ao documento de planejamento)
 
