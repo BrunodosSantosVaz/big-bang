@@ -1,6 +1,6 @@
 # Esteira v3 gerada
 
-Funcionalidade `BB-F-053` · requisito `RF-BB-053` · versão documentada **2.0.1** · código `791cb3115bf1da53207c00ade6b5c75a260ad4f1`.
+Funcionalidade `BB-F-053` · requisito `RF-BB-053` · versão documentada **2.0.1** · código `7163744dd11c0c379404a8be797e6c3bf406da39`.
 
 ## Finalidade
 
@@ -40,137 +40,137 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### AGENTS.base.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/AGENTS.base.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/AGENTS.base.md).
 
 ### dependabot.yml.tmpl
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/dependabot.yml.tmpl).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/dependabot.yml.tmpl).
 
 ### bb-bug.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-bug.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-bug.yml).
 
 ### bb-docs.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-docs.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-docs.yml).
 
 ### bb-epic.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-epic.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-epic.yml).
 
 ### bb-foundation.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-foundation.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-foundation.yml).
 
 ### bb-task.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-task.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-task.yml).
 
 ### bb-test.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-test.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-test.yml).
 
 ### config.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/config.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/config.yml).
 
 ### pull_request_template.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/pull_request_template.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/pull_request_template.md).
 
 ### bb-board-report.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-board-report.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-board-report.yml).
 
 ### bb-ci.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-ci.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-ci.yml).
 
 ### bb-cleanup.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-cleanup.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-cleanup.yml).
 
 ### bb-codeql.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-codeql.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-codeql.yml).
 
 ### bb-controller.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-controller.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-controller.yml).
 
 ### bb-create-branches.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-create-branches.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-create-branches.yml).
 
 ### bb-cut-release.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-cut-release.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-cut-release.yml).
 
 ### bb-merge-pr.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-merge-pr.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-merge-pr.yml).
 
 ### bb-publish-maintenance.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-publish-maintenance.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-publish-maintenance.yml).
 
 ### bb-publish.yml.tmpl
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-publish.yml.tmpl).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-publish.yml.tmpl).
 
 ### bb-qa-reject.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-qa-reject.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-qa-reject.yml).
 
 ### bb-start-sprint.yml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-start-sprint.yml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-start-sprint.yml).
 
 ### bb-candidate.yml.tmpl
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/profiles/compiled/files/.github/workflows/bb-candidate.yml.tmpl).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/profiles/compiled/files/.github/workflows/bb-candidate.yml.tmpl).
 
 ### bb-candidate.yml.tmpl
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-candidate.yml.tmpl).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-candidate.yml.tmpl).
 
 ### bb-rollback.yml.tmpl
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-rollback.yml.tmpl).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-rollback.yml.tmpl).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_grouping_v3.py:test_v3_tree_is_generated_and_verified`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/tests/test_grouping_v3.py)
-- [`.bigbang/tests/test_grouping_v3.py:test_clean_task_pr`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/tests/test_grouping_v3.py)
+- [`.bigbang/tests/test_grouping_v3.py:test_v3_tree_is_generated_and_verified`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_grouping_v3.py)
+- [`.bigbang/tests/test_grouping_v3.py:test_clean_task_pr`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/tests/test_grouping_v3.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/pipeline/AGENTS.base.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/AGENTS.base.md)
-- [`.bigbang/pipeline/core/files/.github/dependabot.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/dependabot.yml.tmpl)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-bug.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-bug.yml)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-docs.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-docs.yml)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-epic.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-epic.yml)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-foundation.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-foundation.yml)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-task.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-task.yml)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-test.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-test.yml)
-- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/config.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/config.yml)
-- [`.bigbang/pipeline/core/files/.github/pull_request_template.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/pull_request_template.md)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-board-report.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-board-report.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-ci.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-ci.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-cleanup.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-cleanup.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-codeql.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-codeql.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-controller.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-controller.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-create-branches.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-create-branches.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-cut-release.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-cut-release.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-merge-pr.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-merge-pr.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-publish-maintenance.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-publish-maintenance.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-publish.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-publish.yml.tmpl)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-qa-reject.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-qa-reject.yml)
-- [`.bigbang/pipeline/core/files/.github/workflows/bb-start-sprint.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/core/files/.github/workflows/bb-start-sprint.yml)
-- [`.bigbang/pipeline/profiles/compiled/files/.github/workflows/bb-candidate.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/profiles/compiled/files/.github/workflows/bb-candidate.yml.tmpl)
-- [`.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-candidate.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-candidate.yml.tmpl)
-- [`.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-rollback.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-rollback.yml.tmpl)
+- [`.bigbang/pipeline/AGENTS.base.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/AGENTS.base.md)
+- [`.bigbang/pipeline/core/files/.github/dependabot.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/dependabot.yml.tmpl)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-bug.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-bug.yml)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-docs.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-docs.yml)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-epic.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-epic.yml)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-foundation.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-foundation.yml)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-task.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-task.yml)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-test.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/bb-test.yml)
+- [`.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/config.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/ISSUE_TEMPLATE/config.yml)
+- [`.bigbang/pipeline/core/files/.github/pull_request_template.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/pull_request_template.md)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-board-report.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-board-report.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-ci.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-ci.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-cleanup.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-cleanup.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-codeql.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-codeql.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-controller.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-controller.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-create-branches.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-create-branches.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-cut-release.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-cut-release.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-merge-pr.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-merge-pr.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-publish-maintenance.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-publish-maintenance.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-publish.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-publish.yml.tmpl)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-qa-reject.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-qa-reject.yml)
+- [`.bigbang/pipeline/core/files/.github/workflows/bb-start-sprint.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/core/files/.github/workflows/bb-start-sprint.yml)
+- [`.bigbang/pipeline/profiles/compiled/files/.github/workflows/bb-candidate.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/profiles/compiled/files/.github/workflows/bb-candidate.yml.tmpl)
+- [`.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-candidate.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-candidate.yml.tmpl)
+- [`.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-rollback.yml.tmpl`](https://github.com/BrunodosSantosVaz/big-bang/blob/7163744dd11c0c379404a8be797e6c3bf406da39/.bigbang/pipeline/profiles/deploy/files/.github/workflows/bb-rollback.yml.tmpl)
