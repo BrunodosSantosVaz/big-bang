@@ -23,9 +23,9 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-018 | RF-BB-018 | [paths](Funcionalidade-paths) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-019 | RF-BB-019 | [pipeline](Funcionalidade-pipeline) | 29 em `.bigbang/tests/test_bb_esteira.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
-| BB-F-020 | RF-BB-020 | [pipeline_cli](Funcionalidade-pipeline_cli) | 36 em `.bigbang/tests/test_bb_esteira.py`, `.bigbang/tests/test_framework_stack.py` | `d31debea19ba2421e19b6999dd3acef49a62ed36` |
+| BB-F-020 | RF-BB-020 | [pipeline_cli](Funcionalidade-pipeline_cli) | 48 em `.bigbang/tests/test_bb_esteira.py`, `.bigbang/tests/test_framework_stack.py` | `a7d21f532dc47f2525be2b37609fd118d9d721c8` |
 | BB-F-021 | RF-BB-021 | [render](Funcionalidade-render) | 21 em `.bigbang/tests/test_bb_gerar.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-022 | RF-BB-022 | [stack_guard](Funcionalidade-stack_guard) | 14 em `.bigbang/tests/test_rastreio_guarda.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
+| BB-F-022 | RF-BB-022 | [stack_guard](Funcionalidade-stack_guard) | 26 em `.bigbang/tests/test_rastreio_guarda.py`, `.bigbang/tests/test_framework_stack.py` | `a7d21f532dc47f2525be2b37609fd118d9d721c8` |
 | BB-F-023 | RF-BB-023 | [status](Funcionalidade-status) | 11 em `.bigbang/tests/test_status_posses.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-024 | RF-BB-024 | [test_runs](Funcionalidade-test_runs) | 17 em `.bigbang/tests/test_flash.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-025 | RF-BB-025 | [traceability](Funcionalidade-traceability) | 14 em `.bigbang/tests/test_rastreio_guarda.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
@@ -54,12 +54,12 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 5 em `.bigbang/tests/test_skills.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
 | BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `97d921e924b0f60350009e4db9575ec482165a70` |
 | BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
-| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 52 em `.bigbang/tests/test_board_v3.py`, `.bigbang/tests/test_framework_stack.py` | `d31debea19ba2421e19b6999dd3acef49a62ed36` |
+| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 64 em `.bigbang/tests/test_board_v3.py`, `.bigbang/tests/test_framework_stack.py` | `a7d21f532dc47f2525be2b37609fd118d9d721c8` |
 | BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 64 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 9 em `.bigbang/tests/test_skills_v3.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
-| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 34 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py`, `.bigbang/tests/test_framework_stack.py` | `d31debea19ba2421e19b6999dd3acef49a62ed36` |
+| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 46 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py`, `.bigbang/tests/test_framework_stack.py` | `a7d21f532dc47f2525be2b37609fd118d9d721c8` |
 | BB-F-057 | RF-BB-057 | [migracao-v3](Funcionalidade-migracao-v3) | 35 em `.bigbang/tests/test_migrate_v3.py` | `97d921e924b0f60350009e4db9575ec482165a70` |
 
 ## Metodologia e limites
