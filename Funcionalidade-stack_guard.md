@@ -1,6 +1,6 @@
 # Dependências aprovadas
 
-Funcionalidade `BB-F-022` · requisito `RF-BB-022` · versão documentada **2.0.1** · código `5047bd08a20906a55ccbccabf71af970583937a2`.
+Funcionalidade `BB-F-022` · requisito `RF-BB-022` · versão documentada **2.0.1** · código `f9832d9bff9df45ee56689171fd1f537a0e5e97d`.
 
 ## Finalidade
 
@@ -42,7 +42,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### stack_guard.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/bb/stack_guard.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/bb/stack_guard.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -67,37 +67,37 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_rastreio_guarda.py:test_tudo_rastreado`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_cada_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_projeto_sem_regras_nem_testes`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_citacao_nao_confunde_palavras`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencias_aprovadas_em_cada_ecossistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_dependencia_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_ecossistema_nao_suportado_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_antes_da_stack`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_nomes_python_normalizados`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_bundle_e_bom_aprovados`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencia_do_catalogo_fora_da_tabela`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_linha_que_a_guarda_nao_entende_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_sem_arquivo_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_rastreio_guarda.py:test_groovy_com_aspas_simples`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_rastreio_guarda.py)
-- [`.bigbang/tests/test_framework_stack.py:test_public_framework_without_runtime_packages_passes_the_content_gate`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_framework_runtime_package_without_an_approved_table_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_framework_unreadable_dependency_ecosystem_is_still_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_pr_content_cannot_select_the_framework_policy_for_a_system_base`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_a_declared_stack_page_is_required_even_for_the_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_a_declared_stack_keeps_the_normal_approved_package_table`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_standalone_framework_stack_guard_uses_the_same_checks`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_framework_runtime_manifests_inside_bigbang_are_refused_by_both_gates`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_framework_unsupported_ecosystem_inside_bigbang_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_framework_test_fixtures_are_not_runtime_dependency_declarations`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_a_declared_stack_checks_approved_and_unapproved_framework_packages`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_normal_system_stack_guard_keeps_ignoring_the_inherited_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
-- [`.bigbang/tests/test_framework_stack.py:test_packaged_framework_directories_are_not_skipped_as_system_build_outputs`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_tudo_rastreado`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_cada_falha`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_projeto_sem_regras_nem_testes`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_citacao_nao_confunde_palavras`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencias_aprovadas_em_cada_ecossistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_recusa_dependencia_nova`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_ecossistema_nao_suportado_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_antes_da_stack`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_nomes_python_normalizados`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_bundle_e_bom_aprovados`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_dependencia_do_catalogo_fora_da_tabela`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_linha_que_a_guarda_nao_entende_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_catalogo_sem_arquivo_falha_explicitamente`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_rastreio_guarda.py:test_groovy_com_aspas_simples`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_rastreio_guarda.py)
+- [`.bigbang/tests/test_framework_stack.py:test_public_framework_without_runtime_packages_passes_the_content_gate`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_framework_runtime_package_without_an_approved_table_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_framework_unreadable_dependency_ecosystem_is_still_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_pr_content_cannot_select_the_framework_policy_for_a_system_base`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_a_declared_stack_page_is_required_even_for_the_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_a_declared_stack_keeps_the_normal_approved_package_table`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_standalone_framework_stack_guard_uses_the_same_checks`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_framework_runtime_manifests_inside_bigbang_are_refused_by_both_gates`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_framework_unsupported_ecosystem_inside_bigbang_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_framework_test_fixtures_are_not_runtime_dependency_declarations`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_a_declared_stack_checks_approved_and_unapproved_framework_packages`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_normal_system_stack_guard_keeps_ignoring_the_inherited_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
+- [`.bigbang/tests/test_framework_stack.py:test_packaged_framework_directories_are_not_skipped_as_system_build_outputs`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/tests/test_framework_stack.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/stack_guard.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/5047bd08a20906a55ccbccabf71af970583937a2/.bigbang/bb/stack_guard.py)
+- [`.bigbang/bb/stack_guard.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/f9832d9bff9df45ee56689171fd1f537a0e5e97d/.bigbang/bb/stack_guard.py)
