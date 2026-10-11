@@ -480,3 +480,13 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Correspondência da versão 2.0.1
 
 O exemplo de configuração declara 2.0.1, igual ao VERSION do pacote. A validação recusa versões divergentes; snapshots dos dois perfis são regenerados pelo script oficial após uma mudança de versão, mantendo todas as asserções dos testes.
+
+## Migração opcional para a v3 (#252)
+
+A skill bb-migrate chega a sistemas novos e legados. Ela distingue atualização do framework de migração do comportamento e conduz config → board → workflow → labels, com pré-checagem, simulação, snapshots, revisão por parte e comparação por evidência. QA, publicação e posse ativa impedem a migração. As labels ficam antigas até a virada; painéis antigos só são arquivados pelo dono depois de um ciclo sem divergência. A skill mostra comandos com payload revisado para preservar rulesets, revisores, política de branch main e segredos. Nada é publicado ou migrado automaticamente por ler a documentação.
+
+A seção 3.0.0 do MIGRACAO.md tem “Nada.” nos passos obrigatórios: bb update preserva o comportamento. A adoção opcional usa a skill, sem impor confirmação de migração a quem somente atualiza. A nota do PR #236 explica a retirada da seção do próprio framework no AGENTS.md do cliente.
+
+A implementação está em `.bigbang/skills/bb-migrate/SKILL.md`; catálogo/formato e descoberta antes da Fundação são verificados por `.bigbang/tests/test_skills.py`. As notas de atualização são consumidas pelo pacote/atualizador e verificadas por `.bigbang/tests/test_pacote.py`.
+
+[API de ambientes e revisores](https://docs.github.com/en/rest/deployments/environments) · [API de rulesets](https://docs.github.com/en/rest/repos/rules).
