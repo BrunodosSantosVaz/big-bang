@@ -13,7 +13,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-007 | RF-BB-007 | [decisions](Funcionalidade-decisions) | 22 em `.bigbang/tests/test_decisao_revisao.py`, `.bigbang/tests/test_names_config.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-008 | RF-BB-008 | [deploy_catalog](Funcionalidade-deploy_catalog) | 18 em `.bigbang/tests/test_deploy_catalog.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-009 | RF-BB-009 | [docs_check](Funcionalidade-docs_check) | 10 em `.bigbang/tests/test_readme_sistema.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-010 | RF-BB-010 | [documentation](Funcionalidade-documentation) | 25 em `.bigbang/tests/test_wiki.py` | `7d7bd0cff62d5a12d897999b613b55a7cda21d38` |
+| BB-F-010 | RF-BB-010 | [documentation](Funcionalidade-documentation) | 26 em `.bigbang/tests/test_wiki.py`, `.bigbang/tests/test_framework_pipeline.py` | `6dd7a41b5f5ee8522dcbac0821fba4ef6e753d91` |
 | BB-F-011 | RF-BB-011 | [documentation_cli](Funcionalidade-documentation_cli) | 25 em `.bigbang/tests/test_wiki.py` | `b114d2d076f74e364df290e3cae40f55e22495f1` |
 | BB-F-012 | RF-BB-012 | [errors](Funcionalidade-errors) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-013 | RF-BB-013 | [generator](Funcionalidade-generator) | 22 em `.bigbang/tests/test_bb_gerar.py`, `.bigbang/tests/test_grouping_v3.py` | `b114d2d076f74e364df290e3cae40f55e22495f1` |
@@ -59,7 +59,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 9 em `.bigbang/tests/test_skills_v3.py` | `b114d2d076f74e364df290e3cae40f55e22495f1` |
-| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 26 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py` | `e11df5142759ba88b8c270a7a97a407b0ffe10ed` |
+| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 27 em `.bigbang/tests/test_framework_pipeline.py`, `.bigbang/tests/test_launcher.py` | `6dd7a41b5f5ee8522dcbac0821fba4ef6e753d91` |
 
 ## Metodologia e limites
 
