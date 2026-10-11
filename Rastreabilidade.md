@@ -59,6 +59,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `791cb3115bf1da53207c00ade6b5c75a260ad4f1` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 5 em `.bigbang/tests/test_skills_v3.py` | `791cb3115bf1da53207c00ade6b5c75a260ad4f1` |
+| BB-F-056 | RF-BB-056 | [framework-pipeline](Funcionalidade-framework-pipeline) | 9 em `.bigbang/tests/test_framework_pipeline.py`, lançador em `test_launcher.py` | `87907c3` |
 
 ## Metodologia e limites
 
@@ -67,5 +68,3 @@ As raízes do inventário incluem .bigbang, os workflows próprios e instruçõe
 O núcleo não possui API HTTP, banco, cadastro nem telas de aplicativo próprias: CLI, formulários e GitHub são suas interfaces. A referência CLI documenta os contratos e retornos. AWS/PaaS reservados não contam como deploy entregue. Links internos e imagens são verificados no snapshot; links externos têm revisão separada. Social preview preparado não prova upload: a instalação personalizada está pendente de interface autenticada do GitHub.
 
 `bb documentacao inventario` expõe as fontes; `bb documentacao validar --publicada --comunidade` confere cobertura, conteúdo, rastreio, hashes, links, HEAD remoto e comunidade. Alteração de fonte exige revisão documental correspondente; atualizar só o hash não satisfaz o processo.
-
-| RF-BB-056 | [BB-F-056](Funcionalidade-framework-pipeline) | `.bigbang/bb/framework.py`, camada `pipeline/framework` e workflows `bb-framework-*` | `test_framework_pipeline.py`, `test_launcher.py` |
