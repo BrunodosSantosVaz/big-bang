@@ -55,6 +55,6 @@ A validação completa foi registrada em comentário na issue, fechada ao fim do
 
 ## Referências
 
-- [Especificação, seção 13](Especificacao#13-várias-ias-ao-mesmo-tempo)
+- [Especificação, seção 13](Especificacao#13-várias-ias-ao-mesmo-tempo-e-travas-atômicas)
 - [API de comentários](https://docs.github.com/en/rest/issues/comments)
 - [API de dependências de issues](https://docs.github.com/en/rest/issues/issue-dependencies)

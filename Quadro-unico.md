@@ -69,7 +69,7 @@ Para evitar conflito entre agentes e desenvolvedores, o Big Bang utiliza referê
 
 ## 6. O Controlador automático
 
-O workflow [bb-controller.yml](Workflows-e-botoes#bb-controlleryml) escuta eventos de issues, PRs e branches, aplicando as transições validadas (`bb pipeline controller`):
+O workflow [bb-controller.yml](Workflows-e-botoes#bb-controlleryml--controlador-de-eventos-e-reconciliação) escuta eventos de issues, PRs e branches, aplicando as transições validadas (`bb pipeline controller`):
 
 - **Push na branch da tarefa:** move de `Todo` para `Coding`.
 - **Abertura de PR:** move de `Coding` para `In Review`.
