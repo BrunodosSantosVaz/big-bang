@@ -1,6 +1,6 @@
 # Catálogo de destinos e artefatos
 
-Funcionalidade `BB-F-008` · requisito `RF-BB-008` · versão documentada **3.0.0** · código `dc78d7b`.
+Funcionalidade `BB-F-008` · requisito `RF-BB-008` · versão documentada **3.0.1** · código `8036f3ebdaf739858c32308cfed3a65572e1ada2`.
 
 ## Finalidade
 
