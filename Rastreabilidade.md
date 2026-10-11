@@ -52,13 +52,14 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-046 | RF-BB-046 | [workflows-gerados](Funcionalidade-workflows-gerados) | 16 em `.bigbang/tests/test_workflows.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-047 | RF-BB-047 | [release-framework](Funcionalidade-release-framework) | 3 em `.bigbang/tests/test_release_framework.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 4 em `.bigbang/tests/test_skills.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
+| BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `84aa7291d1b0d04e9961fddbd9c004a36f21314b` |
 | BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
-| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 45 em `.bigbang/tests/test_board_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
+| BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 45 em `.bigbang/tests/test_board_v3.py` | `84aa7291d1b0d04e9961fddbd9c004a36f21314b` |
 | BB-F-052 | RF-BB-052 | [fluxo-agrupador](Funcionalidade-fluxo-agrupador) | 64 em `.bigbang/tests/test_grouping_v3.py`, `.bigbang/tests/test_delivery_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-053 | RF-BB-053 | [esteira-v3](Funcionalidade-esteira-v3) | 2 em `.bigbang/tests/test_grouping_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
 | BB-F-054 | RF-BB-054 | [modos-autonomia](Funcionalidade-modos-autonomia) | 31 em `.bigbang/tests/test_autonomy_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-055 | RF-BB-055 | [skills-processo-v3](Funcionalidade-skills-processo-v3) | 7 em `.bigbang/tests/test_skills_v3.py` | `7163744dd11c0c379404a8be797e6c3bf406da39` |
+| BB-F-057 | RF-BB-057 | [migracao-v3](Funcionalidade-migracao-v3) | 26 em `.bigbang/tests/test_migrate_v3.py` | `84aa7291d1b0d04e9961fddbd9c004a36f21314b` |
 
 ## Metodologia e limites
 
