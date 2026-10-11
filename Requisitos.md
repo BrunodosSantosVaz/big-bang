@@ -59,6 +59,7 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 | RF-BB-051 | Manter um único Project por repositório cujo estado de cada cartão vem dos recibos da issue, movido só por transições validadas e reconciliado contra movimentos manuais. | [BB-F-051](Funcionalidade-quadro-unico) |
 | RF-BB-052 | Entregar épicos agrupadores com tarefas na develop, release cortada da develop, feature flags e publicação do mesmo artefato homologado. | [BB-F-052](Funcionalidade-fluxo-agrupador) |
 | RF-BB-053 | Gerar para projetos no fluxo agrupador a esteira v3 com check único gate, controlador, botões e instruções da v3, sem misturar com a esteira legada. | [BB-F-053](Funcionalidade-esteira-v3) |
+| RF-BB-054 | Aplicar nos portões da v3 o modo do projeto: normal com o dono, Flash delegando o comum e autonomous só dentro do contrato autonomy.toml, com a identidade de quem aprovou em cada recibo. | [BB-F-054](Funcionalidade-modos-autonomia) |
 
 ## Requisitos não funcionais e regras
 

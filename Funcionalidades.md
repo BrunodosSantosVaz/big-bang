@@ -57,5 +57,6 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-051 — quadro-unico](Funcionalidade-quadro-unico)
 - [BB-F-052 — fluxo-agrupador](Funcionalidade-fluxo-agrupador)
 - [BB-F-053 — esteira-v3](Funcionalidade-esteira-v3)
+- [BB-F-054 — modos-autonomia](Funcionalidade-modos-autonomia)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)

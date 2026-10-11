@@ -3,7 +3,7 @@
 - **Situação:** aceita
 - **Data:** 2026-10-10
 - **Dono:** Bruno dos Santos Vaz (`BrunodosSantosVaz`)
-- Decisão: #221 (E1); implementação: #232 (E12), pendente; release: #220 (v3.0.0).
+- Decisão: #221 (E1); implementação: #232 (E12), tarefa #247; release: #220 (v3.0.0).
 
 ## Contexto e problema
 
@@ -59,3 +59,23 @@ autorização irrestrita.
 - O modo fica em configuração protegida; um PR não troca o modo que o julga.
 - Uma conta-bot ou organização é opcional e documentada para quem quiser a separação de identidade cobrada pelo
   GitHub.
+
+## Implementação (E12, #247)
+
+- O contrato é lido do `autonomy.toml` do checkout que roda o `bb`. Na CI, esse checkout é a branch de destino,
+  então um PR não amplia o contrato que o julga.
+- Contrato ausente, inválido ou vencido bloqueia todos os portões no modo autônomo.
+- Risco ou portão fora do contrato também bloqueia o agente; só a decisão registrada do dono libera o portão.
+- `attempts` e `wip` do contrato substituem os limites padrão.
+- A publicação no modo autônomo exige três condições:
+  - o alvo listado em `targets`;
+  - o portão `publish` delegado;
+  - a hora dentro de `publish_window` (UTC).
+- `bb autonomy check` e `bb board create` (no modo autônomo) recusam o repositório sem os controles exigidos:
+  - ruleset que exige o check `gate` na `main` e na `develop`;
+  - ambiente `production` que só aceita a `main`;
+  - repositório privado numa conta pessoal Free também é recusado, porque lá rulesets e ambientes protegidos não
+    são aplicados.
+- Identidade: todo recibo de transição com portão grava `approval` com o portão, o risco, o modo e quem aprovou
+  (`agent:<nome>` ou `owner:<login>`). Um agente nunca assina como o dono. A conta-bot continua opcional; sem ela, a
+  separação de identidade fica nos recibos.
