@@ -73,3 +73,4 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 - Privacidade: privados preservam destino e procedimentos atuais; exposição pública exige auditoria.
 
 As garantias com IDs originais (ARQ, SEG, COD, TST, DOC, API, DAD, FE e OBS) permanecem instruções operacionais consumidas por IAs no framework. [Especificação](Especificacao) conserva critérios de Fundação e construção. [Matriz](Rastreabilidade) fornece evidências por módulo.
+| RF-BB-057 | Migração opcional config → board → workflow → labels, com evidências, snapshots e rollback. | [BB-F-057](Funcionalidade-migracao-v3) |
