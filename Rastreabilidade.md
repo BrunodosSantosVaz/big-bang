@@ -13,14 +13,14 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-007 | RF-BB-007 | [decisions](Funcionalidade-decisions) | 22 em `.bigbang/tests/test_decisao_revisao.py`, `.bigbang/tests/test_names_config.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-008 | RF-BB-008 | [deploy_catalog](Funcionalidade-deploy_catalog) | 18 em `.bigbang/tests/test_deploy_catalog.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-009 | RF-BB-009 | [docs_check](Funcionalidade-docs_check) | 10 em `.bigbang/tests/test_readme_sistema.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-010 | RF-BB-010 | [documentation](Funcionalidade-documentation) | 26 em `.bigbang/tests/test_wiki.py`, `.bigbang/tests/test_framework_pipeline.py` | `26511b9bd8d1decf60f043bfdf73a4a16cddb085` |
-| BB-F-011 | RF-BB-011 | [documentation_cli](Funcionalidade-documentation_cli) | 25 em `.bigbang/tests/test_wiki.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
+| BB-F-010 | RF-BB-010 | [documentation](Funcionalidade-documentation) | 27 em `.bigbang/tests/test_wiki.py`, `.bigbang/tests/test_framework_pipeline.py` | `8aea9ccd1b1589d29928b543f1e395352bf6d15a` |
+| BB-F-011 | RF-BB-011 | [documentation_cli](Funcionalidade-documentation_cli) | 25 em `.bigbang/tests/test_wiki.py` | `8aea9ccd1b1589d29928b543f1e395352bf6d15a` |
 | BB-F-012 | RF-BB-012 | [errors](Funcionalidade-errors) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-013 | RF-BB-013 | [generator](Funcionalidade-generator) | 22 em `.bigbang/tests/test_bb_gerar.py`, `.bigbang/tests/test_grouping_v3.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
 | BB-F-014 | RF-BB-014 | [github](Funcionalidade-github) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-015 | RF-BB-015 | [init](Funcionalidade-init) | 27 em `.bigbang/tests/test_bb_init.py`, `.bigbang/tests/test_launcher.py` | `f9c7bd1646109e479c8dcd72cf70f76135d7044a` |
 | BB-F-016 | RF-BB-016 | [ownership](Funcionalidade-ownership) | 14 em `.bigbang/tests/test_posse.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `73aeb15734aada45ef9bed3537d704c9e96b993d` |
+| BB-F-017 | RF-BB-017 | [package](Funcionalidade-package) | 8 em `.bigbang/tests/test_pacote.py` | `8aea9ccd1b1589d29928b543f1e395352bf6d15a` |
 | BB-F-018 | RF-BB-018 | [paths](Funcionalidade-paths) | 17 em `.bigbang/tests/test_bb_config.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-019 | RF-BB-019 | [pipeline](Funcionalidade-pipeline) | 29 em `.bigbang/tests/test_bb_esteira.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
 | BB-F-020 | RF-BB-020 | [pipeline_cli](Funcionalidade-pipeline_cli) | 42 em `.bigbang/tests/test_bb_esteira.py`, `.bigbang/tests/test_framework_stack.py` | `f9832d9bff9df45ee56689171fd1f537a0e5e97d` |
@@ -29,7 +29,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-023 | RF-BB-023 | [status](Funcionalidade-status) | 11 em `.bigbang/tests/test_status_posses.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-024 | RF-BB-024 | [test_runs](Funcionalidade-test_runs) | 17 em `.bigbang/tests/test_flash.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-025 | RF-BB-025 | [traceability](Funcionalidade-traceability) | 14 em `.bigbang/tests/test_rastreio_guarda.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
-| BB-F-026 | RF-BB-026 | [update](Funcionalidade-update) | 8 em `.bigbang/tests/test_atualizar.py` | `0248cf3a71cd71ff02ef1c143a5fcaf307ba5d1d` |
+| BB-F-026 | RF-BB-026 | [update](Funcionalidade-update) | 8 em `.bigbang/tests/test_atualizar.py` | `8aea9ccd1b1589d29928b543f1e395352bf6d15a` |
 | BB-F-027 | RF-BB-027 | [verify](Funcionalidade-verify) | 17 em `.bigbang/tests/test_bb_verificar.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
 | BB-F-028 | RF-BB-028 | [wiki_links](Funcionalidade-wiki_links) | 25 em `.bigbang/tests/test_wiki.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-029 | RF-BB-029 | [workflow_rules](Funcionalidade-workflow_rules) | 16 em `.bigbang/tests/test_workflows.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
@@ -51,7 +51,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-045 | RF-BB-045 | [hooks](Funcionalidade-hooks) | 20 em `.bigbang/tests/test_hooks.py` | `7d7bd0cff62d5a12d897999b613b55a7cda21d38` |
 | BB-F-046 | RF-BB-046 | [workflows-gerados](Funcionalidade-workflows-gerados) | 16 em `.bigbang/tests/test_workflows.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-047 | RF-BB-047 | [release-framework](Funcionalidade-release-framework) | 3 em `.bigbang/tests/test_release_framework.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
-| BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 5 em `.bigbang/tests/test_skills.py` | `73aeb15734aada45ef9bed3537d704c9e96b993d` |
+| BB-F-048 | RF-BB-048 | [instrucoes-e-modelos](Funcionalidade-instrucoes-e-modelos) | 5 em `.bigbang/tests/test_skills.py` | `8aea9ccd1b1589d29928b543f1e395352bf6d15a` |
 | BB-F-049 | RF-BB-049 | [names](Funcionalidade-names) | 31 em `.bigbang/tests/test_names_config.py` | `919e50058d5f2c8aae2126963ca29369dee3eb6f` |
 | BB-F-050 | RF-BB-050 | [nucleo-v3](Funcionalidade-nucleo-v3) | 69 em `.bigbang/tests/test_core_v3.py`, `.bigbang/tests/test_claims_v3.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-051 | RF-BB-051 | [quadro-unico](Funcionalidade-quadro-unico) | 58 em `.bigbang/tests/test_board_v3.py`, `.bigbang/tests/test_framework_stack.py` | `f9832d9bff9df45ee56689171fd1f537a0e5e97d` |
