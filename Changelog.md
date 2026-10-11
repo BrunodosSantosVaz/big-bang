@@ -3,6 +3,27 @@
 Mudanças do framework em português, no formato Keep a Changelog. Passos de atualização e histórico das versões
 anteriores estão em [MIGRACAO.md](https://github.com/BrunodosSantosVaz/big-bang/blob/89d2c98fbeaa721f4e2ed5acf2c0d65f8b3de9f9/.bigbang/MIGRACAO.md). A versão instalada é registrada em `.bigbang/VERSION`.
 
+## [3.0.0] - 2026-10-11
+
+### Adicionado
+
+- Quadro único de 15 estados (Brainstorm a Done, mais Rejected e Cancelled), com o estado derivado dos recibos de cada issue e um controlador que transforma eventos do GitHub em movimentos validados.
+- Modelo B: o épico é só um agrupador, as tarefas nascem da `develop` e fecham no merge, a release é cortada da `develop` e o que mudou o artefato sem homologação vai para produção com a feature flag desligada.
+- Check único `gate` na CI; posse por travas atômicas (`refs/bigbang/locks/`) com retomada só por ordem do dono; recibos idempotentes; reprovação com motivo, retorno e limite de tentativas.
+- Modos `normal`, `flash` e `autonomous`; o autonomous só age dentro do contrato `autonomy.toml` e o `bb autonomy check` recusa repositórios sem os controles exigidos.
+- Esteira própria do framework (`bb generate --framework`, workflows `bb-framework-*`), com candidata reprodutível, `.sha256` e atestação.
+- Migração guiada para quem usa a v2: `bb migrate config|board|workflow|labels`, cada parte com `--dry-run`, snapshot e volta em ordem inversa, e a skill `bb-migrate`.
+- Skills e processos próprios da v3 (`bb-reject` e as versões adaptadas das demais) e `bb init` fundando sistemas já na v3.
+
+### Alterado
+
+- Identificadores, labels, chaves do `bigbang.toml` e comandos da CLI em inglês, com os nomes em português ainda aceitos como alias. O `bb update` para a 3.0.0 não muda o comportamento de nenhum projeto existente.
+- README e Wiki reescritos para o fluxo v3.
+
+### Corrigido
+
+- Sistemas fundados antes do PR #236 herdaram a seção do próprio framework no AGENTS.md; `bb migrate config` a remove.
+
 ## [2.0.1] - 2026-10-09
 
 ### Corrigido
