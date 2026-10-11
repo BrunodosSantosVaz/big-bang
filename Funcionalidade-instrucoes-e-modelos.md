@@ -20,7 +20,7 @@ Selecionar a skill adequada, ler instruções operacionais e padrões, resolver 
 
 ## Validações
 
-Públicos usam Wiki e privados preservam caminhos; Flash mantém documentação, testes prévios e revisão; autorização vigente do dono tem precedência sobre pedidos repetidos.
+Públicos usam Wiki e privados preservam caminhos; Flash mantém documentação, testes prévios e revisão; autorização vigente do dono tem precedência sobre pedidos repetidos. A skill de atualização orienta projetos públicos ainda na v3.0.0 a gravar e propor a revisão dos hashes documentais no mesmo PR, sem publicar a Wiki.
 
 ## Alternativas e erros
 

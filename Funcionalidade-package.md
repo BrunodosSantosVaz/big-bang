@@ -20,7 +20,7 @@ Ordenar arquivos, fixar metadados e gzip sem timestamp; gerar tarball e SHA-256;
 
 ## Validações
 
-Somente arquivos regulares da camada são aceitos; caminhos absolutos, traversal e links do tarball são recusados.
+Somente arquivos regulares da camada são aceitos; caminhos absolutos, traversal e links do tarball são recusados. As notas da v3.0.0 orientam projetos públicos a propor a revisão documental após atualizar, sem publicar a Wiki automaticamente.
 
 ## Alternativas e erros
 
