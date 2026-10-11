@@ -72,3 +72,5 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 - Privacidade: privados preservam destino e procedimentos atuais; exposição pública exige auditoria.
 
 As garantias com IDs originais (ARQ, SEG, COD, TST, DOC, API, DAD, FE e OBS) permanecem instruções operacionais consumidas por IAs no framework. [Especificação](Especificacao) conserva critérios de Fundação e construção. [Matriz](Rastreabilidade) fornece evidências por módulo.
+
+| RF-BB-056 | Gerar e operar a esteira própria do Big Bang, preservando o lançador, os checks estruturais e os nomes dos pacotes do atualizador. | [BB-F-056](Funcionalidade-framework-pipeline) |

@@ -111,3 +111,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Fontes rastreadas
 
 - [`.bigbang/bb/pipeline_cli.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/24f19ac8ad23e0307ce8797a264012fc0832bb2b/.bigbang/bb/pipeline_cli.py)
+
+## Integração com a esteira própria (#251)
+
+Write-version no perfil framework prepara VERSION, modelo, snapshots, workflows e CHECKSUMS. A verificação da comunidade preserva a auditoria dos painéis atuais durante a transição.

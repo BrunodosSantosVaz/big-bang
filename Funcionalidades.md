@@ -61,3 +61,5 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-055 — skills-processo-v3](Funcionalidade-skills-processo-v3)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)
+
+- [BB-F-056 · Esteira própria do Big Bang](Funcionalidade-framework-pipeline)

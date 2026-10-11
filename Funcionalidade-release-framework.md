@@ -64,3 +64,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.github/workflows/bb-framework-ci.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.github/workflows/bb-framework-ci.yml)
 - [`.github/workflows/bb-framework-faxina.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.github/workflows/bb-framework-faxina.yml)
 - [`.github/workflows/bb-framework-release.yml`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.github/workflows/bb-framework-release.yml)
+
+## Integração com a esteira própria (#251)
+
+A publicação antiga fica limitada às tags anteriores à v3; a esteira própria assume as tags v3 e posteriores, evitando duas publicações da mesma versão.

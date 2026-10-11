@@ -120,3 +120,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Fontes rastreadas
 
 - [`.bigbang/bb/pipeline.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/bb/pipeline.py)
+
+## Integração com a esteira própria (#251)
+
+A matriz compiled aceita universal em ubuntu-24.04. A esteira própria mantém o pacote e .sha256 com os nomes históricos do atualizador, sem rc nos nomes dos assets.

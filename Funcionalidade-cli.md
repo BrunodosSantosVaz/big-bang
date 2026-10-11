@@ -116,3 +116,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.bigbang/bb/__init__.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/bb/__init__.py)
 - [`.bigbang/bin/bb.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/bin/bb.py)
 - [`.bigbang/bin/bb`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/bin/bb)
+
+## Integração com a esteira própria (#251)
+
+`bb generate --framework` gera a esteira própria somente na origem; `bb framework prepare <versão>` e `bb framework candidate --output <pasta>` são comandos de manutenção. `--framework` e `--pipeline` são mutuamente exclusivos.

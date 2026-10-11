@@ -96,3 +96,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Fontes rastreadas
 
 - [`.bigbang/bb/init.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/bb/init.py)
+
+## Integração com a esteira própria (#251)
+
+Init remove .bigbang-framework.toml herdado; F5 continua removendo todos os workflows bb-framework-. Os cenários do lançador conferem ambas as remoções.

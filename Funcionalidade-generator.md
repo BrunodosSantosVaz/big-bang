@@ -100,3 +100,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Fontes rastreadas
 
 - [`.bigbang/bb/generator.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/791cb3115bf1da53207c00ade6b5c75a260ad4f1/.bigbang/bb/generator.py)
+
+## Integração com a esteira própria (#251)
+
+O perfil framework gera apenas workflows da árvore v3, prefixados bb-framework-, com guarda de repositório em todo job. Mantém instruções iniciais e os três workflows transitórios. A candidata e o gate usam a camada pipeline/framework.

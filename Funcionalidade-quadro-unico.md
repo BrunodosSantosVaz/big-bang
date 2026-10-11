@@ -189,3 +189,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 - [`.bigbang/bb/board.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/bb/board.py)
 - [`.bigbang/bb/controller.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/bb/controller.py)
 - [`.bigbang/bb/flow_cli.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/94155836a981e9912a59f2c826afcff7baa4f073/.bigbang/bb/flow_cli.py)
+
+## Integração com a esteira própria (#251)
+
+A publicação do perfil framework delega a promoção ao verificador de pacote/.sha256, sem reconstruir nem renomear os assets do atualizador.

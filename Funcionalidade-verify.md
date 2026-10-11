@@ -74,3 +74,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Fontes rastreadas
 
 - [`.bigbang/bb/verify.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/verify.py)
+
+## Integração com a esteira própria (#251)
+
+Verify recusa .bigbang-framework.toml fora da origem ou em sistema já fundado. Template sem identidade de repositório permanece inativo e não fundado.

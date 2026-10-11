@@ -142,3 +142,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 ## Exemplo da versão 2.0.1
 
 O exemplo de bigbang.toml agora declara 2.0.1, igual ao VERSION do pacote. A validação de versão permanece ativa e rejeita divergência, como demonstrou a CI quando o exemplo ainda declarava 2.0.0. A correção atualiza o exemplo e regenera snapshots, preservando as asserções existentes.
+
+## Integração com a esteira própria (#251)
+
+Na origem, a ausência de bigbang.toml permite ler .bigbang-framework.toml. Isso não funda o template. O sistema universal é um alvo compiled neutro, usado para o pacote do framework.

@@ -67,3 +67,5 @@ As raízes do inventário incluem .bigbang, os workflows próprios e instruçõe
 O núcleo não possui API HTTP, banco, cadastro nem telas de aplicativo próprias: CLI, formulários e GitHub são suas interfaces. A referência CLI documenta os contratos e retornos. AWS/PaaS reservados não contam como deploy entregue. Links internos e imagens são verificados no snapshot; links externos têm revisão separada. Social preview preparado não prova upload: a instalação personalizada está pendente de interface autenticada do GitHub.
 
 `bb documentacao inventario` expõe as fontes; `bb documentacao validar --publicada --comunidade` confere cobertura, conteúdo, rastreio, hashes, links, HEAD remoto e comunidade. Alteração de fonte exige revisão documental correspondente; atualizar só o hash não satisfaz o processo.
+
+| RF-BB-056 | [BB-F-056](Funcionalidade-framework-pipeline) | `.bigbang/bb/framework.py`, camada `pipeline/framework` e workflows `bb-framework-*` | `test_framework_pipeline.py`, `test_launcher.py` |
