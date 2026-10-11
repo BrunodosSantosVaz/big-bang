@@ -61,7 +61,7 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 | RF-BB-053 | Gerar para projetos no fluxo agrupador a esteira v3 com check único gate, controlador, botões e instruções da v3, sem misturar com a esteira legada. | [BB-F-053](Funcionalidade-esteira-v3) |
 | RF-BB-054 | Aplicar nos portões da v3 o modo do projeto: normal com o dono, Flash delegando o comum e autonomous só dentro do contrato autonomy.toml, com a identidade de quem aprovou em cada recibo. | [BB-F-054](Funcionalidade-modos-autonomia) |
 | RF-BB-055 | Instruir as IAs no fluxo v3 com skills e processos próprios, sem mudar as skills e os processos dos projetos que ainda usam o fluxo anterior. | [BB-F-055](Funcionalidade-skills-processo-v3) |
-| RF-BB-057 | Migração opcional config → board → workflow → labels, com evidências, snapshots e rollback. | [BB-F-057](Funcionalidade-migracao-v3) |
+| RF-BB-056 | Esteira própria v3 do framework com bootstrap confiável, pacote reprodutível e isolamento do lançador. | [BB-F-056](Funcionalidade-framework-pipeline) |
 
 ## Requisitos não funcionais e regras
 
@@ -73,3 +73,4 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 - Privacidade: privados preservam destino e procedimentos atuais; exposição pública exige auditoria.
 
 As garantias com IDs originais (ARQ, SEG, COD, TST, DOC, API, DAD, FE e OBS) permanecem instruções operacionais consumidas por IAs no framework. [Especificação](Especificacao) conserva critérios de Fundação e construção. [Matriz](Rastreabilidade) fornece evidências por módulo.
+| RF-BB-057 | Migração opcional config → board → workflow → labels, com evidências, snapshots e rollback. | [BB-F-057](Funcionalidade-migracao-v3) |
