@@ -75,10 +75,9 @@ Todas as ações com impacto externo ou escrita crítica operam com **simulaçã
   - Cria o Milestone correspondente no GitHub.
   - Adquire a trava atômica de versão e lista os épicos participantes.
 
-### `bb-candidate.yml.tmpl` · Botão *Candidate* (específico de perfil)
-- **Gatilho:** `workflow_dispatch` na branch `release/x.y.z`.
-- **Inputs:**
-  - `dry_run` (boolean, default: `true`): simulação da geração da candidata.
+### `bb-candidate.yml.tmpl` · Candidata (específico de perfil)
+- **Gatilho:** `push` em `release/**`. Não é botão: a candidata nasce quando a release é cortada ou recebe uma correção.
+- **Segurança:** o job `candidate-ready`, que usa o `PROJECT_TOKEN`, faz checkout da `develop` (código confiável); a branch da release é só dado (`--branch`).
 - **Quando rodar:** Para disponibilizar uma versão candidata para testes de homologação (QA).
 - **O que faz:**
   - Corta a tag da candidata `vX.Y.Z-rc.N`.
