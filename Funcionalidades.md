@@ -58,5 +58,6 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-052 — fluxo-agrupador](Funcionalidade-fluxo-agrupador)
 - [BB-F-053 — esteira-v3](Funcionalidade-esteira-v3)
 - [BB-F-054 — modos-autonomia](Funcionalidade-modos-autonomia)
+- [BB-F-055 — skills-processo-v3](Funcionalidade-skills-processo-v3)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)
