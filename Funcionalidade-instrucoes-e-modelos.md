@@ -1,6 +1,6 @@
 # Skills, agentes, processos e modelos
 
-Funcionalidade `BB-F-048` · requisito `RF-BB-048` · versão documentada **2.0.1** · código `b114d2d076f74e364df290e3cae40f55e22495f1`.
+Funcionalidade `BB-F-048` · requisito `RF-BB-048` · versão documentada **2.0.1** · código `4c10eb3217364a0e0688895ea8a3636896521dfb`.
 
 ## Finalidade
 
@@ -40,448 +40,448 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### AGENTS.base.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/AGENTS.base.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/AGENTS.base.md).
 
 ### AGENTS.inicial.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/AGENTS.inicial.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/AGENTS.inicial.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/agents/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/agents/README.md).
 
 ### pesquisador.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/agents/pesquisador.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/agents/pesquisador.md).
 
 ### revisor-pr.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/agents/revisor-pr.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/agents/revisor-pr.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/hooks/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/hooks/README.md).
 
 ### ADR.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/ADR.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/ADR.md).
 
 ### AGENTS.projeto.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/AGENTS.projeto.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/AGENTS.projeto.md).
 
 ### DESIGN.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/DESIGN.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/DESIGN.md).
 
 ### PRODUTO.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/PRODUTO.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/PRODUTO.md).
 
 ### README-sistema.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/README-sistema.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/README-sistema.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/README.md).
 
 ### RN.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/RN.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/RN.md).
 
 ### STACK.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/STACK.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/STACK.md).
 
 ### arc42.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/arc42.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/arc42.md).
 
 ### c4-conteineres.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/c4-conteineres.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/c4-conteineres.md).
 
 ### c4-contexto.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/c4-contexto.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/c4-contexto.md).
 
 ### checklist-producao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/checklist-producao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/checklist-producao.md).
 
 ### runbook-deploy.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/runbook-deploy.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/runbook-deploy.md).
 
 ### runbook-voltar-versao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/runbook-voltar-versao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/runbook-voltar-versao.md).
 
 ### README-publico.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/README-publico.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/README-publico.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/README.md).
 
 ### api.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/api.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/api.md).
 
 ### arquitetura.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/arquitetura.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/arquitetura.md).
 
 ### codigo.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/codigo.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/codigo.md).
 
 ### dados.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/dados.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/dados.md).
 
 ### documentacao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/documentacao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/documentacao.md).
 
 ### frontend.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/frontend.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/frontend.md).
 
 ### observabilidade.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/observabilidade.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/observabilidade.md).
 
 ### seguranca.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/seguranca.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/seguranca.md).
 
 ### testes.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/testes.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/testes.md).
 
 ### 01-visao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/01-visao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/01-visao.md).
 
 ### 02-fundacao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/02-fundacao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/02-fundacao.md).
 
 ### 03-planejamento.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/03-planejamento.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/03-planejamento.md).
 
 ### 04-paineis.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/04-paineis.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/04-paineis.md).
 
 ### 05-sprint.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/05-sprint.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/05-sprint.md).
 
 ### 06-execucao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/06-execucao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/06-execucao.md).
 
 ### 07-branches-e-commits.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/07-branches-e-commits.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/07-branches-e-commits.md).
 
 ### 08-revisao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/08-revisao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/08-revisao.md).
 
 ### 09-entrega.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/09-entrega.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/09-entrega.md).
 
 ### 10-bugs-e-hotfix.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/10-bugs-e-hotfix.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/10-bugs-e-hotfix.md).
 
 ### 11-seguranca-operacional.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/11-seguranca-operacional.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/11-seguranca-operacional.md).
 
 ### 12-tecnologia-nova.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/12-tecnologia-nova.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/12-tecnologia-nova.md).
 
 ### 13-varias-ias.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/13-varias-ias.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/13-varias-ias.md).
 
 ### 14-automacoes.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/14-automacoes.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/14-automacoes.md).
 
 ### 15-atualizacao-do-framework.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/15-atualizacao-do-framework.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/15-atualizacao-do-framework.md).
 
 ### 16-conversas.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/16-conversas.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/16-conversas.md).
 
 ### 17-flash.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/17-flash.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/17-flash.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/README.md).
 
 ### 18-documentacao.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/18-documentacao.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/18-documentacao.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/README.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-atualizar/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-atualizar/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-auditar-seguranca/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-auditar-seguranca/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-codar-tarefa/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-codar-tarefa/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-corrigir-bug/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-corrigir-bug/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-design-kit/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-design-kit/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-documentar-epico/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-documentar-epico/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-entregar-epico/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-entregar-epico/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-entrevista-produto/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-entrevista-produto/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-escolher-stack/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-escolher-stack/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-escrever-testes-aceite/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-escrever-testes-aceite/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-gerar/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-gerar/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-iniciar-projeto/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-iniciar-projeto/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-montar-github/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-montar-github/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-nova-tecnologia/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-nova-tecnologia/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-prototipar/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-prototipar/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-refinar-backlog/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-refinar-backlog/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-retrospectiva/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-retrospectiva/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-rodar-sprint/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-rodar-sprint/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-status/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-status/SKILL.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-triar-issue/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-triar-issue/SKILL.md).
 
 ### CODE_OF_CONDUCT.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/comunidade/CODE_OF_CONDUCT.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/comunidade/CODE_OF_CONDUCT.md).
 
 ### CONTRIBUTING.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/comunidade/CONTRIBUTING.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/comunidade/CONTRIBUTING.md).
 
 ### SECURITY.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/comunidade/SECURITY.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/comunidade/SECURITY.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/nucleo/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/nucleo/README.md).
 
 ### bb-pesquisador.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-pesquisador.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-pesquisador.md).
 
 ### bb-revisor-pr.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-revisor-pr.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-revisor-pr.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/compilado/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/compilado/README.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/README.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/alvos/aws/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/alvos/aws/README.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/alvos/paas/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/alvos/paas/README.md).
 
 ### README.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/alvos/vps-docker/README.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/alvos/vps-docker/README.md).
 
 ### pull_request_template.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/nucleo/arquivos/.github/pull_request_template.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/nucleo/arquivos/.github/pull_request_template.md).
 
 ### AGENTS.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/AGENTS.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/AGENTS.md).
 
 ### CLAUDE.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/CLAUDE.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/CLAUDE.md).
 
 ### SKILL.md
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-migrate/SKILL.md).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-migrate/SKILL.md).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_skills.py:test_catalogo_e_formato_agent_skills`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_skills.py)
-- [`.bigbang/tests/test_skills.py:test_skills_descobertas_antes_do_init_sem_esteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_skills.py)
-- [`.bigbang/tests/test_skills.py:test_edicao_de_uma_copia_reprova_e_gerador_repara`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_skills.py)
-- [`.bigbang/tests/test_skills.py:test_skill_do_projeto_e_preservada`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_skills.py)
-- [`.bigbang/tests/test_skills.py:test_catalogo_e_formato_agent_skills`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_skills.py)
+- [`.bigbang/tests/test_skills.py:test_catalogo_e_formato_agent_skills`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_skills.py)
+- [`.bigbang/tests/test_skills.py:test_skills_descobertas_antes_do_init_sem_esteira`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_skills.py)
+- [`.bigbang/tests/test_skills.py:test_edicao_de_uma_copia_reprova_e_gerador_repara`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_skills.py)
+- [`.bigbang/tests/test_skills.py:test_skill_do_projeto_e_preservada`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_skills.py)
+- [`.bigbang/tests/test_skills.py:test_catalogo_e_formato_agent_skills`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_skills.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/AGENTS.base.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/AGENTS.base.md)
-- [`.bigbang/AGENTS.inicial.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/AGENTS.inicial.md)
-- [`.bigbang/agents/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/agents/README.md)
-- [`.bigbang/agents/pesquisador.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/agents/pesquisador.md)
-- [`.bigbang/agents/revisor-pr.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/agents/revisor-pr.md)
-- [`.bigbang/hooks/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/hooks/README.md)
-- [`.bigbang/modelos/ADR.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/ADR.md)
-- [`.bigbang/modelos/AGENTS.projeto.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/AGENTS.projeto.md)
-- [`.bigbang/modelos/DESIGN.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/DESIGN.md)
-- [`.bigbang/modelos/PRODUTO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/PRODUTO.md)
-- [`.bigbang/modelos/README-sistema.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/README-sistema.md)
-- [`.bigbang/modelos/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/README.md)
-- [`.bigbang/modelos/RN.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/RN.md)
-- [`.bigbang/modelos/STACK.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/STACK.md)
-- [`.bigbang/modelos/arc42.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/arc42.md)
-- [`.bigbang/modelos/c4-conteineres.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/c4-conteineres.md)
-- [`.bigbang/modelos/c4-contexto.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/c4-contexto.md)
-- [`.bigbang/modelos/checklist-producao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/checklist-producao.md)
-- [`.bigbang/modelos/runbook-deploy.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/runbook-deploy.md)
-- [`.bigbang/modelos/runbook-voltar-versao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/runbook-voltar-versao.md)
-- [`.bigbang/modelos/README-publico.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/README-publico.md)
-- [`.bigbang/padroes/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/README.md)
-- [`.bigbang/padroes/api.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/api.md)
-- [`.bigbang/padroes/arquitetura.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/arquitetura.md)
-- [`.bigbang/padroes/codigo.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/codigo.md)
-- [`.bigbang/padroes/dados.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/dados.md)
-- [`.bigbang/padroes/documentacao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/documentacao.md)
-- [`.bigbang/padroes/frontend.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/frontend.md)
-- [`.bigbang/padroes/observabilidade.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/observabilidade.md)
-- [`.bigbang/padroes/seguranca.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/seguranca.md)
-- [`.bigbang/padroes/testes.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/padroes/testes.md)
-- [`.bigbang/processo/01-visao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/01-visao.md)
-- [`.bigbang/processo/02-fundacao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/02-fundacao.md)
-- [`.bigbang/processo/03-planejamento.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/03-planejamento.md)
-- [`.bigbang/processo/04-paineis.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/04-paineis.md)
-- [`.bigbang/processo/05-sprint.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/05-sprint.md)
-- [`.bigbang/processo/06-execucao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/06-execucao.md)
-- [`.bigbang/processo/07-branches-e-commits.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/07-branches-e-commits.md)
-- [`.bigbang/processo/08-revisao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/08-revisao.md)
-- [`.bigbang/processo/09-entrega.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/09-entrega.md)
-- [`.bigbang/processo/10-bugs-e-hotfix.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/10-bugs-e-hotfix.md)
-- [`.bigbang/processo/11-seguranca-operacional.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/11-seguranca-operacional.md)
-- [`.bigbang/processo/12-tecnologia-nova.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/12-tecnologia-nova.md)
-- [`.bigbang/processo/13-varias-ias.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/13-varias-ias.md)
-- [`.bigbang/processo/14-automacoes.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/14-automacoes.md)
-- [`.bigbang/processo/15-atualizacao-do-framework.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/15-atualizacao-do-framework.md)
-- [`.bigbang/processo/16-conversas.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/16-conversas.md)
-- [`.bigbang/processo/17-flash.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/17-flash.md)
-- [`.bigbang/processo/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/README.md)
-- [`.bigbang/processo/18-documentacao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/processo/18-documentacao.md)
-- [`.bigbang/skills/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/README.md)
-- [`.bigbang/skills/bb-atualizar/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-atualizar/SKILL.md)
-- [`.bigbang/skills/bb-auditar-seguranca/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-auditar-seguranca/SKILL.md)
-- [`.bigbang/skills/bb-codar-tarefa/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-codar-tarefa/SKILL.md)
-- [`.bigbang/skills/bb-corrigir-bug/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-corrigir-bug/SKILL.md)
-- [`.bigbang/skills/bb-design-kit/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-design-kit/SKILL.md)
-- [`.bigbang/skills/bb-documentar-epico/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-documentar-epico/SKILL.md)
-- [`.bigbang/skills/bb-entregar-epico/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-entregar-epico/SKILL.md)
-- [`.bigbang/skills/bb-entrevista-produto/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-entrevista-produto/SKILL.md)
-- [`.bigbang/skills/bb-escolher-stack/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-escolher-stack/SKILL.md)
-- [`.bigbang/skills/bb-escrever-testes-aceite/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-escrever-testes-aceite/SKILL.md)
-- [`.bigbang/skills/bb-gerar/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-gerar/SKILL.md)
-- [`.bigbang/skills/bb-iniciar-projeto/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-iniciar-projeto/SKILL.md)
-- [`.bigbang/skills/bb-montar-github/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-montar-github/SKILL.md)
-- [`.bigbang/skills/bb-nova-tecnologia/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-nova-tecnologia/SKILL.md)
-- [`.bigbang/skills/bb-prototipar/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-prototipar/SKILL.md)
-- [`.bigbang/skills/bb-refinar-backlog/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-refinar-backlog/SKILL.md)
-- [`.bigbang/skills/bb-retrospectiva/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-retrospectiva/SKILL.md)
-- [`.bigbang/skills/bb-rodar-sprint/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-rodar-sprint/SKILL.md)
-- [`.bigbang/skills/bb-status/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-status/SKILL.md)
-- [`.bigbang/skills/bb-triar-issue/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-triar-issue/SKILL.md)
-- [`.bigbang/modelos/comunidade/CODE_OF_CONDUCT.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/comunidade/CODE_OF_CONDUCT.md)
-- [`.bigbang/modelos/comunidade/CONTRIBUTING.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/comunidade/CONTRIBUTING.md)
-- [`.bigbang/modelos/comunidade/SECURITY.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/comunidade/SECURITY.md)
-- [`.bigbang/esteira/nucleo/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/nucleo/README.md)
-- [`.bigbang/esteira/sempre/arquivos/.claude/agents/bb-pesquisador.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-pesquisador.md)
-- [`.bigbang/esteira/sempre/arquivos/.claude/agents/bb-revisor-pr.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-revisor-pr.md)
-- [`.bigbang/esteira/perfis/compilado/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/compilado/README.md)
-- [`.bigbang/esteira/perfis/deploy/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/README.md)
-- [`.bigbang/esteira/perfis/deploy/alvos/aws/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/alvos/aws/README.md)
-- [`.bigbang/esteira/perfis/deploy/alvos/paas/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/alvos/paas/README.md)
-- [`.bigbang/esteira/perfis/deploy/alvos/vps-docker/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/perfis/deploy/alvos/vps-docker/README.md)
-- [`.bigbang/esteira/nucleo/arquivos/.github/pull_request_template.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/esteira/nucleo/arquivos/.github/pull_request_template.md)
-- [`AGENTS.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/AGENTS.md)
-- [`CLAUDE.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/CLAUDE.md)
-- [`.bigbang/skills/bb-migrate/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/skills/bb-migrate/SKILL.md)
+- [`.bigbang/AGENTS.base.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/AGENTS.base.md)
+- [`.bigbang/AGENTS.inicial.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/AGENTS.inicial.md)
+- [`.bigbang/agents/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/agents/README.md)
+- [`.bigbang/agents/pesquisador.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/agents/pesquisador.md)
+- [`.bigbang/agents/revisor-pr.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/agents/revisor-pr.md)
+- [`.bigbang/hooks/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/hooks/README.md)
+- [`.bigbang/modelos/ADR.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/ADR.md)
+- [`.bigbang/modelos/AGENTS.projeto.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/AGENTS.projeto.md)
+- [`.bigbang/modelos/DESIGN.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/DESIGN.md)
+- [`.bigbang/modelos/PRODUTO.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/PRODUTO.md)
+- [`.bigbang/modelos/README-sistema.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/README-sistema.md)
+- [`.bigbang/modelos/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/README.md)
+- [`.bigbang/modelos/RN.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/RN.md)
+- [`.bigbang/modelos/STACK.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/STACK.md)
+- [`.bigbang/modelos/arc42.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/arc42.md)
+- [`.bigbang/modelos/c4-conteineres.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/c4-conteineres.md)
+- [`.bigbang/modelos/c4-contexto.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/c4-contexto.md)
+- [`.bigbang/modelos/checklist-producao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/checklist-producao.md)
+- [`.bigbang/modelos/runbook-deploy.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/runbook-deploy.md)
+- [`.bigbang/modelos/runbook-voltar-versao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/runbook-voltar-versao.md)
+- [`.bigbang/modelos/README-publico.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/README-publico.md)
+- [`.bigbang/padroes/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/README.md)
+- [`.bigbang/padroes/api.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/api.md)
+- [`.bigbang/padroes/arquitetura.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/arquitetura.md)
+- [`.bigbang/padroes/codigo.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/codigo.md)
+- [`.bigbang/padroes/dados.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/dados.md)
+- [`.bigbang/padroes/documentacao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/documentacao.md)
+- [`.bigbang/padroes/frontend.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/frontend.md)
+- [`.bigbang/padroes/observabilidade.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/observabilidade.md)
+- [`.bigbang/padroes/seguranca.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/seguranca.md)
+- [`.bigbang/padroes/testes.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/padroes/testes.md)
+- [`.bigbang/processo/01-visao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/01-visao.md)
+- [`.bigbang/processo/02-fundacao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/02-fundacao.md)
+- [`.bigbang/processo/03-planejamento.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/03-planejamento.md)
+- [`.bigbang/processo/04-paineis.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/04-paineis.md)
+- [`.bigbang/processo/05-sprint.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/05-sprint.md)
+- [`.bigbang/processo/06-execucao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/06-execucao.md)
+- [`.bigbang/processo/07-branches-e-commits.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/07-branches-e-commits.md)
+- [`.bigbang/processo/08-revisao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/08-revisao.md)
+- [`.bigbang/processo/09-entrega.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/09-entrega.md)
+- [`.bigbang/processo/10-bugs-e-hotfix.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/10-bugs-e-hotfix.md)
+- [`.bigbang/processo/11-seguranca-operacional.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/11-seguranca-operacional.md)
+- [`.bigbang/processo/12-tecnologia-nova.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/12-tecnologia-nova.md)
+- [`.bigbang/processo/13-varias-ias.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/13-varias-ias.md)
+- [`.bigbang/processo/14-automacoes.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/14-automacoes.md)
+- [`.bigbang/processo/15-atualizacao-do-framework.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/15-atualizacao-do-framework.md)
+- [`.bigbang/processo/16-conversas.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/16-conversas.md)
+- [`.bigbang/processo/17-flash.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/17-flash.md)
+- [`.bigbang/processo/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/README.md)
+- [`.bigbang/processo/18-documentacao.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/processo/18-documentacao.md)
+- [`.bigbang/skills/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/README.md)
+- [`.bigbang/skills/bb-atualizar/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-atualizar/SKILL.md)
+- [`.bigbang/skills/bb-auditar-seguranca/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-auditar-seguranca/SKILL.md)
+- [`.bigbang/skills/bb-codar-tarefa/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-codar-tarefa/SKILL.md)
+- [`.bigbang/skills/bb-corrigir-bug/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-corrigir-bug/SKILL.md)
+- [`.bigbang/skills/bb-design-kit/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-design-kit/SKILL.md)
+- [`.bigbang/skills/bb-documentar-epico/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-documentar-epico/SKILL.md)
+- [`.bigbang/skills/bb-entregar-epico/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-entregar-epico/SKILL.md)
+- [`.bigbang/skills/bb-entrevista-produto/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-entrevista-produto/SKILL.md)
+- [`.bigbang/skills/bb-escolher-stack/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-escolher-stack/SKILL.md)
+- [`.bigbang/skills/bb-escrever-testes-aceite/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-escrever-testes-aceite/SKILL.md)
+- [`.bigbang/skills/bb-gerar/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-gerar/SKILL.md)
+- [`.bigbang/skills/bb-iniciar-projeto/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-iniciar-projeto/SKILL.md)
+- [`.bigbang/skills/bb-montar-github/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-montar-github/SKILL.md)
+- [`.bigbang/skills/bb-nova-tecnologia/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-nova-tecnologia/SKILL.md)
+- [`.bigbang/skills/bb-prototipar/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-prototipar/SKILL.md)
+- [`.bigbang/skills/bb-refinar-backlog/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-refinar-backlog/SKILL.md)
+- [`.bigbang/skills/bb-retrospectiva/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-retrospectiva/SKILL.md)
+- [`.bigbang/skills/bb-rodar-sprint/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-rodar-sprint/SKILL.md)
+- [`.bigbang/skills/bb-status/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-status/SKILL.md)
+- [`.bigbang/skills/bb-triar-issue/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-triar-issue/SKILL.md)
+- [`.bigbang/modelos/comunidade/CODE_OF_CONDUCT.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/comunidade/CODE_OF_CONDUCT.md)
+- [`.bigbang/modelos/comunidade/CONTRIBUTING.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/comunidade/CONTRIBUTING.md)
+- [`.bigbang/modelos/comunidade/SECURITY.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/comunidade/SECURITY.md)
+- [`.bigbang/esteira/nucleo/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/nucleo/README.md)
+- [`.bigbang/esteira/sempre/arquivos/.claude/agents/bb-pesquisador.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-pesquisador.md)
+- [`.bigbang/esteira/sempre/arquivos/.claude/agents/bb-revisor-pr.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/sempre/arquivos/.claude/agents/bb-revisor-pr.md)
+- [`.bigbang/esteira/perfis/compilado/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/compilado/README.md)
+- [`.bigbang/esteira/perfis/deploy/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/README.md)
+- [`.bigbang/esteira/perfis/deploy/alvos/aws/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/alvos/aws/README.md)
+- [`.bigbang/esteira/perfis/deploy/alvos/paas/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/alvos/paas/README.md)
+- [`.bigbang/esteira/perfis/deploy/alvos/vps-docker/README.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/perfis/deploy/alvos/vps-docker/README.md)
+- [`.bigbang/esteira/nucleo/arquivos/.github/pull_request_template.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/esteira/nucleo/arquivos/.github/pull_request_template.md)
+- [`AGENTS.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/AGENTS.md)
+- [`CLAUDE.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/CLAUDE.md)
+- [`.bigbang/skills/bb-migrate/SKILL.md`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/skills/bb-migrate/SKILL.md)
 
 ## Correspondência da versão 2.0.1
 

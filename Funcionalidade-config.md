@@ -1,6 +1,6 @@
 # Configuração estrita
 
-Funcionalidade `BB-F-006` · requisito `RF-BB-006` · versão documentada **2.0.1** · código `b114d2d076f74e364df290e3cae40f55e22495f1`.
+Funcionalidade `BB-F-006` · requisito `RF-BB-006` · versão documentada **2.0.1** · código `4c10eb3217364a0e0688895ea8a3636896521dfb`.
 
 ## Finalidade
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### config.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/bb/config.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/bb/config.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -70,74 +70,74 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### bigbang.toml.exemplo
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/bigbang.toml.exemplo).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/bigbang.toml.exemplo).
 
 ### flags.toml
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/flags.toml).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/flags.toml).
 
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_bb_config.py:test_exemplo_valido`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_compilado_valido_sem_secao_deploy`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_chaves_opcionais_do_deploy`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_recusa_chave_e_secao_desconhecidas`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_recusa_chave_obrigatoria_ausente`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_secao_do_perfil_ativo_e_obrigatoria`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_build_de_cada_sistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_alvo_conforme_o_perfil`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_esquema_de_alvos_e_extensivel_capacidades_sao_do_gerador`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_publico_exige_licenca`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_tipos`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_versao_igual_ao_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_repositorio_do_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_valores`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_codigos_de_saida`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_config_invalida`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_bb_config.py:test_toml_quebrado`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_bb_config.py)
-- [`.bigbang/tests/test_names_config.py:test_every_key_round_trips`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_values_round_trip`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_v3_only_keys_have_no_legacy_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_decision_labels_in_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_every_legacy_cli_command_has_one_v3_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_scenarios_translate_and_validate`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_both_files_load_into_the_same_views`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_v3_file_generates_exactly_the_expected_layer`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_get_answers_in_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_get_translates_plain_mappings`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_autonomous_mode_is_v3_only_and_reads_as_flash_in_the_legacy_view`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_mixed_file_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_errors_use_v3_names`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_legacy_values_are_refused_in_v3_files`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_single_board_needs_its_number_and_fills_the_legacy_view`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_workflow_model_values`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_already_v3_text_is_not_translated_again`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_missing_legacy_key_reports_the_key_that_was_asked`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_mixed_language_keys_and_internal_keys_are_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_consistent_keys_answer_in_both_languages`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_documentation_reads_a_v3_public_file`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_target_mode_reads_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_review_blockers_see_v3_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_set_config_value_in_each_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_legacy_value_in_a_v3_file_is_reported_once`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_non_text_mode_on_the_target_is_a_clean_refusal`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_legacy_workflow_needs_legacy_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_approval_label_follows_the_target_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_v3_errors_do_not_hide_structural_ones`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_config_get_in_both_languages_and_both_option_spellings`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_generate_and_verify_by_either_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_pipeline_subcommands_by_either_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
-- [`.bigbang/tests/test_names_config.py:test_decision_labels_follow_the_project_label_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_exemplo_valido`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_compilado_valido_sem_secao_deploy`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_chaves_opcionais_do_deploy`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_recusa_chave_e_secao_desconhecidas`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_recusa_chave_obrigatoria_ausente`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_secao_do_perfil_ativo_e_obrigatoria`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_build_de_cada_sistema`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_alvo_conforme_o_perfil`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_esquema_de_alvos_e_extensivel_capacidades_sao_do_gerador`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_publico_exige_licenca`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_tipos`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_versao_igual_ao_framework`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_repositorio_do_dono`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_valores`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_codigos_de_saida`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_config_invalida`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_bb_config.py:test_toml_quebrado`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_bb_config.py)
+- [`.bigbang/tests/test_names_config.py:test_every_key_round_trips`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_values_round_trip`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_v3_only_keys_have_no_legacy_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_decision_labels_in_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_every_legacy_cli_command_has_one_v3_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_scenarios_translate_and_validate`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_both_files_load_into_the_same_views`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_v3_file_generates_exactly_the_expected_layer`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_get_answers_in_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_get_translates_plain_mappings`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_autonomous_mode_is_v3_only_and_reads_as_flash_in_the_legacy_view`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_mixed_file_is_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_errors_use_v3_names`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_legacy_values_are_refused_in_v3_files`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_single_board_needs_its_number_and_fills_the_legacy_view`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_workflow_model_values`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_already_v3_text_is_not_translated_again`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_missing_legacy_key_reports_the_key_that_was_asked`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_mixed_language_keys_and_internal_keys_are_refused`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_consistent_keys_answer_in_both_languages`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_documentation_reads_a_v3_public_file`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_target_mode_reads_both_dialects`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_review_blockers_see_v3_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_set_config_value_in_each_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_legacy_value_in_a_v3_file_is_reported_once`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_non_text_mode_on_the_target_is_a_clean_refusal`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_legacy_workflow_needs_legacy_labels`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_approval_label_follows_the_target_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_v3_errors_do_not_hide_structural_ones`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_config_get_in_both_languages_and_both_option_spellings`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_generate_and_verify_by_either_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_pipeline_subcommands_by_either_name`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
+- [`.bigbang/tests/test_names_config.py:test_decision_labels_follow_the_project_label_dialect`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/tests/test_names_config.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/config.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/bb/config.py)
-- [`.bigbang/modelos/bigbang.toml.exemplo`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/bigbang.toml.exemplo)
-- [`.bigbang/modelos/flags.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/b114d2d076f74e364df290e3cae40f55e22495f1/.bigbang/modelos/flags.toml)
+- [`.bigbang/bb/config.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/bb/config.py)
+- [`.bigbang/modelos/bigbang.toml.exemplo`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/bigbang.toml.exemplo)
+- [`.bigbang/modelos/flags.toml`](https://github.com/BrunodosSantosVaz/big-bang/blob/4c10eb3217364a0e0688895ea8a3636896521dfb/.bigbang/modelos/flags.toml)
 
 ## Exemplo da versão 2.0.1
 

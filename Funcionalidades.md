@@ -62,3 +62,4 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-056 — framework-pipeline](Funcionalidade-framework-pipeline)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)
+- [BB-F-057 — migracao-v3](Funcionalidade-migracao-v3)
