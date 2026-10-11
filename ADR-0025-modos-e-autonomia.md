@@ -66,7 +66,8 @@ autorização irrestrita.
   então um PR não amplia o contrato que o julga.
 - Contrato ausente, inválido ou vencido bloqueia todos os portões no modo autônomo.
 - Risco ou portão fora do contrato também bloqueia o agente; só a decisão registrada do dono libera o portão.
-- `attempts` e `wip` do contrato substituem os limites padrão.
+- `attempts` e `wip` de um contrato válido substituem os limites padrão; o `wip` limita os épicos em andamento.
+- O próprio contrato nunca é delegado: todo PR que muda `autonomy.toml` (e os demais arquivos do dono) recebe `review:human` em qualquer modo.
 - A publicação no modo autônomo exige três condições:
   - o alvo listado em `targets`;
   - o portão `publish` delegado;

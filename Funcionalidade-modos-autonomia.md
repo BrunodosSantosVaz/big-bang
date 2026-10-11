@@ -1,6 +1,6 @@
 # Modos normal, flash e autonomous
 
-Funcionalidade `BB-F-054` · requisito `RF-BB-054` · versão documentada **2.0.1** · código `25807272f052d105bbd9974a6be5adb5c318f528`.
+Funcionalidade `BB-F-054` · requisito `RF-BB-054` · versão documentada **2.0.1** · código `ac5092cb14ed8b0e36533b18cfc6e688204a3434`.
 
 ## Finalidade
 
@@ -20,15 +20,15 @@ Todo comando bb da v3 carrega o autonomy.toml do checkout que o roda (na CI, a b
 
 ## Validações
 
-Contrato ausente, inválido ou vencido bloqueia todos os portões; risco ou portão fora do contrato bloqueia o agente; attempts e wip do contrato substituem os limites padrão; publicação fora da janela ou para alvo fora de targets é recusada; um agente nunca assina como o dono.
+Contrato ausente, ilegível, inválido (inclusive com tipos errados) ou vencido bloqueia todos os portões, sempre com mensagem; risco ou portão fora do contrato bloqueia o agente; attempts e wip de um contrato válido substituem os limites padrão, e o wip limita os épicos em andamento (In Progress e QA) na passagem Selected → In Progress; publicação fora da janela ou para alvo fora de targets é recusada; um agente nunca assina como o dono.
 
 ## Alternativas e erros
 
-Fora do contrato, só a decisão registrada do dono (bb decision) libera o portão, e o recibo grava owner:<login>; repositório privado numa conta pessoal Free, branch sem o gate obrigatório ou production aberta a outras branches fazem bb autonomy check e bb board create recusarem o modo.
+Fora do contrato, só a decisão registrada do dono (bb decision) libera o portão, e o recibo grava owner:<login>; repositório privado numa conta pessoal Free, branch sem o gate obrigatório ou production aberta a outras branches fazem bb autonomy check e bb board create recusarem o modo; também recusam um ruleset com bypass_actors, uma política de ambiente do tipo tag e o repositório privado cujo plano não pôde ser confirmado com o token do dono.
 
 ## Permissões
 
-Só o dono altera autonomy.toml e bigbang.toml (regra de ferro 9); a regra de ferro de produção muda somente no modo autonomous e somente dentro do contrato; um PR nunca amplia o contrato que o julga.
+Só o dono altera autonomy.toml e bigbang.toml (regra de ferro 9): todo PR que muda autonomy.toml, bigbang.toml, PRODUTO.md, STACK.md, DESIGN.md ou flags.toml recebe review:human em qualquer modo (owner:ai-review vale para os demais, nunca para autonomy.toml); flags.toml só é delegado quando o contrato válido diz flags = "agent"; a regra de ferro de produção muda somente no modo autonomous e somente dentro do contrato; um PR nunca amplia o contrato que o julga.
 
 ## Resultados
 
@@ -40,7 +40,7 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ### autonomy.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/bb/autonomy.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/bb/autonomy.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -55,27 +55,36 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_autonomy_v3.py:test_loaded_only_in_autonomous_mode_and_validated`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_contract_limits_replace_the_defaults`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_publish_needs_the_window_and_the_target`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_inside_the_contract_the_agent_approves_and_the_receipt_says_so`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_without_a_valid_contract_everything_is_blocked`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_risk_outside_the_contract_is_blocked_not_delegated`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_outside_the_contract_only_the_owner_decision_unblocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_owner_decision_is_recorded_as_the_owner`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_publish_outside_the_window_is_refused_in_autonomous_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_controls_in_place_pass`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_missing_gate_rule_or_open_environment_refuse`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_private_repository_on_a_free_personal_plan_refuses`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_missing_environment_refuses`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_every_command_sees_the_contract_of_the_checkout`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_autonomy_check_reports_contract_and_bootstrap`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_board_create_refuses_autonomous_mode_without_the_controls`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
-- [`.bigbang/tests/test_autonomy_v3.py:test_autonomous_agents_md_explains_the_contract`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_loaded_only_in_autonomous_mode_and_validated`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_contract_limits_replace_the_defaults`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_publish_needs_the_window_and_the_target`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_inside_the_contract_the_agent_approves_and_the_receipt_says_so`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_without_a_valid_contract_everything_is_blocked`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_risk_outside_the_contract_is_blocked_not_delegated`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_outside_the_contract_only_the_owner_decision_unblocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_owner_decision_is_recorded_as_the_owner`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_publish_outside_the_window_is_refused_in_autonomous_mode`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_controls_in_place_pass`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_missing_gate_rule_or_open_environment_refuse`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_private_repository_on_a_free_personal_plan_refuses`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_missing_environment_refuses`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_every_command_sees_the_contract_of_the_checkout`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_autonomy_check_reports_contract_and_bootstrap`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_board_create_refuses_autonomous_mode_without_the_controls`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_autonomous_agents_md_explains_the_contract`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_owner_files_always_need_the_owner_review`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_contract_flags_agent_lets_the_agent_switch_flags`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_wrong_types_block_with_a_message_instead_of_crashing`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_unreadable_contract_blocks`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_limits_come_only_from_a_usable_contract`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_wip_of_the_contract_limits_epics_in_progress`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_unknown_plan_of_a_private_repository_refuses`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_a_tag_policy_named_main_is_not_the_main_branch`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
+- [`.bigbang/tests/test_autonomy_v3.py:test_a_ruleset_with_bypass_actors_does_not_count`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/tests/test_autonomy_v3.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
 
 ## Fontes rastreadas
 
-- [`.bigbang/bb/autonomy.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/25807272f052d105bbd9974a6be5adb5c318f528/.bigbang/bb/autonomy.py)
+- [`.bigbang/bb/autonomy.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/ac5092cb14ed8b0e36533b18cfc6e688204a3434/.bigbang/bb/autonomy.py)
