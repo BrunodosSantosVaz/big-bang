@@ -8,7 +8,7 @@ Versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d9448270
 | BB-F-002 | RF-BB-002 | [checklist](Funcionalidade-checklist) | 6 em `.bigbang/tests/test_checklist.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-003 | RF-BB-003 | [checksums](Funcionalidade-checksums) | 17 em `.bigbang/tests/test_bb_verificar.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
 | BB-F-004 | RF-BB-004 | [cli](Funcionalidade-cli) | 20 em `.bigbang/tests/test_bb_config.py`, `.bigbang/tests/test_names_config.py` | `4c10eb3217364a0e0688895ea8a3636896521dfb` |
-| BB-F-005 | RF-BB-005 | [community_public](Funcionalidade-community_public) | 11 em `.bigbang/tests/test_community_public.py` | `9c73feb3e357a1216011eaf64bf4b5d944827087` |
+| BB-F-005 | RF-BB-005 | [community_public](Funcionalidade-community_public) | 13 em `.bigbang/tests/test_community_public.py` | `21eebbb0dab96eaee455ec4a6e291384dc1e81c5` |
 | BB-F-006 | RF-BB-006 | [config](Funcionalidade-config) | 51 em `.bigbang/tests/test_bb_config.py`, `.bigbang/tests/test_names_config.py`, `.bigbang/tests/test_deploy_custom.py` | `371a61ae5c993f6ba3fde76e77f91e64f0bf9c42` |
 | BB-F-007 | RF-BB-007 | [decisions](Funcionalidade-decisions) | 22 em `.bigbang/tests/test_decisao_revisao.py`, `.bigbang/tests/test_names_config.py` | `94155836a981e9912a59f2c826afcff7baa4f073` |
 | BB-F-008 | RF-BB-008 | [deploy_catalog](Funcionalidade-deploy_catalog) | 21 em `.bigbang/tests/test_deploy_catalog.py`, `.bigbang/tests/test_deploy_custom.py` | `371a61ae5c993f6ba3fde76e77f91e64f0bf9c42` |
