@@ -35,12 +35,20 @@ Configuração de entrega com `perfil = "deploy"` e `alvo = "aws"`. Variáveis `
 - Proíbe chaves estáticas de acesso (`AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`).
 - Emite aviso explícito de estágio Beta e link para a issue #316 em todas as operações e na geração do pipeline.
 
+## Alternativas e erros
+
+Variáveis obrigatórias ausentes (`AWS_REGION`, `AWS_S3_BUCKET`, `AWS_CLOUDFRONT_DISTRIBUTION_ID`), falha de autenticação OIDC ou erro de API da AWS interrompem a execução com código diferente de zero. O adaptador não provisiona recursos nem cria infraestrutura de modo implícito.
+
 ## Permissões
 
 Permissões mínimas na política IAM:
 - S3: `s3:ListBucket` no bucket e `s3:PutObject`, `s3:GetObject`, `s3:DeleteObject` nos objetos.
 - CloudFront: `cloudfront:CreateInvalidation` e `cloudfront:GetInvalidation` restritos à distribuição.
 - OIDC: `sts:AssumeRoleWithWebIdentity` restrito ao repositório GitHub via `repo:<OWNER>/<REPO>:*`.
+
+## Resultados
+
+Resultado esperado: Entregar sites estáticos no AWS S3 e CloudFront via autenticação OIDC e permissões mínimas em estágio Beta. O retorno e os arquivos afetados são conferidos pelos cenários rastreados abaixo; falha impede considerar a operação concluída.
 
 ## Referência da implementação
 
