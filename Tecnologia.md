@@ -12,6 +12,6 @@ O TOML é estrito: typo ou contrato incompatível bloqueia a operação. `CHECKS
 
 ## Integrações e dados
 
-GitHub REST/GraphQL para issues, labels, PRs, Projects, Discussions e releases; Git separado para Wiki; SSH/Docker Compose ou API Tsuru nos adaptadores implementados. Sessões de posse usam timestamps do GitHub e recibos locais em metadados Git. Tokens são variáveis/segredos do ambiente, nunca conteúdos documentados com valores.
+GitHub REST/GraphQL para issues, labels, PRs, Projects, Discussions e releases; Git separado para Wiki; SSH/Docker Compose, API Tsuru ou AWS S3 + CloudFront (OIDC) nos adaptadores implementados. Sessões de posse usam timestamps do GitHub e recibos locais em metadados Git. Tokens são variáveis/segredos do ambiente, nunca conteúdos documentados com valores.
 
 Veja [arquitetura](Arquitetura), [CLI](Referencia-CLI) e [ADRs](Decisoes).

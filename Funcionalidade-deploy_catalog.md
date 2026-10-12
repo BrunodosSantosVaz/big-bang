@@ -29,8 +29,7 @@ executa os scripts do projeto, sem o token que leu a release.
 ## Validações
 
 Os quatro caminhos devem permanecer dentro do projeto, sem symlinks que escapem da raiz ou apontem para `.bigbang`.
-O manifesto deve conter exatamente um digest SHA-256 imutável por serviço configurado. AWS, PaaS e formatos de
-pacote/estático continuam reservados e não são anunciados como implementados.
+O manifesto deve conter exatamente um digest SHA-256 imutável por serviço configurado. O alvo AWS é implementado em estágio Beta (S3 + CloudFront via OIDC, consumindo formato estático); PaaS permanece reservado e não é anunciado como implementado.
 
 ## Alternativas e erros
 
