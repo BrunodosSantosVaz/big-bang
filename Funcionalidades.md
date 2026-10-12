@@ -63,3 +63,4 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)
 - [BB-F-057 — migracao-v3](Funcionalidade-migracao-v3)
+- [BB-F-058 — deploy-pacotes-sha256](Deploy-pacotes)

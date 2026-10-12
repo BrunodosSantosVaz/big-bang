@@ -18,6 +18,7 @@
 - [Glossário](Glossario)
 - [Documentação e comunidade](Documentacao-publica)
 - [Operação](Operacao)
+- [Deploy de pacotes e arquivos](Deploy-pacotes)
 
 ## Referência técnica
 

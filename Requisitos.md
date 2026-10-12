@@ -74,3 +74,4 @@ Requisitos reconstruídos a partir das funcionalidades reais do código, seus te
 
 As garantias com IDs originais (ARQ, SEG, COD, TST, DOC, API, DAD, FE e OBS) permanecem instruções operacionais consumidas por IAs no framework. [Especificação](Especificacao) conserva critérios de Fundação e construção. [Matriz](Rastreabilidade) fornece evidências por módulo.
 | RF-BB-057 | Migração opcional config → board → workflow → labels, com evidências, snapshots e rollback. | [BB-F-057](Funcionalidade-migracao-v3) |
+| RF-BB-058 | Criar e promover pacotes/arquivos por manifesto SHA-256 imutável, sem rebuild e sem expor segredos aos scripts do projeto. | [BB-F-058](Deploy-pacotes) |
