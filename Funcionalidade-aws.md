@@ -1,6 +1,6 @@
 # Alvo AWS S3 + CloudFront (Beta)
 
-Funcionalidade `BB-F-049` · requisito `RF-BB-049` · versão documentada **2.0.1**.
+Funcionalidade `BB-F-059` · requisito `RF-BB-059` · versão documentada **3.0.1**.
 
 > [!WARNING]
 > **ESTÁGIO BETA / NÃO TESTADO EM CONTA AWS REAL**
