@@ -1,6 +1,6 @@
 # Comunidade e painéis públicos
 
-Funcionalidade `BB-F-005` · requisito `RF-BB-005` · versão documentada **2.0.1** · código `9c73feb3e357a1216011eaf64bf4b5d944827087`.
+Funcionalidade `BB-F-005` · requisito `RF-BB-005` · versão documentada **3.0.1** · código `17e3984193225e8a8aa5a516f24d00d330509a4f`.
 
 ## Finalidade
 
@@ -34,13 +34,15 @@ Leitura usa permissões mínimas do repositório. Operações locais respeitam a
 
 Resultado esperado: Publicar as boas-vindas da IA sem duplicação e tornar painéis públicos somente após auditoria do conteúdo. O retorno e os arquivos afetados são conferidos pelos cenários rastreados abaixo; falha impede considerar a operação concluída.
 
+Projetos v3 usam um único quadro público: a chave `paineis.quadro` da configuração de comunidade substitui as três chaves `planejamento`, `execucao` e `bugs`, e a validação lê anonimamente só esse quadro. O formato anterior com três painéis continua aceito para sistemas que ainda o usam. O quadro único precisa estar público (somente leitura) depois da auditoria do conteúdo.
+
 ## Referência da implementação
 
 Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares internos; não representam APIs públicas independentes.
 
 ### community_public.py
 
-[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/community_public.py).
+[Implementação revisada](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/bb/community_public.py).
 
 | Símbolo | Linha |
 | --- | --- |
@@ -59,20 +61,21 @@ Os símbolos abaixo compõem o inventário real do módulo, incluindo auxiliares
 
 ## Cenários e rastreabilidade
 
-- [`.bigbang/tests/test_community_public.py:test_first_post_is_created_in_real_repository_category`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_existing_welcome_is_not_reposted`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_disabled_discussions_is_diagnostic_not_silent_success`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_anonymous_editor_or_login_redirect_blocks_validation`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_new_empty_public_project_can_be_published`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_unknown_field_value_stops_audit_without_mutation`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_creation_audit_rejects_nondefault_options_and_title`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_draft_or_private_item_is_never_published`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_existing_text_requires_reviewed_audit_before_becoming_public`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
-- [`.bigbang/tests/test_community_public.py:test_empty_existing_board_with_sensitive_custom_field_needs_audit`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_first_post_is_created_in_real_repository_category`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_existing_welcome_is_not_reposted`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_disabled_discussions_is_diagnostic_not_silent_success`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_anonymous_reader_cannot_edit_public_board`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_anonymous_editor_or_login_redirect_blocks_validation`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_new_empty_public_project_can_be_published`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_unknown_field_value_stops_audit_without_mutation`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_creation_audit_rejects_nondefault_options_and_title`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_draft_or_private_item_is_never_published`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_existing_text_requires_reviewed_audit_before_becoming_public`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
+- [`.bigbang/tests/test_community_public.py:test_empty_existing_board_with_sensitive_custom_field_needs_audit`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/tests/test_community_public.py)
 
 [Requisitos](Requisitos) · [Matriz de rastreabilidade](Rastreabilidade) · [Referência CLI](Referencia-CLI)
 
+
 ## Fontes rastreadas
 
-- [`.bigbang/bb/community_public.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/9c73feb3e357a1216011eaf64bf4b5d944827087/.bigbang/bb/community_public.py)
+- [`.bigbang/bb/community_public.py`](https://github.com/BrunodosSantosVaz/big-bang/blob/17e3984193225e8a8aa5a516f24d00d330509a4f/.bigbang/bb/community_public.py)
