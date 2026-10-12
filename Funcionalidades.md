@@ -61,7 +61,7 @@ Este índice não considera AWS/PaaS reservados como deploy entregue, nem declar
 - [BB-F-055 — skills-processo-v3](Funcionalidade-skills-processo-v3)
 - [BB-F-056 — framework-pipeline](Funcionalidade-framework-pipeline)
 - [BB-F-057 — migracao-v3](Funcionalidade-migracao-v3)
-- [BB-F-058 — aws](Funcionalidade-aws)
+- [BB-F-058 — deploy-pacotes-sha256](Deploy-pacotes)
+- [BB-F-059 — aws](Funcionalidade-aws)
 
 [Requisitos](Requisitos) · [Rastreabilidade](Rastreabilidade)
-
