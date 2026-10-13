@@ -135,7 +135,8 @@ class BilingualConfig(unittest.TestCase):
         raw["workflow"]["model"] = "grouping"
         self.assertEqual(config.validate(raw), [])
         loaded = config.views(raw)
-        self.assertEqual(loaded["paineis"]["planejamento"], 42)
+        self.assertEqual(loaded["paineis"]["quadro"], 42)
+        self.assertNotIn("planejamento", loaded["paineis"])
         self.assertEqual(config.get(loaded, "board.number"), 42)
         raw["board"]["planning"] = 3
         self.assertIn("board.planning: só existe no modelo three-boards", config.validate(raw))
