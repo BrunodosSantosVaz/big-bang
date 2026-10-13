@@ -152,7 +152,7 @@ class Mesclar(ComBb):
         with open(template, encoding="utf-8") as handle:
             step = handle.read().split("- name: Mesclar se aprovado e verde", 1)[1]
         bindings = dict(re.findall(r"^          (PROJETO_\w+): (.+)$", step, re.MULTILINE))
-        values = {"PROJETO_OWNER": "dono", "PROJETO_PLANEJAMENTO": "1", "PROJETO_EXECUCAO": "2"}
+        values = {"PROJETO_OWNER": "dono", "PROJETO_QUADRO": "1"}
         return {key: values[key] for key, expression in bindings.items()
                 if key in values and expression == "${{ vars." + key + " }}"}
 
@@ -170,7 +170,7 @@ class Mesclar(ComBb):
 
     def test_workflow_fornece_variaveis_publicas_dos_paineis(self):
         self.assertEqual(self.workflow_project_env(),
-                         {"PROJETO_OWNER": "dono", "PROJETO_PLANEJAMENTO": "1", "PROJETO_EXECUCAO": "2"})
+                         {"PROJETO_OWNER": "dono", "PROJETO_QUADRO": "1"})
 
     def test_merge_de_testes_cria_proxima_tarefa_com_env_real_do_workflow(self):
         self.epico()
@@ -181,7 +181,7 @@ class Mesclar(ComBb):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertTrue(self.mesclado())
         self.assertEqual(self.estado["refs"].get("heads/feature/12-tarefa"), "epic-sha")
-        self.assertEqual(self.status(2, 12), "Feature")
+        self.assertEqual(self.status(1, 12), "Feature")
         self.assertNotIn("heads/docs/13-documentacao", self.estado["refs"])
         self.assertFalse([call for call in self.chamadas() if call[:2] == ["workflow", "run"]])
 

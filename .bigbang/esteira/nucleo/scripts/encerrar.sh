@@ -14,7 +14,15 @@ if [ -z "${BB_CACHE_DIR:-}" ]; then  # board ids and options fetched once per ru
 fi
 
 AQUI="$(cd "$(dirname "$0")" && pwd)"
-PLAN="${PROJETO_PLANEJAMENTO:?}"; EXEC="${PROJETO_EXECUCAO:?}"; BUGS="${PROJETO_BUGS:?}"
+QUADRO="${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}"
+if [ -n "$QUADRO" ]; then
+  PLAN="$QUADRO"; EXEC="$QUADRO"; BUGS="$QUADRO"
+else
+  PLAN="${PROJETO_PLANEJAMENTO:-${PROJETO_EXECUCAO:-}}"
+  EXEC="${PROJETO_EXECUCAO:-$PLAN}"
+  BUGS="${PROJETO_BUGS:-$EXEC}"
+  PLAN="${PLAN:?}"; EXEC="${EXEC:?}"; BUGS="${BUGS:?}"
+fi
 R="${GITHUB_REPOSITORY:?}"; SIMULAR="${SIMULAR:-false}"; HOJE="${HOJE:-$(date -u +%F)}"
 sobras=0
 [ "$SIMULAR" = true ] && export DRY_RUN=1
