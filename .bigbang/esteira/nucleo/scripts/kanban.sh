@@ -24,7 +24,11 @@ if [ -z "${BB_CACHE_DIR:-}" ]; then  # board ids and options fetched once per ru
 fi
 
 AQUI="$(cd "$(dirname "$0")" && pwd)"
-PLAN="${PROJETO_PLANEJAMENTO:?}"; EXEC="${PROJETO_EXECUCAO:?}"; BUGS="${PROJETO_BUGS:?}"
+QUADRO="${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}"
+PLAN="${QUADRO:-${PROJETO_PLANEJAMENTO:-}}"
+EXEC="${QUADRO:-${PROJETO_EXECUCAO:-}}"
+BUGS="${QUADRO:-${PROJETO_BUGS:-}}"
+PLAN="${PLAN:?}"; EXEC="${EXEC:?}"; BUGS="${BUGS:?}"
 R="${GITHUB_REPOSITORY:?}"
 read -r -a BB_CMD <<<"${BB:-python3 .bigbang/bin/bb.py}"
 mover() { bash "$AQUI/projeto.sh" mover "$@"; }

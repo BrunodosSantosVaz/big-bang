@@ -10,7 +10,10 @@ if [ -z "${BB_CACHE_DIR:-}" ]; then
   BB_CACHE_DIR=$(mktemp -d); export BB_CACHE_DIR; trap 'rm -rf "$BB_CACHE_DIR"' EXIT
 fi
 AQUI="$(cd "$(dirname "$0")" && pwd)"
-PLAN="${PROJETO_PLANEJAMENTO:?}"; EXEC="${PROJETO_EXECUCAO:?}"; R="${GITHUB_REPOSITORY:?}"
+QUADRO="${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}"
+PLAN="${QUADRO:-${PROJETO_PLANEJAMENTO:-}}"
+EXEC="${QUADRO:-${PROJETO_EXECUCAO:-}}"
+PLAN="${PLAN:?}"; EXEC="${EXEC:?}"; R="${GITHUB_REPOSITORY:?}"
 epico="${EPICO:?}"; motivo="${MOTIVO:?informe o motivo da reprovação}"; SIMULAR="${SIMULAR:-false}"
 read -r -a BB_CMD <<<"${BB:-python3 .bigbang/bin/bb.py}"
 projeto() { bash "$AQUI/projeto.sh" "$@"; }

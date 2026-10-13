@@ -10,7 +10,10 @@ if [ -z "${BB_CACHE_DIR:-}" ]; then
   BB_CACHE_DIR=$(mktemp -d); export BB_CACHE_DIR; trap 'rm -rf "$BB_CACHE_DIR"' EXIT
 fi
 AQUI="$(cd "$(dirname "$0")" && pwd)"
-PLAN="${PROJETO_PLANEJAMENTO:?}"; BUGS="${PROJETO_BUGS:?}"; R="${GITHUB_REPOSITORY:?}"
+QUADRO="${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}"
+PLAN="${QUADRO:-${PROJETO_PLANEJAMENTO:-}}"
+BUGS="${QUADRO:-${PROJETO_BUGS:-}}"
+PLAN="${PLAN:?}"; BUGS="${BUGS:?}"; R="${GITHUB_REPOSITORY:?}"
 branch="${BRANCH:?}"; rc="${RC_TAG:?}"; v="${branch#release/}"; tag="v$v"
 projeto() { bash "$AQUI/projeto.sh" "$@"; }
 

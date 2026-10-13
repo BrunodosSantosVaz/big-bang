@@ -15,7 +15,10 @@ if [ -z "${BB_CACHE_DIR:-}" ]; then  # board ids and options fetched once per ru
 fi
 
 AQUI="$(cd "$(dirname "$0")" && pwd)"
-PLAN="${PROJETO_PLANEJAMENTO:?}"; EXEC="${PROJETO_EXECUCAO:?}"
+QUADRO="${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}"
+PLAN="${QUADRO:-${PROJETO_PLANEJAMENTO:-}}"
+EXEC="${QUADRO:-${PROJETO_EXECUCAO:-}}"
+PLAN="${PLAN:?}"; EXEC="${EXEC:?}"
 R="${GITHUB_REPOSITORY:?}"; OWNER="${R%%/*}"; REPO="${R##*/}"; SIMULAR="${SIMULAR:-false}"
 read -r -a BB_CMD <<<"${BB:-python3 .bigbang/bin/bb.py}"
 [ "$SIMULAR" = true ] && export DRY_RUN=1
