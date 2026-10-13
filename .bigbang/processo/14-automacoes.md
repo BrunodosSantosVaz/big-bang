@@ -81,9 +81,9 @@ antes de gerar arquivos. A composição passa pelo formato do artefato antes do 
 
 | Nome | Tipo | Para quê |
 | --- | --- | --- |
-| `PROJETO_TOKEN` | segredo | PAT clássico (`repo`, `project`; `workflow` só se necessário), com validade, um por projeto. Lê e move os painéis; dispara workflows |
-| `PROJETO_OWNER` | variável | dono dos painéis |
-| `PROJETO_PLANEJAMENTO`, `PROJETO_EXECUCAO`, `PROJETO_BUGS` | variáveis | números dos painéis |
+| `PROJETO_TOKEN` | segredo | PAT clássico (`repo`, `project`; `workflow` só se necessário), com validade, um por projeto. Lê e move o quadro; dispara workflows |
+| `PROJETO_OWNER` | variável | dono do quadro |
+| `PROJETO_QUADRO` | variável | número do quadro único (PROJECT_NUMBER) |
 | credenciais do alvo | segredos do ambiente | só no perfil deploy; preferir OIDC a chave fixa |
 
 ## Usar os botões pela IA
