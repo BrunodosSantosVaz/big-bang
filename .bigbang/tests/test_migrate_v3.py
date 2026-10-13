@@ -50,7 +50,8 @@ class Base(unittest.TestCase):
         with open(os.path.join(RAIZ, ".bigbang", "VERSION"), encoding="utf-8") as handle:
             version = handle.read().strip()
         text = text.replace('versao = "0.9.0"', f'versao = "{version}"', 1)
-        text = text.replace("planejamento = 0", "planejamento = 28").replace("execucao = 0", "execucao = 29") \
+        text = text.replace("quadro = 0", "planejamento = 28\nexecucao = 29\nbugs = 30").replace(
+            "planejamento = 0", "planejamento = 28").replace("execucao = 0", "execucao = 29") \
             .replace("bugs = 0", "bugs = 30")
         self.write("bigbang.toml", text)
         self.write("AGENTS.md", "<!-- bigbang:inicio v2.0.1 -->\nbloco\n<!-- bigbang:fim -->\n" + FRAMEWORK_SECTION)

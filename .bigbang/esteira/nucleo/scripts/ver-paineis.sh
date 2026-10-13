@@ -34,13 +34,21 @@ painel() { # <nome> <numero>
 }
 
 espera() { # what waits for the owner
+  local q="${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}"
   local p="${PROJETO_PLANEJAMENTO:-}" e="${PROJETO_EXECUCAO:-}" b="${PROJETO_BUGS:-}" itens=""
-  [ -z "$p" ] || itens+=$(projeto quadro "$p" | awk -F'\t' '$1 == "Backlog Refinement" { printf "- Aprovar o refinamento do #%s %s\n", $2, $3 }
-    $1 == "Validar protótipo" { printf "- Validar o protótipo do #%s %s\n", $2, $3 }
-    $1 == "Homologação" { printf "- Homologar o épico #%s %s\n", $2, $3 }')
-  [ -z "$e" ] || itens+=$(projeto quadro "$e" | awk -F'\t' '$1 == "Validar PR" { printf "\n- Revisar o PR da #%s %s", $2, $3 }')
-  [ -z "$b" ] || itens+=$(projeto quadro "$b" | awk -F'\t' '$1 == "Validar PR" { printf "\n- Revisar o PR do bug #%s %s", $2, $3 }
-    $1 == "Homologação" { printf "\n- Homologar o bug #%s %s", $2, $3 }')
+  if [ -n "$q" ]; then
+    itens+=$(projeto quadro "$q" | awk -F'\t' '$1 == "Backlog Refinement" { printf "- Aprovar o refinamento do #%s %s\n", $2, $3 }
+      $1 == "Validar protótipo" { printf "- Validar o protótipo do #%s %s\n", $2, $3 }
+      $1 == "Homologação" { printf "- Homologar o #%s %s\n", $2, $3 }
+      $1 == "Validar PR" { printf "- Revisar o PR da #%s %s\n", $2, $3 }')
+  else
+    [ -z "$p" ] || itens+=$(projeto quadro "$p" | awk -F'\t' '$1 == "Backlog Refinement" { printf "- Aprovar o refinamento do #%s %s\n", $2, $3 }
+      $1 == "Validar protótipo" { printf "- Validar o protótipo do #%s %s\n", $2, $3 }
+      $1 == "Homologação" { printf "- Homologar o épico #%s %s\n", $2, $3 }')
+    [ -z "$e" ] || itens+=$(projeto quadro "$e" | awk -F'\t' '$1 == "Validar PR" { printf "\n- Revisar o PR da #%s %s", $2, $3 }')
+    [ -z "$b" ] || itens+=$(projeto quadro "$b" | awk -F'\t' '$1 == "Validar PR" { printf "\n- Revisar o PR do bug #%s %s", $2, $3 }
+      $1 == "Homologação" { printf "\n- Homologar o bug #%s %s", $2, $3 }')
+  fi
   echo "## O que espera pelo dono"; echo
   if [ -n "$itens" ]; then printf '%s\n' "$itens" | sed '/^$/d'; else echo "Nada."; fi
   echo
@@ -48,9 +56,13 @@ espera() { # what waits for the owner
 
 saida=$(
   espera
-  [ -z "${PROJETO_PLANEJAMENTO:-}" ] || painel "Planejamento" "$PROJETO_PLANEJAMENTO"
-  [ -z "${PROJETO_EXECUCAO:-}" ] || painel "Execução" "$PROJETO_EXECUCAO"
-  [ -z "${PROJETO_BUGS:-}" ] || painel "Bugs" "$PROJETO_BUGS"
+  if [ -n "${PROJETO_QUADRO:-${PROJECT_NUMBER:-}}" ]; then
+    painel "Quadro" "${PROJETO_QUADRO:-$PROJECT_NUMBER}"
+  else
+    [ -z "${PROJETO_PLANEJAMENTO:-}" ] || painel "Planejamento" "$PROJETO_PLANEJAMENTO"
+    [ -z "${PROJETO_EXECUCAO:-}" ] || painel "Execução" "$PROJETO_EXECUCAO"
+    [ -z "${PROJETO_BUGS:-}" ] || painel "Bugs" "$PROJETO_BUGS"
+  fi
   bb
 )
 printf '%s\n' "$saida"

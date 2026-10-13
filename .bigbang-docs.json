@@ -3,10 +3,10 @@
   "repositorio": "BrunodosSantosVaz/big-bang",
   "visibilidade": "publico",
   "wiki": {
-    "base": "b5e7754e989fe054a2c9798e50fc69457251436b",
-    "commit": "972cb56dc4cb221344e70ef8b0fcb155a58cb940",
+    "base": "972cb56dc4cb221344e70ef8b0fcb155a58cb940",
+    "commit": "3aef7bce18fdd3d5a8124a45c5fa36bb9e22e3ab",
     "branch": "master",
-    "proposta": "bigbang/proposta-310-release"
+    "proposta": "bigbang/proposta-323-claude-1-quadro-unico"
   },
   "paginas": {
     ".bigbang/docs/README.md": "Historico-bigbang-docs-README",
@@ -402,7 +402,7 @@
         ".bigbang/tests/test_names_config.py:test_pipeline_subcommands_by_either_name"
       ],
       "hashes": {
-        ".bigbang/bb/cli.py": "sha256:0e7af17297d2fc8ab6135d02b0fad27c3b571c65c7306996f165edd18d58618b",
+        ".bigbang/bb/cli.py": "sha256:d507745e5e9d593c13925c9502a8365402a780d3a80848edf91016d9fe000bb2",
         ".bigbang/bb/__init__.py": "sha256:9eafc1c524def17452aeb77d49ee0aca1a8c40c7e69d52c3c6dba384e78732eb",
         ".bigbang/bin/bb.py": "sha256:af864bf4452b5aad7c6e90ba6ed7f81cf9cb2fbb8c60f2a5e7e5e4e17372abb4",
         ".bigbang/bin/bb": "sha256:04bf9a43393503416a9307e7272d697afcd9327a0a5b388a451873a70c45e112"
@@ -431,10 +431,10 @@
         ".bigbang/tests/test_community_public.py:test_existing_text_requires_reviewed_audit_before_becoming_public",
         ".bigbang/tests/test_community_public.py:test_empty_existing_board_with_sensitive_custom_field_needs_audit",
         ".bigbang/tests/test_community_public.py:test_single_board_reads_only_that_board",
-        ".bigbang/tests/test_community_public.py:test_three_board_layout_still_reads_all_three"
+        ".bigbang/tests/test_community_public.py:test_three_board_layout_refused_only_quadro_allowed"
       ],
       "hashes": {
-        ".bigbang/bb/community_public.py": "sha256:f79676c8ed80e045c2afd0012d94a5b41002c79b533bec4786f08c7026d015a7"
+        ".bigbang/bb/community_public.py": "sha256:593efb8960641a8d91062f2d72b2397b32c7e4ea3bb9bef5a5b71fcdb419210e"
       },
       "descricao": "Publicar as boas-vindas da IA sem duplicação e tornar painéis públicos somente após auditoria do conteúdo."
     },
@@ -503,8 +503,8 @@
         ".bigbang/tests/test_deploy_custom.py:test_personalized_secret_variables_are_rejected"
       ],
       "hashes": {
-        ".bigbang/bb/config.py": "sha256:6e1be8259367d86f80c18dcbe19bf78cae3bee9093dd48c8322e202ff5549d18",
-        ".bigbang/modelos/bigbang.toml.exemplo": "sha256:77f15cea27877763b002867e4326d916067a7323103c1a6101d7cffe12ee38de",
+        ".bigbang/bb/config.py": "sha256:2c94ee30610f3635a211da75f617fc6cb20d83735d4adff87b80a9674970d9a9",
+        ".bigbang/modelos/bigbang.toml.exemplo": "sha256:89b920f1b63119cebb77b60da4410162713fb6bd562138f80c8fbc920197d6bf",
         ".bigbang/modelos/flags.toml": "sha256:3f4bf065d88d1b4b344e2ec8d24e536ef7433333bacb2cf974fc4194703a47ba"
       },
       "descricao": "Ler bigbang.toml sem aceitar erros de digitação que silenciem controles do projeto."
@@ -611,8 +611,8 @@
         ".bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml": "sha256:7dd61e72570d03814020fcd069e5b8a85d83d174b97bb356ad5dc50224c68538",
         ".bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml": "sha256:ecc8f97463f4fe5b9b6cbff63419c1fb6f5152709b2f53a280ef22c825e59273",
         ".bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml": "sha256:95d1cbda6f0dd85c0f0953a2b409b23b49862ead7c5734f71227698fb7237279",
-        ".bigbang/bb/config.py": "sha256:6e1be8259367d86f80c18dcbe19bf78cae3bee9093dd48c8322e202ff5549d18",
-        ".bigbang/bb/names.py": "sha256:48356382e32904a16420eb380b0148ba72a76015ec00703c01c7bc06196c19d0",
+        ".bigbang/bb/config.py": "sha256:2c94ee30610f3635a211da75f617fc6cb20d83735d4adff87b80a9674970d9a9",
+        ".bigbang/bb/names.py": "sha256:bcc896a48b9a53d8972f0a182a9af2cb0e159306f99139901992df28f21e23d3",
         ".bigbang/esteira/perfis/deploy/README.md": "sha256:d045846337a0b29ec4ae460a1760328d61a25838e6557d5acaf161200f589848",
         ".bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh": "sha256:a40f537a35c24df539f015eefbab6c7a3ae4c4af2a40a3a6b1707fa1144d2612",
         ".bigbang/esteira/perfis/deploy/scripts/promover.sh": "sha256:4300e842e3fe44ce9fd0eb592aad5bcd9e6070556a35386a2b708020ea7a3f64",
@@ -734,7 +734,7 @@
         ".bigbang/tests/test_wiki.py:test_concurrent_owner_change_is_preserved_and_publication_rejected"
       ],
       "hashes": {
-        ".bigbang/bb/documentation_cli.py": "sha256:dfd45cfbe4dfcf69f6e0dd53bc5a7f384b508a26bcc6e25f066face2e6c13893"
+        ".bigbang/bb/documentation_cli.py": "sha256:a97959c93c2047eeb54864b4e39776624b8f089c7052fab1ebbe7d5eb37306c2"
       },
       "descricao": "Preparar, ler, propor, validar e publicar documentação; orientar Discussions, auditoria de painéis e Social preview."
     },
@@ -878,7 +878,7 @@
         ".bigbang/tests/test_launcher.py:test_compiled_profile_after_f2"
       ],
       "hashes": {
-        ".bigbang/bb/init.py": "sha256:f339c986dbc250be0582d7b0265b68a60f82ec87bb9e72abefa654598a936db7"
+        ".bigbang/bb/init.py": "sha256:2e3aaf1523390ae79a35fe9ec0c48df948ec08efd48c70abd54da194024a390f"
       },
       "descricao": "Preparar F0 com identidade, modo padrão ou Flash, configuração e arquivos comunitários sem destruir conteúdo do projeto."
     },
@@ -1073,7 +1073,7 @@
         ".bigbang/tests/test_framework_stack.py:test_packaged_framework_directories_are_not_skipped_as_system_build_outputs"
       ],
       "hashes": {
-        ".bigbang/bb/pipeline_cli.py": "sha256:74ffaa0a5618841ec84f7d01fbf6416c11d5654abbd938e1ff66db4eb2896c1e"
+        ".bigbang/bb/pipeline_cli.py": "sha256:aa68d6fa2db0c4342652e2b1bcaa2fb18af06c5c100aa8a38d0876475f839aaa"
       },
       "descricao": "Expor regras verificáveis a scripts sem duplicar lógica de negócio entre Bash e Python."
     },
@@ -1434,10 +1434,10 @@
         ".bigbang/tests/test_configurar_repositorio.py:test_avisa_quando_o_plano_nao_aplica_a_aprovacao"
       ],
       "hashes": {
-        ".bigbang/scripts/configurar-repositorio.sh": "sha256:bc6f5ecc530337d08b6129d156c6937667f78c72b110435477b20a75d5978d59",
+        ".bigbang/scripts/configurar-repositorio.sh": "sha256:1bbb748cfe74f1a39ff1bd21db0f71eb7bb4551e8f43e38d166ed27fa0880290",
         ".bigbang/scripts/criar-labels.sh": "sha256:475cf085e8510fb75d764b39b1ac4b98c37bd525e6a83d1aca0f8d55a8d4bfc0",
-        ".bigbang/scripts/criar-paineis.sh": "sha256:365855541a36e315e15dcf2f9730c1a8c27cbce0ed20e3dd34010f3ee76d0ec5",
-        ".bigbang/scripts/colunas.sh": "sha256:ce4444ad5994098aebd1d6d60b07141a2d00b114d6a5c73222790a9a9ebfb6be"
+        ".bigbang/scripts/criar-paineis.sh": "sha256:600d8d7af68d6bc484940857a0b92717d9e3ecd424f3cba1c92d7a361f20f40d",
+        ".bigbang/scripts/colunas.sh": "sha256:b28b7988bf72b034b0ef52b4326a38d5f73cc53340c72be88aae206f663a5dff"
       },
       "descricao": "Instalar labels, proteções, ambientes, variáveis e painéis coerentes com a configuração do projeto."
     },
@@ -1477,7 +1477,7 @@
       "hashes": {
         ".bigbang/esteira/nucleo/scripts/kanban.sh": "sha256:4125814d25815ca700f53a453ca3d608bc60b7a5abed85c242869c39db56b84f",
         ".bigbang/esteira/nucleo/scripts/projeto.sh": "sha256:c8bcfa558ef80276f092f311cc393f1d25174aee6c7fc869092251f3e30d3ca6",
-        ".bigbang/esteira/nucleo/scripts/ver-paineis.sh": "sha256:fe01663be2c3e695f52781b196c5e75e7d84558ea5e965785d26dcb532fe8ff1"
+        ".bigbang/esteira/nucleo/scripts/ver-paineis.sh": "sha256:a123fcf5fa039fd45651dec6f344f124b2368998c8711b0bae985339c9b23d6b"
       },
       "descricao": "Manter os cards coerentes com issues, labels, branches, PRs e CI sem transformar arrastar coluna em decisão do dono."
     },
@@ -2128,7 +2128,7 @@
         ".bigbang/modelos/checklist-producao.md": "sha256:ad58a5218fc445696f3a9fbbd7def8ce784bff04354d6da74cbb4a592c914753",
         ".bigbang/modelos/runbook-deploy.md": "sha256:3067b6b1e731e7d5300c5c70e4bcf981862938bfebccbbeff3a0c12fcd484c20",
         ".bigbang/modelos/runbook-voltar-versao.md": "sha256:58cc2f37fd25ce43a0e4b637a053cb5e511810de4574f08beea3ee356a35ad59",
-        ".bigbang/modelos/README-publico.md": "sha256:9d893c3f3e35e55735a9bf492f098bdf2201e1d57da5b34768cc85edb44ba90e",
+        ".bigbang/modelos/README-publico.md": "sha256:caa679ea1fc306dba61ab9e97e7f62663b8529d8a45e2e3714187ac29396e41f",
         ".bigbang/padroes/README.md": "sha256:6b3af58fb5e42c3e59cabd4f02ab863efa6ae5368e5de9b9322eaaa0275ead99",
         ".bigbang/padroes/api.md": "sha256:9da14281f3ba04f08ae4422431f9a1711253a52e172be2905d143eb366400fa3",
         ".bigbang/padroes/arquitetura.md": "sha256:8343b7e6e0b35abff8c361b915e447b979e86d39f444e869c167a3fcbb833647",
@@ -2140,9 +2140,9 @@
         ".bigbang/padroes/seguranca.md": "sha256:4d8a2ba8b02e851ad34c94b5a33ae084ec91b94daa5e1b26a23089b88d36c821",
         ".bigbang/padroes/testes.md": "sha256:1895ed661988faf228aba1dccf78ed4cf18dddd2fac121169a2cb5f7c5c027d3",
         ".bigbang/processo/01-visao.md": "sha256:f186b078af383821787c32fbd4368fb936b0bdd19135cb5ab3fac421f771dc07",
-        ".bigbang/processo/02-fundacao.md": "sha256:86b621dbb6632b57c2ff27c5c42551042b7188524b74032817f13912027da027",
+        ".bigbang/processo/02-fundacao.md": "sha256:361515a7e44e28c1a37084c5c1595e9acd0720f8c68b00b5259b5ee0579c480f",
         ".bigbang/processo/03-planejamento.md": "sha256:2816b4fb319cc7a7d220f06f9aba22e2dfca52d3e7517c6242efc0380aceaa75",
-        ".bigbang/processo/04-paineis.md": "sha256:1e7eb088e7fbbb021fd61f97c48352dd878d69a5f62302cfbb95fb28dea01b25",
+        ".bigbang/processo/04-paineis.md": "sha256:7b41816810fbea42d180bee66e4b40ba2cf814c5b46f3aeab63afc0ee27c8796",
         ".bigbang/processo/05-sprint.md": "sha256:d90c86641eaa56c26e222e003a40caa894af60827d34aa0f6fd1e6a940357c42",
         ".bigbang/processo/06-execucao.md": "sha256:248ce0af760504c4f3bfe36f5e52d32f0643b6113d0c6b0b5c7f651892c5ee81",
         ".bigbang/processo/07-branches-e-commits.md": "sha256:571ba79a24859e63140e41fb3c2c8beec59b55da58473979bb4e49bf8898e70b",
@@ -2156,8 +2156,8 @@
         ".bigbang/processo/15-atualizacao-do-framework.md": "sha256:62ea8bfbf0ef9173779be764f220e2a7c662b96be4020745cad9b9869f7082df",
         ".bigbang/processo/16-conversas.md": "sha256:cc93cbfbe4c8d5c9f5ab396641d3859e357eef3511c7a3fb28a6f7574b0dbb94",
         ".bigbang/processo/17-flash.md": "sha256:32925b2db64c18cc76973e53464ad054fd3c842a9ef42c6b90f8d81e48425cce",
-        ".bigbang/processo/README.md": "sha256:bbdd88a75546f006f841bb80c1e76be9374d211a4bedd49efe767ee3f56601c3",
-        ".bigbang/processo/18-documentacao.md": "sha256:8888ffab4184e2d5b747f47ffdd6ef900d7e8bd20bdad4026beb455d993dddef",
+        ".bigbang/processo/README.md": "sha256:4d0d3759e37ddba9f3b33c56f8fd67faeb2670bb17c3d1c38c8b1d37b410c86d",
+        ".bigbang/processo/18-documentacao.md": "sha256:38b58ee867059a59a2b8f5c83a25b2af5b333e6270a6cedc2901daea24c12ca2",
         ".bigbang/skills/README.md": "sha256:54bd926098535f1c5a3f61340668b65696f50936e8f15ca4ffd15c59aac030ac",
         ".bigbang/skills/bb-atualizar/SKILL.md": "sha256:5dd487b8246286e8a83d8768dd31addca63be32f4916f95bf550f60ca73bd7b6",
         ".bigbang/skills/bb-auditar-seguranca/SKILL.md": "sha256:5fa9479334ef5b2b7218a5aa91ced11662449ba86d792a7768bc44243c0dffdb",
@@ -2171,7 +2171,7 @@
         ".bigbang/skills/bb-escrever-testes-aceite/SKILL.md": "sha256:8c4f119baf0eaaf33af42f7c8521f5da937a64c1112e0cd4fdaa189c6809b42a",
         ".bigbang/skills/bb-gerar/SKILL.md": "sha256:3e99e724ad04c5152809fb921ae9fa9bcef036063baf49c72f938e842cad62e4",
         ".bigbang/skills/bb-iniciar-projeto/SKILL.md": "sha256:cbad336a5a9f456e19cf1803e4647881cc34f2b1b6994d358fb5ea8e9e55f2d5",
-        ".bigbang/skills/bb-montar-github/SKILL.md": "sha256:c669329ed5e41a1aeafac4810269c97b7c107137781f31253651e8b114af600b",
+        ".bigbang/skills/bb-montar-github/SKILL.md": "sha256:dc86c8c72230a2c2adea83c0f2e0d3bfea83d7cca563bb96a753f98e33f14166",
         ".bigbang/skills/bb-nova-tecnologia/SKILL.md": "sha256:73682d4d87b419e33eec257bd912728c64fbaf0fd3f7fe3385c284853d8cea0a",
         ".bigbang/skills/bb-prototipar/SKILL.md": "sha256:96d7454e3b291bea2ee8c6cfc248a46062127e0809ae190e496d6ce90e0e9100",
         ".bigbang/skills/bb-refinar-backlog/SKILL.md": "sha256:b8afd44540382d2b50176a90d7043b225c6fbeecbcef9d3805af296b5678fdd1",
@@ -2241,7 +2241,7 @@
         ".bigbang/tests/test_names_config.py:test_personalized_deploy_has_no_secret_mapping"
       ],
       "hashes": {
-        ".bigbang/bb/names.py": "sha256:48356382e32904a16420eb380b0148ba72a76015ec00703c01c7bc06196c19d0"
+        ".bigbang/bb/names.py": "sha256:bcc896a48b9a53d8972f0a182a9af2cb0e159306f99139901992df28f21e23d3"
       },
       "descricao": "Tabela única de nomes v2 ↔ v3 (configuração, valores, CLI, labels, branches, workflows, checks, ambiente, segredos)."
     },
@@ -3011,10 +3011,7 @@
     },
     "paineis": {
       "owner": "BrunodosSantosVaz",
-      "quadro": 31,
-      "planejamento": 31,
-      "execucao": 31,
-      "bugs": 31
+      "quadro": 31
     }
   },
   "revisao": {

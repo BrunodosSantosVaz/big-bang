@@ -126,7 +126,7 @@ SCHEMA = {
         "zonas_sensiveis": _string_list(non_empty=False),
     },
     "paineis": {
-        "owner": _string(GITHUB_LOGIN), "planejamento": _integer(0), "execucao": _integer(0), "bugs": _integer(0),
+        "owner": _string(GITHUB_LOGIN), "quadro": _integer(0),
     },
     "ias": {
         "nomes": _string_list(SLUG, unique=True), "tarefas_por_ia": _integer(1), "trava_expira_horas": _integer(1),
@@ -141,6 +141,7 @@ OPTIONAL_KEYS = {
     "projeto": {"modo": "padrao"},
     "comandos": {"testes_alterados": ""},
     "testes": {"caminhos_estruturais": []},
+    "paineis": {"quadro": 0},
     "deploy": {
         "artefato": "imagem",                # installed format; capabilities checked before generation
         "runner": ["ubuntu-24.04"],
@@ -208,9 +209,14 @@ def _validate_section(section, table, keys):
                 errors.append(f"[compilado] falta {key} (comando de build de cada sistema)")
             elif _string()(table[key]):
                 errors.append(f"[compilado] {key}: {_string()(table[key])}")
+    legacy_board_keys = {"planejamento", "execucao", "bugs"} if section == "paineis" else set()
     for key in table:
-        if key not in keys and key not in extra_keys:
+        if key not in keys and key not in extra_keys and key not in legacy_board_keys:
             errors.append(f"chave desconhecida: {section}.{key}")
+        elif key in legacy_board_keys:
+            err = _integer(0)(table[key])
+            if err:
+                errors.append(f"{section}.{key}: {err}")
     for key, check in keys.items():
         if key not in table:
             if key not in OPTIONAL_KEYS.get(section, {}):
@@ -346,7 +352,7 @@ def _v3_to_legacy(raw):
             for key in ("planejamento", "execucao", "bugs"):
                 if key in legacy["paineis"]:
                     errors.append(f"board.{names.KEYS['paineis'][key]}: só existe no modelo three-boards")
-                legacy["paineis"][key] = number  # the legacy view sees the single board in every role
+            legacy["paineis"]["quadro"] = number
     elif "number" in board and board["number"]:
         errors.append("board.number: só existe no modelo single")
     return legacy, extras, errors

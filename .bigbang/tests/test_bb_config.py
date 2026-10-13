@@ -102,7 +102,7 @@ class Esquema(unittest.TestCase):
                  ("seguranca", "banco_no_navegador", "false"), ("ias", "tarefas_por_ia", 0),
                  ("projeto", "slug", "Meu Sistema"), ("deploy", "url_producao", "http://x.com"),
                  ("testes", "padrao_teste", "(it|test"), ("ias", "nomes", ["claude-1", "claude-1"]),
-                 ("paineis", "bugs", True)]
+                 ("paineis", "quadro", True)]
         for secao, chave, valor in casos:
             with self.subTest(chave=f"{secao}.{chave}", valor=valor):
                 cfg = copy.deepcopy(exemplo())
