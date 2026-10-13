@@ -49,6 +49,15 @@ class IniciarSprint(ComBb):
         self.assertTrue(any(ref.startswith(f"heads/teste/{teste}-") for ref in self.estado["refs"]))
         self.assertEqual(self.status(1, 7), "Em desenvolvimento")
 
+    def test_iniciar_com_quadro_unico_sem_tres_paineis(self):
+        self.estado["boards"]["1"]["fields"]["Status"]["options"].append(
+            {"id": "OS1-afazer", "name": "A fazer"}
+        )
+        self.gravar_estado()
+        r = self.iniciar(PROJETO_QUADRO="1", PROJETO_PLANEJAMENTO="", PROJETO_EXECUCAO="")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(self.status(1, 7), "Em desenvolvimento")
+
     def test_rodar_de_novo_nao_duplica(self):
         self.iniciar()
         antes = len(self.criadas())
