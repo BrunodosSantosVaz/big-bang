@@ -402,7 +402,7 @@
         ".bigbang/tests/test_names_config.py:test_pipeline_subcommands_by_either_name"
       ],
       "hashes": {
-        ".bigbang/bb/cli.py": "sha256:d507745e5e9d593c13925c9502a8365402a780d3a80848edf91016d9fe000bb2",
+        ".bigbang/bb/cli.py": "sha256:b4dae84387509f003a76309ba6263b6cc136360a8f0ff20eb0d51072ce4d2ea3",
         ".bigbang/bb/__init__.py": "sha256:9eafc1c524def17452aeb77d49ee0aca1a8c40c7e69d52c3c6dba384e78732eb",
         ".bigbang/bin/bb.py": "sha256:af864bf4452b5aad7c6e90ba6ed7f81cf9cb2fbb8c60f2a5e7e5e4e17372abb4",
         ".bigbang/bin/bb": "sha256:04bf9a43393503416a9307e7272d697afcd9327a0a5b388a451873a70c45e112"
@@ -503,7 +503,7 @@
         ".bigbang/tests/test_deploy_custom.py:test_personalized_secret_variables_are_rejected"
       ],
       "hashes": {
-        ".bigbang/bb/config.py": "sha256:2c94ee30610f3635a211da75f617fc6cb20d83735d4adff87b80a9674970d9a9",
+        ".bigbang/bb/config.py": "sha256:a0807c177e661206804dbd6b4f79060ef4a3fe04defe818e69ccab9ca494b561",
         ".bigbang/modelos/bigbang.toml.exemplo": "sha256:89b920f1b63119cebb77b60da4410162713fb6bd562138f80c8fbc920197d6bf",
         ".bigbang/modelos/flags.toml": "sha256:3f4bf065d88d1b4b344e2ec8d24e536ef7433333bacb2cf974fc4194703a47ba"
       },
@@ -611,8 +611,8 @@
         ".bigbang/esteira/perfis/deploy/alvos/personalizado/alvo.toml": "sha256:7dd61e72570d03814020fcd069e5b8a85d83d174b97bb356ad5dc50224c68538",
         ".bigbang/esteira/perfis/deploy/alvos/tsuru/alvo.toml": "sha256:ecc8f97463f4fe5b9b6cbff63419c1fb6f5152709b2f53a280ef22c825e59273",
         ".bigbang/esteira/perfis/deploy/alvos/vps-docker/alvo.toml": "sha256:95d1cbda6f0dd85c0f0953a2b409b23b49862ead7c5734f71227698fb7237279",
-        ".bigbang/bb/config.py": "sha256:2c94ee30610f3635a211da75f617fc6cb20d83735d4adff87b80a9674970d9a9",
-        ".bigbang/bb/names.py": "sha256:bcc896a48b9a53d8972f0a182a9af2cb0e159306f99139901992df28f21e23d3",
+        ".bigbang/bb/config.py": "sha256:a0807c177e661206804dbd6b4f79060ef4a3fe04defe818e69ccab9ca494b561",
+        ".bigbang/bb/names.py": "sha256:994f172a0782785ee84ca7c7f6e7083fe9cf04eda4542377869240585c83c450",
         ".bigbang/esteira/perfis/deploy/README.md": "sha256:d045846337a0b29ec4ae460a1760328d61a25838e6557d5acaf161200f589848",
         ".bigbang/esteira/perfis/deploy/alvos/personalizado/scripts/alvo.sh": "sha256:a40f537a35c24df539f015eefbab6c7a3ae4c4af2a40a3a6b1707fa1144d2612",
         ".bigbang/esteira/perfis/deploy/scripts/promover.sh": "sha256:4300e842e3fe44ce9fd0eb592aad5bcd9e6070556a35386a2b708020ea7a3f64",
@@ -1434,7 +1434,7 @@
         ".bigbang/tests/test_configurar_repositorio.py:test_avisa_quando_o_plano_nao_aplica_a_aprovacao"
       ],
       "hashes": {
-        ".bigbang/scripts/configurar-repositorio.sh": "sha256:1bbb748cfe74f1a39ff1bd21db0f71eb7bb4551e8f43e38d166ed27fa0880290",
+        ".bigbang/scripts/configurar-repositorio.sh": "sha256:fad06bb9ed0b2fef4e24d18e74e72dab675374395f2b757ef5ad54c42460adde",
         ".bigbang/scripts/criar-labels.sh": "sha256:475cf085e8510fb75d764b39b1ac4b98c37bd525e6a83d1aca0f8d55a8d4bfc0",
         ".bigbang/scripts/criar-paineis.sh": "sha256:600d8d7af68d6bc484940857a0b92717d9e3ecd424f3cba1c92d7a361f20f40d",
         ".bigbang/scripts/colunas.sh": "sha256:b28b7988bf72b034b0ef52b4326a38d5f73cc53340c72be88aae206f663a5dff"
@@ -1477,7 +1477,7 @@
       "hashes": {
         ".bigbang/esteira/nucleo/scripts/kanban.sh": "sha256:4125814d25815ca700f53a453ca3d608bc60b7a5abed85c242869c39db56b84f",
         ".bigbang/esteira/nucleo/scripts/projeto.sh": "sha256:c8bcfa558ef80276f092f311cc393f1d25174aee6c7fc869092251f3e30d3ca6",
-        ".bigbang/esteira/nucleo/scripts/ver-paineis.sh": "sha256:a123fcf5fa039fd45651dec6f344f124b2368998c8711b0bae985339c9b23d6b"
+        ".bigbang/esteira/nucleo/scripts/ver-paineis.sh": "sha256:524584a4bb0c00d88878e840b0555b9ff3872abce40f3652ff7c7d451c71c886"
       },
       "descricao": "Manter os cards coerentes com issues, labels, branches, PRs e CI sem transformar arrastar coluna em decisão do dono."
     },
@@ -2241,7 +2241,7 @@
         ".bigbang/tests/test_names_config.py:test_personalized_deploy_has_no_secret_mapping"
       ],
       "hashes": {
-        ".bigbang/bb/names.py": "sha256:bcc896a48b9a53d8972f0a182a9af2cb0e159306f99139901992df28f21e23d3"
+        ".bigbang/bb/names.py": "sha256:994f172a0782785ee84ca7c7f6e7083fe9cf04eda4542377869240585c83c450"
       },
       "descricao": "Tabela única de nomes v2 ↔ v3 (configuração, valores, CLI, labels, branches, workflows, checks, ambiente, segredos)."
     },
@@ -2415,7 +2415,7 @@
       "hashes": {
         ".bigbang/bb/board.py": "sha256:680b8673e0f866085531aeff88476333f4aae045a04644eba60339ca139fca46",
         ".bigbang/bb/controller.py": "sha256:8c70bec7e79ad6786f7320c719e424d593f77fad6a006c8459a222d45e12200f",
-        ".bigbang/bb/flow_cli.py": "sha256:fe9092a7b8292ada18f1371efe21bc02999b41b9dd1dfb03f435942ba672651f"
+        ".bigbang/bb/flow_cli.py": "sha256:41cf97324649429ed3ad4b118781a47e841aed199920eaf0a77974bec0ed9731"
       },
       "descricao": "Catálogo de labels v3, Project com 15 estados e campos, bb move validado, reconciliação e controlador de eventos."
     },
@@ -2884,9 +2884,9 @@
         ".bigbang/tests/test_migrate_v3.py:test_pr_evidence_api_calls_do_not_scale_with_board_cards"
       ],
       "hashes": {
-        ".bigbang/bb/migrate.py": "sha256:96272aa98f056f53560b4f7fbab0b0aaf66f5ca730c152a800d2f8a918a07790",
+        ".bigbang/bb/migrate.py": "sha256:864b1c8885b83e25d012b0a36126103a052b0d53db984dfd79fa1942e2720fb3",
         ".bigbang/bb/board.py": "sha256:680b8673e0f866085531aeff88476333f4aae045a04644eba60339ca139fca46",
-        ".bigbang/bb/flow_cli.py": "sha256:fe9092a7b8292ada18f1371efe21bc02999b41b9dd1dfb03f435942ba672651f",
+        ".bigbang/bb/flow_cli.py": "sha256:41cf97324649429ed3ad4b118781a47e841aed199920eaf0a77974bec0ed9731",
         ".bigbang/bb/gh.py": "sha256:7509ffc1fe4bf4abc00b5ef6edbfaec144780673b0d2b05d82b411d1b672ef06"
       },
       "descricao": "Migração guiada opcional com ordem segura, consentimento explícito de escrita no GitHub e preservação do legado."

@@ -283,10 +283,6 @@ def _status(args):
     if quadro is not None:
         env["PROJECT_NUMBER"] = str(quadro) if quadro else ""
         env["PROJETO_QUADRO"] = str(quadro) if quadro else ""
-    for key in ("planejamento", "execucao", "bugs"):
-        val = paineis.get(key)
-        if val is not None:
-            env["PROJETO_" + key.upper()] = str(val) if val else ""
     result = subprocess.run(["bash", script], env=env, cwd=args.raiz, check=False)
     return EXIT_OK if result.returncode == 0 else EXIT_UNEXPECTED
 

@@ -68,10 +68,10 @@ class Base(unittest.TestCase):
             return handle.read()
 
     def read_config_repository(self):
-        return config_module.get(config_module.load(self.root), "project.repository")
+        return config_module.get(config_module.load(self.root, migration=True), "project.repository")
 
     def config(self):
-        return config_module.load(self.root)
+        return config_module.load(self.root, migration=True)
 
 
 class Config(Base):

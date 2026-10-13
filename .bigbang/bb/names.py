@@ -47,7 +47,7 @@ VALUES = {
 }
 # Keys that only exist in v3 files: (section, key) -> default when a legacy file is read.
 V3_ONLY = {
-    ("board", "model"): "three-boards",
+    ("board", "model"): "single",
     ("board", "labels"): "legacy",
     ("workflow", "model"): "epic-branch",
 }
