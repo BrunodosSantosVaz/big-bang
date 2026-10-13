@@ -47,7 +47,8 @@ class CasoDeScript(unittest.TestCase):
         os.chmod(gh, os.stat(gh).st_mode | stat.S_IXUSR)
         self.estado_arquivo = os.path.join(self.pasta, "estado.json")
         self.log = os.path.join(self.pasta, "gh.log")
-        self.estado = {"boards": {"1": painel(1, STATUS_PLANEJAMENTO), "2": painel(2, STATUS_EXECUCAO),
+        colunas_quadro = list(dict.fromkeys(STATUS_PLANEJAMENTO + STATUS_EXECUCAO + STATUS_BUGS))
+        self.estado = {"boards": {"1": painel(1, colunas_quadro), "2": painel(2, STATUS_EXECUCAO),
                                   "3": painel(3, STATUS_BUGS)},
                        "issues": {}, "refs": {}, "pulls": [], "checks": {}}
         self.gravar_estado()
